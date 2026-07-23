@@ -1,0 +1,118 @@
+=== KIỂM TRA ĐỊNH DẠNG TÀI LIỆU TOÀN DIỆN ===
+Số lượng bảng biểu trong tài liệu: 2
+  Bảng 0: 41 hàng, 16 cột
+  Bảng 1: 4 hàng, 2 cột
+
+Số lượng run ngoài bảng có định dạng khác chuẩn (Times New Roman 13 Pt): 43
+Chi tiết các run ngoài bảng khác chuẩn (10 mẫu đầu tiên):
+  Para 1, Run 0 ('BỘ GIÁO DỤC VÀ ĐÀO T'): font=Times New Roman, size=14.0
+  Para 2, Run 0 ('TRƯỜNG ĐẠI HỌC ĐỒNG '): font=Times New Roman, size=14.0
+  Para 6, Run 0 ('THUYẾT MINH'): font=Times New Roman, size=18.0
+  Para 7, Run 0 ('ĐỀ TÀI NCKH CỦA SINH'): font=Times New Roman, size=15.0
+  Para 13, Run 0 (' NGHIÊN CỨU MÔ HÌNH '): font=Times New Roman, size=16.0
+  Para 14, Run 0 ('NHẬN DẠNG TRẠNG THÁI'): font=Times New Roman, size=16.0
+  Para 14, Run 1 ('
+VÀ DỰ ĐOÁN SẢN LƯỢN'): font=Times New Roman, size=16.0
+  Para 17, Run 0 ('Mã số đề tài: '): font=Times New Roman, size=18.0
+  Para 17, Run 1 ('SPD2026'): font=Times New Roman, size=18.0
+  Para 17, Run 2 ('.'): font=Times New Roman, size=18.0
+
+Số lượng run TRONG BẢNG có định dạng khác chuẩn (Times New Roman 13 Pt): 6
+Chi tiết các run trong bảng khác chuẩn (10 mẫu đầu tiên):
+  Bảng 0, Hàng 35, Cột 0, Para 0, Run 0 ('STT'): font=Times New Roman, size=12.0
+  Bảng 1, Hàng 1, Cột 0, Para 1, Run 0 ('(Ký và ghi rõ họ tên'): font=Times New Roman, size=11.0
+  Bảng 1, Hàng 1, Cột 0, Para 7, Run 0 ('Nguyễn Quốc Anh'): font=Times New Roman, size=11.0
+  Bảng 1, Hàng 1, Cột 1, Para 1, Run 0 ('(Ký và ghi rõ họ tên'): font=Times New Roman, size=11.0
+  Bảng 1, Hàng 2, Cột 0, Para 2, Run 0 ('(Ký và ghi rõ họ tên'): font=Times New Roman, size=11.0
+  Bảng 1, Hàng 2, Cột 1, Para 2, Run 0 ('(Ký và ghi rõ họ tên'): font=Times New Roman, size=11.0
+
+=== CHI TIẾT MỤC 10.1 ===
+Văn bản mục 10.1: 	Trong những năm gần đây, việc ứng dụng trí tuệ nhân tạo và thị giác máy tính trong nông nghiệp thông minh tại Việt Nam đang phát triển mạnh mẽ. Nhiều nghiên cứu trong nước đã tập trung vào việc ứng d...
+Các run trong mục 10.1:
+  Run 0 (italic=False, font=Times New Roman, size=13.0): '	Trong những năm gần đây, việc ứng dụng trí tuệ nhân tạo và thị giác máy tính trong nông nghiệp thông minh tại Việt Nam đang phát triển mạnh mẽ. Nhiều nghiên cứu trong nước đã tập trung vào việc ứng dụng các mô hình học máy và học sâu để phân loại và nhận diện các loài nấm, tiêu biểu như công trình của Trần Thu Hương [8] hay Nguyễn Quốc Nhựt và Dương Thị Kim Chi [9] về phân loại nấm bằng EfficientNetV2-S và Faster R-CNN. Đối với nấm Vân Chi đỏ ('
+  Run 1 (italic=True, font=Times New Roman, size=13.0): 'Pycnoporus sanguineus'
+  Run 2 (italic=False, font=Times New Roman, size=13.0): '), đây là loại nấm dược liệu quý có nhiều hoạt tính sinh học quan trọng. Tại Trường Đại học Đồng Tháp, TS. Trần Đức Tường cùng các cộng sự đã có chuỗi nghiên cứu chuyên sâu, kế thừa và phát triển qua từng năm từ quy trình nuôi trồng đến hoạt tính sinh học của loài nấm này. Khởi đầu là công trình nghiên cứu về hiệu quả thay thế mùn cưa cây cao su bằng vỏ tràm trong nuôi trồng nấm Vân Chi đỏ [1], xác lập tỷ lệ phối trộn tối ưu 60% vỏ tràm và 40% mùn cưa cao su không bổ sung dinh dưỡng giúp tăng năng suất quả thể và hiệu suất sinh học đạt 20%. Nhóm tác giả tiếp tục công bố hoạt tính kháng khuẩn của dịch chiết quả thể nấm chống lại năm chủng vi khuẩn gây bệnh phổ biến gồm '
+  Run 3 (italic=True, font=Times New Roman, size=13.0): 'E. coli'
+  Run 4 (italic=False, font=Times New Roman, size=13.0): ', '
+  Run 5 (italic=True, font=Times New Roman, size=13.0): 'P. aeruginosa'
+  Run 6 (italic=False, font=Times New Roman, size=13.0): ', '
+  Run 7 (italic=True, font=Times New Roman, size=13.0): 'S. faecalis'
+  Run 8 (italic=False, font=Times New Roman, size=13.0): ', '
+  Run 9 (italic=True, font=Times New Roman, size=13.0): 'S. aureus'
+  Run 10 (italic=False, font=Times New Roman, size=13.0): ' và '
+  Run 11 (italic=True, font=Times New Roman, size=13.0): 'K. pneumoniae'
+  Run 12 (italic=False, font=Times New Roman, size=13.0): ' với nồng độ ức chế tối thiểu MIC <= 25 mg/mL [2]. Đặc biệt, các tác dụng dược lý bảo vệ gan của cao chiết thô quả thể nấm (chủng MH225776) đã được chứng minh hiệu quả in vivo trên mô hình chuột bị tổn thương gan mạn tính gây bởi carbon tetrachloride (CCl4) ở các liều 500 và 1000 mg/kg [3], [4]. Đi sâu vào chuẩn hóa hoạt chất, Đặng Bảo Trân cùng cộng sự và TS. Trần Đức Tường đã định lượng và đánh giá hoạt tính chống oxy hóa mạnh mẽ của nhóm phenolic có trong cao chuẩn hóa quả thể nấm Vân Chi đỏ in vitro thông qua các thử nghiệm DPPH, ABTS*+ và RP [5]. Đồng thời, tác dụng hỗ trợ bảo vệ gan cấp tính trước độc tính của paracetamol bằng cách giảm hoạt độ AST, ALT huyết tương và phục hồi hàm lượng glutathione (GSH) nội sinh của cao chuẩn hóa phenolic này cũng đã được khẳng định trên thực nghiệm chuột [6]. Để hướng tới sản xuất quy mô công nghiệp, Châu Thị Kim Tươi và cộng sự cùng TS. Trần Đức Tường đã hoàn thiện quy trình chiết xuất đun cách thủy tối ưu (cồn 80°, tỷ lệ 1:10, 100°C trong 90 phút) nhằm thu nhận cao giàu triterpenoid với hàm lượng trung bình lên tới 10,38% [7]. Những kết quả này làm nổi bật tầm quan trọng của việc xác định đúng thời điểm thu hoạch tối ưu khi hàm lượng các nhóm hoạt chất phenolic và triterpenoid đạt cực đại nhằm bảo toàn giá trị y dược học của quả thể.'
+
+=== CHI TIẾT DANH MỤC TÀI LIỆU THAM KHẢO ===
+
+Tài liệu [1]: [1] T. Đ. Tường, V. T. T. Duyên, D. X. Chữ, và B. T. M. Diệu, "Hiệu quả của thay thế mùn cưa cây cao su bằng vỏ tràm trong nuôi trồng nấm vân chi đỏ (Pycnoporus sanguineus (L.: Fr.) Murrill)," Tạp chí Khoa học Trường Đại học Cần Thơ, vol. 55, số chuyên đề Công nghệ Sinh học (2), pp. 74-80, 2019. DOI: 10.22144/ctu.jsi.2019.046.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Tạp chí Khoa học Trường Đại học Cần Thơ'
+  - Run 3 (font=Times New Roman, size=13.0): 'vol. 55'
+
+Tài liệu [2]: [2] T. D. Tuong, P. H. T. Nguyen, and P. Van Hiep, "Antibacterial activity of fruiting body extracts from Pycnoporus sanguineus mushroom," Dong Thap University Journal of Science, vol. 11, no. 5, pp. 104-111, 2022. DOI: 10.52714/dthu.11.5.2022.986.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Dong Thap University Journal of Science'
+  - Run 3 (font=Times New Roman, size=13.0): 'vol. 11'
+
+Tài liệu [3]: [3] V. T. M. Thư, T. Đ. Tường, N. T. N. Vân, và D. X. Chữ, "Nghiên cứu tác dụng bảo vệ gan của cao chiết nấm Vân Chi đỏ (Pycnoporus sanguineus) bằng mô hình gây tổn thương gan in vivo," Tạp chí Y Dược học Cần Thơ, số 64, pp. 91-97, 2023. DOI: 10.58490/ctump.2023i64.1342.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Tạp chí Y Dược học Cần Thơ'
+
+Tài liệu [4]: [4] L. N. Trường, L. B. Ngân, T. L. Q. Như, T. T. Cơ, Đ. D. Khánh, N. N. N. Thảo, T. Đ. Tường, và D. X. Chữ, "Nghiên cứu chức năng bảo vệ gan của cao chiết nấm Vân Chi đỏ (Pycnoporus sanguineus)," Tạp chí Y Dược học Cần Thơ, số 69, pp. 177-184, 2023. DOI: 10.58490/ctump.2023i69.1783.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Tạp chí Y Dược học Cần Thơ'
+
+Tài liệu [5]: [5] Đ. B. Trân, N. T. N. Vân, Đ. D. Khánh, D. T. Ngân, Đ. T. T. Mai, P. T. Toàn, L. N. Y. Linh, C. Y. Linh, T. Đ. Tường, và D. X. Chữ, "Đánh giá tác dụng chống oxy hóa in vitro của cao chuẩn hóa quả thể nấm Vân Chi đỏ (Pycnoporus sanguineus MH225776)," Tạp chí Y Dược học Cần Thơ, số 79, pp. 142-149, 2024. DOI: 10.58490/ctump.2024i79.2941.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Tạp chí Y Dược học Cần Thơ'
+
+Tài liệu [6]: [6] T. H. Đạt, V. T. M. Thư, N. V. Luân, T. Đ. Tường, N. T. N. Vân, và D. X. Chữ, "Nghiên cứu tác dụng bảo vệ gan của cao chuẩn hóa chứa nhóm phenolic từ nấm Vân Chi đỏ (Pycnoporus sanguineus) trên chuột nhắt trắng," Tạp chí Y Dược học Cần Thơ, số 82, pp. 19-25, 2024. DOI: 10.58490/ctump.2024i82.3144.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Tạp chí Y Dược học Cần Thơ'
+
+Tài liệu [7]: [7] C. T. K. Tươi, N. T. N. Vân, D. T. Ngân, T. Đ. Tường, Đ. T. T. Liêm, P. L. T. Trúc, L. N. Ngà, và T. T. M. Nương, "Xây dựng quy trình chiết xuất cao giàu triterpenoid từ nấm Vân Chi đỏ (Pycnoporus sanguineus)," Tạp chí Y Dược học Cần Thơ, số 92, pp. 98-105, 2025. DOI: 10.58490/ctump.2025i92.3905.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Tạp chí Y Dược học Cần Thơ'
+
+Tài liệu [8]: [8] T. T. Hương, "Ứng dụng mô hình học máy Faster R-CNN phát hiện nấm ăn được và không ăn được," Tạp chí Khoa học Đại học Thủ Dầu Một, số 5(72), pp. 27-37, 2024.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Tạp chí Khoa học Đại học Thủ Dầu Một'
+
+Tài liệu [9]: [9] N. Q. Nhựt và D. T. K. Chi, "Nhận dạng hình ảnh nấm dựa trên mô hình học sâu EfficientNetV2-S," Tạp chí Khoa học Đại học Thủ Dầu Một, vol. 82, no. 3, pp. 206-216, 2026. DOI: 10.37550/tdmu.EJS/V2026.03.763.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Tạp chí Khoa học Đại học Thủ Dầu Một'
+  - Run 3 (font=Times New Roman, size=13.0): 'vol. 82'
+
+Tài liệu [10]: [10] M. H. Ahmad, S. R. Sohag, S. Bormon, H. R. Shishir, Rimon, and S. H. Antar, "AI-driven mycology: transfer learning for automated mushroom species identification," in Proceedings of IEEE International Conference on Computing, Applications and Systems (COMPAS), 2024, pp. 1-9. DOI: 10.1109/COMPAS63459.2024.10796621.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Proceedings of IEEE International Conference on Computing, Applications and Systems (COMPAS)'
+
+Tài liệu [11]: [11] J. M. Kerta, A. H. Rangkuti, S. L. Lau, A. Kurniawan, M. Gabriela, and A. Tandianto, "Improving Accuracy through Optimal Use of Deep Learning Techniques for Mushroom Image Classification", JOIV: International Journal on Informatics Visualization, vol. 9, no. 3, pp. 1298-1309, 2025. DOI: 10.30630/joiv.9.3.2820.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'JOIV: International Journal on Informatics Visualization'
+  - Run 3 (font=Times New Roman, size=13.0): 'vol. 9'
+
+Tài liệu [12]: [12] I. M. I'tisyam, R. N. Wijaya, and R. Pradila, "Implementation of Deep Learning for Classification of Mushroom Using the CNN Algorithm," International Journal of Informatics and Computation, vol. 5, no. 1, pp. 1-9, 2023. DOI: 10.35842/ijicom.v5i1.42.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'International Journal of Informatics and Computation'
+  - Run 3 (font=Times New Roman, size=13.0): 'vol. 5'
+
+Tài liệu [13]: [13] M. W. Ketwongsa, "Comparing different of deep learning models for classification mushroom morphology," Master's thesis, Computer Science, Graduate School, Khon Kaen University, Thailand, 2022.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Master's thesis'
+
+Tài liệu [14]: [14] Y. Zhang et al., "Mushroom-YOLO: A deep learning-based method for shiitake mushroom growth recognition," Computers and Electronics in Agriculture, vol. 211, p. 108000, 2023. DOI: 10.1016/j.compag.2023.108000.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Computers and Electronics in Agriculture'
+  - Run 3 (font=Times New Roman, size=13.0): 'vol. 211'
+
+Tài liệu [15]: [15] H. Wang et al., "MYOLO: A lightweight and efficient network for fresh shiitake mushroom detection," Agronomy, vol. 14, no. 2, p. 280, 2024. DOI: 10.3390/agronomy14020280.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Agronomy'
+  - Run 3 (font=Times New Roman, size=13.0): 'vol. 14'
+
+Tài liệu [16]: [16] C. Lu et al., "CNN-based localization and growth measurement system for greenhouse mushrooms," Smart Agricultural Technology, vol. 5, p. 100100, 2023. DOI: 10.1016/j.atech.2023.100100.
+Các run in nghiêng:
+  - Run 1 (font=Times New Roman, size=13.0): 'Smart Agricultural Technology'
+  - Run 3 (font=Times New Roman, size=13.0): 'vol. 5'

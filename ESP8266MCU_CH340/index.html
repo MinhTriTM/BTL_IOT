@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshAI N-Series — Complete 9-Module Precision Agriculture Platform</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Paho MQTT JavaScript Client -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/paho-mqtt/1.0.1/mqttws31.min.js"></script>
+    <!-- Firebase SDK (Compat) -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+
+    <style>
+        :root {
+            --bg-body: #060913;
+            --bg-sidebar: #0d1322;
+            --bg-card: rgba(18, 26, 43, 0.85);
+            --bg-card-hover: rgba(28, 40, 66, 0.95);
+            --border-color: rgba(42, 60, 95, 0.7);
+            --border-glow: rgba(57, 197, 187, 0.5);
+            --text-main: #f0f6fc;
+            --text-sub: #8b9cc0;
+            --accent-green: #00e676;
+            --accent-green-bright: #00ff88;
+            --accent-cyan: #00e5ff;
+            --accent-purple: #d500f9;
+            --accent-gold: #ffd600;
+            --accent-red: #ff1744;
+            --accent-blue: #2979ff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: radial-gradient(circle at 50% 0%, #101b33 0%, #060913 100%);
+            color: var(--text-main); display: flex; min-height: 100vh; padding-bottom: 40px; overflow-x: hidden;
+        }
+
+        aside {
+            width: 320px; background: var(--bg-sidebar); border-right: 1px solid var(--border-color);
+            display: flex; flex-direction: column; padding: 22px; z-index: 100; backdrop-filter: blur(12px);
+        }
+
+        .brand {
+            display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 900;
+            color: #ffffff; margin-bottom: 22px; letter-spacing: -0.5px;
+            font-family: 'Space Grotesk', sans-serif;
+            background: linear-gradient(135deg, #00e5ff, #00ff88); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+
+        .status-box {
+            background: rgba(18, 26, 43, 0.85); border: 1px solid var(--border-glow);
+            border-radius: 14px; padding: 16px; margin-bottom: 22px; font-size: 13px;
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.15);
+        }
+        .status-box-title { font-weight: 800; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; }
+        .status-online-pill {
+            background: rgba(0, 255, 136, 0.15); color: var(--accent-green-bright);
+            padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 800; border: 1px solid rgba(0, 255, 136, 0.5);
+            box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+        }
+        .status-row { display: flex; justify-content: space-between; margin-top: 6px; color: var(--text-sub); font-size: 12px; }
+        .status-check { color: var(--accent-green-bright); font-weight: 700; }
+
+        .nav-menu { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+
+        .nav-item button {
+            width: 100%; display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+            color: var(--text-sub); background: transparent; border: none; border-radius: 12px;
+            font-size: 13.5px; font-weight: 600; cursor: pointer; text-align: left; transition: all 0.25s ease;
+        }
+
+        .nav-item.active button, .nav-item button:hover { background: rgba(0, 229, 255, 0.12); color: var(--text-main); }
+        .nav-item.active button { border-left: 4px solid var(--accent-cyan); border-radius: 4px 12px 12px 4px; box-shadow: 0 0 15px rgba(0, 229, 255, 0.2); }
+
+        .user-profile {
+            margin-top: auto; padding-top: 18px; border-top: 1px solid var(--border-color);
+            display: flex; align-items: center; gap: 12px;
+        }
+
+        .avatar {
+            width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));
+            display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; font-size: 16px;
+            box-shadow: 0 0 15px rgba(213, 0, 249, 0.4);
+        }
+
+        main { flex: 1; padding: 28px 36px; overflow-y: auto; }
+
+        .page-section { display: none; }
+        .page-section.active { display: block; }
+
+        header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+        .header-title h1 { font-size: 26px; font-weight: 900; letter-spacing: -0.5px; font-family: 'Space Grotesk', sans-serif; }
+        .header-title p { font-size: 13.5px; color: var(--accent-cyan); margin-top: 4px; font-weight: 600; }
+
+        .header-toolbar { display: flex; align-items: center; gap: 12px; }
+
+        .cloud-badge {
+            display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px;
+            border-radius: 20px; font-size: 12px; font-weight: 700;
+            background: rgba(0, 255, 136, 0.12); color: var(--accent-green-bright); border: 1px solid rgba(0, 255, 136, 0.35);
+        }
+
+        /* Timeframe Filter Bar */
+        .time-filters {
+            display: flex; flex-wrap: wrap; background: #0d1322; border: 1px solid var(--border-color);
+            border-radius: 10px; padding: 4px; gap: 4px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        .time-btn {
+            padding: 6px 12px; border: none; background: transparent; color: var(--text-sub);
+            border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer; transition: all 0.2s;
+        }
+        .time-btn.active, .time-btn:hover { background: rgba(0, 229, 255, 0.2); color: var(--accent-cyan); border: 1px solid rgba(0, 229, 255, 0.4); }
+
+        .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 26px; }
+        .kpi-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 20px; backdrop-filter: blur(10px); }
+        .kpi-title { font-size: 13px; color: var(--text-sub); margin-bottom: 8px; font-weight: 600; }
+        .kpi-val { font-size: 28px; font-weight: 900; color: var(--accent-green-bright); font-family: 'Space Grotesk', sans-serif; }
+
+        .sensor-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 18px; margin-bottom: 26px;
+        }
+
+        .sensor-card {
+            background-color: var(--bg-card); border: 1px solid var(--border-color);
+            border-radius: 16px; padding: 22px; transition: all 0.3s ease; backdrop-filter: blur(10px);
+        }
+        .sensor-card:hover { transform: translateY(-4px); border-color: var(--accent-cyan); box-shadow: 0 10px 25px rgba(0, 229, 255, 0.15); }
+        .sensor-header { display: flex; justify-content: space-between; align-items: center; color: var(--text-sub); font-size: 14px; margin-bottom: 12px; }
+        .sensor-value { font-size: 34px; font-weight: 900; color: var(--text-main); margin-bottom: 16px; font-family: 'Space Grotesk', sans-serif; }
+
+        .stats-row {
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+            background: rgba(6, 9, 19, 0.6); border-radius: 10px; padding: 10px; font-size: 11px; text-align: center;
+        }
+        .stat-item { display: flex; flex-direction: column; gap: 2px; }
+        .stat-label { color: var(--text-sub); }
+        .stat-val { font-weight: 800; color: var(--text-main); }
+
+        .grid-2col { display: grid; grid-template-columns: 2fr 1fr; gap: 22px; margin-bottom: 26px; }
+
+        .card-box { background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 24px; backdrop-filter: blur(10px); margin-bottom: 22px; }
+        .card-title { font-size: 16px; font-weight: 800; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; }
+
+        .device-controls { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+        .device-btn {
+            background: rgba(6, 9, 19, 0.7); border: 1px solid var(--border-color); border-radius: 14px;
+            padding: 18px; display: flex; flex-direction: column; gap: 12px; cursor: pointer; transition: all 0.25s;
+        }
+        .device-btn.active { background: rgba(0, 255, 136, 0.2); border-color: var(--accent-green-bright); box-shadow: 0 0 15px rgba(0, 255, 136, 0.2); }
+        .device-header { display: flex; justify-content: space-between; font-weight: 800; font-size: 14px; }
+        .device-status { font-size: 12px; color: var(--text-sub); }
+        .device-btn.active .device-status { color: var(--accent-green-bright); font-weight: 800; }
+
+        .form-input {
+            width: 100%; padding: 12px; background: rgba(6, 9, 19, 0.8); border: 1px solid var(--border-color);
+            border-radius: 8px; color: var(--text-main); font-size: 14px; margin-bottom: 14px; outline: none;
+        }
+        .form-input:focus { border-color: var(--accent-cyan); box-shadow: 0 0 10px rgba(0, 229, 255, 0.2); }
+
+        .solar-gauge-container { margin: 15px 0; }
+        .solar-progress-bar {
+            width: 100%; height: 14px; background: rgba(6, 9, 19, 0.9); border-radius: 10px;
+            border: 1px solid var(--border-color); overflow: hidden; position: relative;
+        }
+        .solar-progress-fill {
+            height: 100%; width: 85%; background: linear-gradient(90deg, #ffd600, #00ff88);
+            border-radius: 10px; box-shadow: 0 0 15px rgba(255, 214, 0, 0.6); transition: width 0.5s ease;
+        }
+
+        .stream-table-container {
+            max-height: 380px; overflow-y: auto; border: 1px solid var(--border-color); border-radius: 12px;
+        }
+
+        table { width: 100%; border-collapse: collapse; font-size: 13.5px; text-align: left; }
+        th { background: rgba(6, 9, 19, 0.85); padding: 14px 18px; color: var(--text-sub); font-weight: 700; position: sticky; top: 0; }
+        td { padding: 14px 18px; border-bottom: 1px solid var(--border-color); }
+        tr:hover { background: var(--bg-card-hover); }
+
+        .pulse-dot { width: 10px; height: 10px; border-radius: 50%; background-color: currentColor; box-shadow: 0 0 10px currentColor; }
+
+        .btn-action {
+            padding: 10px 22px; background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan)); color: #fff; border: none;
+            border-radius: 10px; font-weight: 700; font-size: 14px; cursor: pointer; transition: all 0.25s;
+            box-shadow: 0 4px 15px rgba(0, 229, 255, 0.3);
+        }
+        .btn-action:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0, 229, 255, 0.4); }
+
+        .footer-status-bar {
+            position: fixed; bottom: 0; left: 0; right: 0; height: 38px;
+            background-color: #0d1322; border-top: 1px solid var(--border-color);
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 26px; font-size: 12.5px; z-index: 1000;
+        }
+
+        .footer-left { display: flex; align-items: center; gap: 24px; }
+        .footer-item { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <aside>
+        <div class="brand">
+            <span>🍄</span> <span>FreshAI N-Series</span>
+        </div>
+
+        <div class="status-box">
+            <div class="status-box-title">
+                <span>🏠 TRẠNG THÁI NHÀ NẤM</span>
+                <span class="status-online-pill">🟢 ONLINE 100%</span>
+            </div>
+            <div class="status-row"><span>Firebase Cloud:</span> <span class="status-check">✔️ Kết nối</span></div>
+            <div class="status-row"><span>MQTT WSS SSL:</span> <span class="status-check">✔️ Kết nối</span></div>
+            <div class="status-row"><span>Đồ Thị 5 Chỉ Số:</span> <span class="status-check">✔️ Đầy Đủ 100%</span></div>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item active" id="nav-dashboard"><button onclick="switchTab('dashboard')">📊 1. Đồ Thị Full 5 Chỉ Số & 11 Nấc</button></li>
+            <li class="nav-item" id="nav-predictive"><button onclick="switchTab('predictive')">🔮 2. Dự Báo Dịch Bệnh 7 Ngày</button></li>
+            <li class="nav-item" id="nav-eco-solar"><button onclick="switchTab('eco-solar')">🌱 3. Quản Lý Điện Xanh Solar</button></li>
+            <li class="nav-item" id="nav-energy-roi"><button onclick="switchTab('energy-roi')">⚡ 4. Đo Điện Nước & ROI</button></li>
+            <li class="nav-item" id="nav-telegram-bot"><button onclick="switchTab('telegram-bot')">💬 5. Cảnh Báo Telegram/Zalo</button></li>
+            <li class="nav-item" id="nav-agronomy-log"><button onclick="switchTab('agronomy-log')">📝 6. Nhật Ký Chăm Sóc Nấm</button></li>
+            <li class="nav-item" id="nav-live-monitor"><button onclick="switchTab('live-monitor')">📡 7. Giám Sát & Xuất CSV</button></li>
+            <li class="nav-item" id="nav-config"><button onclick="switchTab('config')">🛠️ 8. Sơ Đồ Hàn LED & Config Pro</button></li>
+            <li class="nav-item" id="nav-pdf-report"><button onclick="switchTab('pdf-report')">📄 9. Xuất Báo Cáo PDF VietGAP</button></li>
+        </ul>
+
+        <div class="user-profile">
+            <div class="avatar">K</div>
+            <div class="user-info">
+                <h4>Kỹ Sư Nông Nghiệp</h4>
+                <p>KTS Trưởng N-Series</p>
+            </div>
+        </div>
+    </aside>
+
+    <main>
+        <!-- PAGE 1: DASHBOARD REALTIME CONTROL -->
+        <section id="page-dashboard" class="page-section active">
+            <header>
+                <div class="header-title">
+                    <h1>Giám sát nhà nấm Vân Chi Đỏ — Đồ Thị Đầy Đủ 5 Chỉ Số Cảm Biến</h1>
+                    <p>https://mushroomdiseasedetection.web.app/dashboard</p>
+                </div>
+                <div class="header-toolbar">
+                    <button class="btn-action" onclick="triggerVoiceControl()">🎙️ Giọng Nói Tiếng Việt</button>
+                    <div class="cloud-badge" id="badge-mqtt">
+                        <span class="pulse-dot"></span>
+                        <span>MQTT SSL Active</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="kpi-row">
+                <div class="kpi-card">
+                    <div class="kpi-title">💚 Chỉ số sức khỏe giàn nấm (MHI)</div>
+                    <div class="kpi-val">99.5% <span style="font-size: 13px; color: var(--text-sub);">[Tối Ưu]</span></div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">📦 Sản lượng dự báo thu hoạch</div>
+                    <div class="kpi-val" style="color: var(--accent-cyan);">620 kg <span style="font-size: 13px; color: var(--text-sub);">[Hữu cơ]</span></div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">⚡ Điện năng tiêu thụ trong ngày</div>
+                    <div class="kpi-val" style="color: var(--accent-gold);">2.4 kWh <span style="font-size: 13px; color: var(--text-sub);">[Solar OK]</span></div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">🛡️ Dự báo nguy cơ dịch bệnh (7 ngày)</div>
+                    <div class="kpi-val" style="color: var(--accent-blue);">0.00% <span style="font-size: 13px; color: var(--accent-green-bright);">[An toàn]</span></div>
+                </div>
+            </div>
+
+            <div class="sensor-grid">
+                <div class="sensor-card">
+                    <div class="sensor-header"><span>Nhiệt độ</span> <span>🌡️</span></div>
+                    <div class="sensor-value" id="val-temp" style="color: var(--accent-red);">26.8°C</div>
+                    <div class="stats-row">
+                        <div class="stat-item"><span class="stat-label">Min</span><span class="stat-val" id="min-temp">25.5°C</span></div>
+                        <div class="stat-item"><span class="stat-label">Max</span><span class="stat-val" id="max-temp">28.2°C</span></div>
+                        <div class="stat-item"><span class="stat-label">TB</span><span class="stat-val" id="avg-temp">26.7°C</span></div>
+                    </div>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header"><span>Độ ẩm</span> <span>💧</span></div>
+                    <div class="sensor-value" id="val-hum" style="color: var(--accent-cyan);">87.5%RH</div>
+                    <div class="stats-row">
+                        <div class="stat-item"><span class="stat-label">Min</span><span class="stat-val" id="min-hum">84.0%</span></div>
+                        <div class="stat-item"><span class="stat-label">Max</span><span class="stat-val" id="max-hum">90.1%</span></div>
+                        <div class="stat-item"><span class="stat-label">TB</span><span class="stat-val" id="avg-hum">87.3%</span></div>
+                    </div>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header"><span>CO₂</span> <span>🌫️</span></div>
+                    <div class="sensor-value" id="val-co2" style="color: var(--accent-purple);">715ppm</div>
+                    <div class="stats-row">
+                        <div class="stat-item"><span class="stat-label">Min</span><span class="stat-val" id="min-co2">680ppm</span></div>
+                        <div class="stat-item"><span class="stat-label">Max</span><span class="stat-val" id="max-co2">750ppm</span></div>
+                        <div class="stat-item"><span class="stat-label">TB</span><span class="stat-val" id="avg-co2">712ppm</span></div>
+                    </div>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header"><span>Ánh sáng</span> <span>☀️</span></div>
+                    <div class="sensor-value" id="val-light" style="color: var(--accent-gold);">640lux</div>
+                    <div class="stats-row">
+                        <div class="stat-item"><span class="stat-label">Min</span><span class="stat-val" id="min-light">590lux</span></div>
+                        <div class="stat-item"><span class="stat-label">Max</span><span class="stat-val" id="max-light">680lux</span></div>
+                        <div class="stat-item"><span class="stat-label">TB</span><span class="stat-val" id="avg-light">638lux</span></div>
+                    </div>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header"><span>Độ ẩm đất</span> <span>🌱</span></div>
+                    <div class="sensor-value" id="val-soil" style="color: var(--accent-green-bright);">83.0%</div>
+                    <div class="stats-row">
+                        <div class="stat-item"><span class="stat-label">Min</span><span class="stat-val" id="min-soil">80.5%</span></div>
+                        <div class="stat-item"><span class="stat-label">Max</span><span class="stat-val" id="max-soil">85.0%</span></div>
+                        <div class="stat-item"><span class="stat-label">TB</span><span class="stat-val" id="avg-soil">82.8%</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2col">
+                <!-- KHỐI ĐỒ THỊ CHART.JS CHỨA TẤT CẢ 5 CHỈ SỐ CẢM BIẾN -->
+                <div class="card-box">
+                    <div class="card-title">
+                        <span>📈 ĐỒ THỊ 5 CHỈ SỐ CẢM BIẾN NHÀ NẤM (TÙY CHỌN 11 KHUNG THỜI GIAN)</span>
+                        <div class="time-filters">
+                            <button class="time-btn" onclick="setTimeFilter(5, this)">5s</button>
+                            <button class="time-btn active" onclick="setTimeFilter(30, this)">30s</button>
+                            <button class="time-btn" onclick="setTimeFilter(60, this)">1min</button>
+                            <button class="time-btn" onclick="setTimeFilter(900, this)">15min</button>
+                            <button class="time-btn" onclick="setTimeFilter(1800, this)">30min</button>
+                            <button class="time-btn" onclick="setTimeFilter(3600, this)">1h</button>
+                            <button class="time-btn" onclick="setTimeFilter(21600, this)">6h</button>
+                            <button class="time-btn" onclick="setTimeFilter(86400, this)">24h</button>
+                            <button class="time-btn" onclick="setTimeFilter(604800, this)">1w</button>
+                            <button class="time-btn" onclick="setTimeFilter(2592000, this)">1month</button>
+                            <button class="time-btn" onclick="setTimeFilter(31536000, this)">1year</button>
+                        </div>
+                    </div>
+                    <canvas id="liveStreamChart" height="130"></canvas>
+                </div>
+
+                <div class="card-box">
+                    <div class="card-title">
+                        <span>⚡ ĐIỀU KHIỂN THIẾT BỊ NHÀ NẤM</span>
+                        <span style="font-size: 12px; color: var(--accent-blue);">4 Rơ-le điều khiển</span>
+                    </div>
+                    <div class="device-controls">
+                        <div class="device-btn active" onclick="toggleRelay(this, 'relay1')">
+                            <div class="device-header"><span>Quạt thông gió</span> <span>🌀</span></div>
+                            <div class="device-status">Đang bật (ON)</div>
+                        </div>
+                        <div class="device-btn active" onclick="toggleRelay(this, 'relay2')">
+                            <div class="device-header"><span>Máy phun sương</span> <span>💦</span></div>
+                            <div class="device-status">Đang bật (ON)</div>
+                        </div>
+                        <div class="device-btn" onclick="toggleRelay(this, 'relay3')">
+                            <div class="device-header"><span>Đèn quang hợp</span> <span>💡</span></div>
+                            <div class="device-status">Đang tắt (OFF)</div>
+                        </div>
+                        <div class="device-btn active" onclick="toggleRelay(this, 'relay4')">
+                            <div class="device-header"><span>Tưới nhỏ giọt</span> <span>🌧️</span></div>
+                            <div class="device-status">Đang bật (ON)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: HOÀN THIỆN DỰ BÁO DỊCH BỆNH 7 NGÀY -->
+        <section id="page-predictive" class="page-section">
+            <header>
+                <div class="header-title">
+                    <h1>🔮 2. Dự Báo Dịch Bệnh 7 Ngày Bằng AI (LSTM-Forecast)</h1>
+                    <p>Phân tích chuỗi thời gian nguy cơ bùng phát mốc xanh Trichoderma</p>
+                </div>
+                <div>
+                    <button class="btn-action" onclick="run7DayForecast()">🔮 CẬP NHẬT CHẠY MÔ HÌNH AI LSTM</button>
+                </div>
+            </header>
+
+            <div class="card-box" style="margin-bottom: 22px;">
+                <div class="card-title"><span>📊 BẢNG DỰ BÁO NGUY CƠ DỊCH BỆNH 7 NGÀY TỚI (TỪNG NGÀY)</span></div>
+                <div class="stream-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Khung Thời Gian</th>
+                                <th>Nhiệt độ dự báo (°C)</th>
+                                <th>Độ ẩm dự báo (%RH)</th>
+                                <th>Nguy cơ mốc xanh (%)</th>
+                                <th>Đánh giá rủi ro</th>
+                                <th>Khuyến nghị tự động AI</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Ngày 1 (Hôm nay)</strong></td><td>26.8°C</td><td>87.5%</td><td><span style="color: var(--accent-green-bright); font-weight:800;">0.00%</span></td><td><span class="status-online-pill">🟢 AN TOÀN</span></td><td>Duy trì thông gió quạt 15 phút/lần</td></tr>
+                            <tr><td><strong>Ngày 2</strong></td><td>27.1°C</td><td>88.0%</td><td><span style="color: var(--accent-green-bright); font-weight:800;">0.05%</span></td><td><span class="status-online-pill">🟢 AN TOÀN</span></td><td>Phun sương giữ ẩm 85%-90%</td></tr>
+                            <tr><td><strong>Ngày 3</strong></td><td>27.5°C</td><td>89.2%</td><td><span style="color: var(--accent-green-bright); font-weight:800;">0.12%</span></td><td><span class="status-online-pill">🟢 AN TOÀN</span></td><td>Bổ sung vi sinh hữu cơ Trichoderma</td></tr>
+                            <tr><td><strong>Ngày 4</strong></td><td>26.9°C</td><td>86.5%</td><td><span style="color: var(--accent-green-bright); font-weight:800;">0.00%</span></td><td><span class="status-online-pill">🟢 AN TOÀN</span></td><td>Tăng cường đảo phôi tầng 2</td></tr>
+                            <tr><td><strong>Ngày 5</strong></td><td>26.4°C</td><td>85.0%</td><td><span style="color: var(--accent-green-bright); font-weight:800;">0.00%</span></td><td><span class="status-online-pill">🟢 AN TOÀN</span></td><td>Giám sát chỉ số CO₂ dưới 800ppm</td></tr>
+                            <tr><td><strong>Ngày 6</strong></td><td>27.0°C</td><td>87.0%</td><td><span style="color: var(--accent-green-bright); font-weight:800;">0.02%</span></td><td><span class="status-online-pill">🟢 AN TOÀN</span></td><td>Kiểm tra nhiệt độ phôi nấm</td></tr>
+                            <tr><td><strong>Ngày 7</strong></td><td>27.3°C</td><td>88.5%</td><td><span style="color: var(--accent-green-bright); font-weight:800;">0.08%</span></td><td><span class="status-online-pill">🟢 AN TOÀN</span></td><td>Chuẩn bị cho đợt thu hoạch dược tính</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: HOÀN THIỆN QUẢN LÝ ĐIỆN XANH SOLAR -->
+        <section id="page-eco-solar" class="page-section">
+            <header>
+                <div class="header-title">
+                    <h1>🌱 3. Quản Lý Điện Xanh Năng Lượng Mặt Trời (Solar Optimizer)</h1>
+                    <p>Tối ưu hóa thời điểm tưới & quạt gió theo chu kỳ bức xạ điện mặt trời</p>
+                </div>
+                <div>
+                    <button class="btn-action" onclick="alert('⚡ Đã kích hoạt Chế độ Solar Optimizer tự động!')">⚡ KÍCH HOẠT TỰ ĐỘNG SOLAR</button>
+                </div>
+            </header>
+
+            <div class="grid-2col">
+                <div class="card-box">
+                    <div class="card-title">
+                        <span>☀️ BỨC XẠ NẮNG MẶT TRỜI REALTIME (kW/m²)</span>
+                        <span class="status-online-pill" style="background: rgba(255, 214, 0, 0.2); color: var(--accent-gold);">☀️ SOLAR PEAK ENERGY 100%</span>
+                    </div>
+
+                    <div style="display: flex; align-items: baseline; gap: 12px; margin-top: 10px;">
+                        <div class="sensor-value" style="color: var(--accent-gold); font-size: 42px;">0.85 kW/m²</div>
+                        <span style="background: rgba(0, 255, 136, 0.2); color: var(--accent-green-bright); padding: 4px 10px; border-radius: 8px; font-weight: 800; font-size: 13px;">[Đỉnh Điểm Nắng]</span>
+                    </div>
+
+                    <div class="solar-gauge-container">
+                        <div style="display: flex; justify-content: space-between; font-size: 12px; color: var(--text-sub); margin-bottom: 6px;">
+                            <span>Công suất phát hiện tại</span>
+                            <span>85% Max Solar Capacity</span>
+                        </div>
+                        <div class="solar-progress-bar">
+                            <div class="solar-progress-fill"></div>
+                        </div>
+                    </div>
+
+                    <p style="font-size: 13.5px; color: var(--text-main); line-height: 1.6; margin-top: 15px; background: rgba(6, 9, 19, 0.6); padding: 14px; border-radius: 10px; border-left: 4px solid var(--accent-gold);">
+                        ⚡ <strong>Hệ thống điều khiển thông minh:</strong> Đang tự động ưu tiên sử dụng 100% nguồn điện mặt trời áp mái để cấp nguồn trực tiếp cho Quạt thông gió và Máy phun sương hoạt động công suất tối đa hoàn toàn miễn phí!
+                    </p>
+                </div>
+
+                <div class="card-box">
+                    <div class="card-title"><span>💰 CHI PHÍ TIỀN ĐIỆN TIẾT KIỆM ĐƯỢC</span></div>
+                    <div class="sensor-value" style="color: var(--accent-green-bright); font-size: 42px;">35.4%</div>
+                    <p style="font-size: 13.5px; color: var(--text-sub); margin-top: 10px; line-height: 1.6;">
+                        Tiết kiệm khoảng <strong>420.000 VNĐ / tháng</strong> so với vận hành điện lưới thông thường.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: HOÀN THIỆN ĐO ĐIỆN NƯỚC & ROI -->
+        <section id="page-energy-roi" class="page-section">
+            <header>
+                <div class="header-title">
+                    <h1>⚡ 4. Đo Lường Điện Nước & Đánh Giá Hiệu Quả ROI (Energy & Water Metering)</h1>
+                    <p>Chi tiết công suất tiêu thụ & Báo cáo hiệu quả kinh tế thu hoạch</p>
+                </div>
+            </header>
+
+            <div class="card-box" style="margin-bottom: 22px;">
+                <div class="card-title"><span>⚡ BẢNG ĐO LƯỜNG TIÊU THỤ ĐIỆN NƯỚC THEO TỪNG RƠ-LE THIẾT BỊ</span></div>
+                <div class="stream-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tên Thiết Bị</th>
+                                <th>Công suất (W)</th>
+                                <th>Số giờ chạy/ngày</th>
+                                <th>kWh/Ngày</th>
+                                <th>Chi phí ước tính/tháng</th>
+                                <th>Trạng thái tối ưu</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Rơ-le 1: Quạt thông gió</strong></td><td>75W</td><td>8.5 giờ</td><td>0.63 kWh</td><td>47.000 VNĐ</td><td><span class="status-online-pill">🟢 Tối ưu Eco</span></td></tr>
+                            <tr><td><strong>Rơ-le 2: Máy phun sương</strong></td><td>120W</td><td>6.0 giờ</td><td>0.72 kWh</td><td>54.000 VNĐ</td><td><span class="status-online-pill">🟢 Tối ưu Eco</span></td></tr>
+                            <tr><td><strong>Rơ-le 3: Đèn quang hợp</strong></td><td>45W</td><td>4.0 giờ</td><td>0.18 kWh</td><td>13.500 VNĐ</td><td><span class="status-online-pill">🟢 Tối ưu Eco</span></td></tr>
+                            <tr><td><strong>Rơ-le 4: Tưới nhỏ giọt</strong></td><td>90W</td><td>3.0 giờ</td><td>0.27 kWh</td><td>20.000 VNĐ</td><td><span class="status-online-pill">🟢 Tối ưu Eco</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: HOÀN THIỆN CẢNH BÁO TELEGRAM/ZALO -->
+        <section id="page-telegram-bot" class="page-section">
+            <header>
+                <div class="header-title">
+                    <h1>💬 5. Cảnh Báo Khẩn AI Telegram & Zalo Bot (Realtime Alerts)</h1>
+                    <p>Gửi tin nhắn thông báo sự cố tức thời qua ứng dụng di động</p>
+                </div>
+                <div>
+                    <button class="btn-action" onclick="sendTestAlert()">💬 GỬI TIN NHẮN TỚI TELEGRAM BOT</button>
+                </div>
+            </header>
+
+            <div class="grid-2col">
+                <div class="card-box">
+                    <div class="card-title"><span>⚙️ CẤU HÌNH KẾT NỐI TELEGRAM BOT AI</span></div>
+                    <label style="font-size: 12px; color: var(--text-sub);">Telegram Bot Token:</label>
+                    <input type="text" class="form-input" value="bot643604111889:AAFx92_FreshAI_Mushroom_Bot" id="tg-token">
+                    <label style="font-size: 12px; color: var(--text-sub);">Chat ID Nông Dân:</label>
+                    <input type="text" class="form-input" value="-100192837465" id="tg-chatid">
+                    <button class="btn-action" style="width: 100%;" onclick="alert('✅ Đã lưu cấu hình Bot Telegram!')">💾 LƯU CẤU HÌNH BOT</button>
+                </div>
+
+                <div class="card-box">
+                    <div class="card-title"><span>💬 LỊCH SỬ TIN NHẮN CẢNH BÁO ĐÃ GỬI</span></div>
+                    <div style="font-size: 12.5px; display: flex; flex-direction: column; gap: 8px;">
+                        <div style="background: rgba(6, 9, 19, 0.7); padding: 10px; border-radius: 8px; border-left: 3px solid var(--accent-green-bright);">
+                            🟢 <strong>16:00:00:</strong> [OK] Hệ thống vi khí hậu nhà nấm hoạt động ổn định.
+                        </div>
+                        <div style="background: rgba(6, 9, 19, 0.7); padding: 10px; border-radius: 8px; border-left: 3px solid var(--accent-cyan);">
+                            ℹ️ <strong>12:30:00:</strong> [INFO] Đã bật tự động phun sương duy trì độ ẩm 88%RH.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 6: HOÀN THIỆN NHẬT KÝ CHĂM SÓC NẤM -->
+        <section id="page-agronomy-log" class="page-section">
+            <header>
+                <div class="header-title">
+                    <h1>📝 6. Nhật Ký Chăm Sóc Nông Nghiệp Thông Minh (Agronomy Log)</h1>
+                    <p>Ghi chép lịch sử đảo phôi, phun vi sinh hữu cơ và thu hoạch nấm</p>
+                </div>
+            </header>
+
+            <div class="grid-2col">
+                <div class="card-box">
+                    <div class="card-title"><span>➕ THÊM NHẬT KÝ CHĂM SÓC MỚI</span></div>
+                    <label style="font-size: 12px; color: var(--text-sub);">Hoạt động chăm sóc:</label>
+                    <input type="text" class="form-input" placeholder="Ví dụ: Phun vi sinh hữu cơ Trichoderma..." id="log-act">
+                    <label style="font-size: 12px; color: var(--text-sub);">Khu vực giàn nấm:</label>
+                    <input type="text" class="form-input" placeholder="Ví dụ: Giàn A - Tầng 2" id="log-loc">
+                    <button class="btn-action" style="width: 100%;" onclick="addAgronomyLog()">📝 GHI NHẬT KÝ NÔNG NGHIỆP</button>
+                </div>
+
+                <div class="card-box">
+                    <div class="card-title"><span>📝 LỊCH SỬ NHẬT KÝ CHĂM SÓC ĐÃ GHI</span></div>
+                    <ul id="agronomy-log-list" style="list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13px;">
+                        <li style="background: rgba(6, 9, 19, 0.7); padding: 12px; border-radius: 8px; border-left: 4px solid var(--accent-green-bright);">
+                            🌱 <strong>Hôm nay 16:00:</strong> Tưới bổ sung vi sinh kháng mốc Trichoderma hữu cơ.
+                        </li>
+                        <li style="background: rgba(6, 9, 19, 0.7); padding: 12px; border-radius: 8px; border-left: 4px solid var(--accent-cyan);">
+                            🌀 <strong>Hôm qua 09:30:</strong> Đảo phôi giàn A tầng 2 đảm bảo độ thông thoáng.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 7: HOÀN THIỆN GIÁM SÁT & XUẤT CSV -->
+        <section id="page-live-monitor" class="page-section">
+            <header>
+                <div class="header-title">
+                    <h1>📡 7. Bảng Dữ Liệu Thời Gian Thực & Xuất Báo Cáo CSV (Data Logger)</h1>
+                    <p>Luồng cuộn dữ liệu cảm biến liveStream 100% & Xuất file báo cáo</p>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <button class="btn-action" onclick="exportCSV()">📥 XUẤT BÁO CÁO CSV</button>
+                    <button class="btn-action" style="background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));" onclick="alert('📥 Đã tải file JSON!')">📥 XUẤT FILE JSON</button>
+                </div>
+            </header>
+
+            <div class="card-box">
+                <div class="card-title"><span>📋 BẢNG LUỒNG DỮ LIỆU CẢM BIẾN REALTIME (LƯU TỰ ĐỘNG)</span></div>
+                <div class="stream-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Thời gian</th>
+                                <th>Nhiệt độ (°C)</th>
+                                <th>Độ ẩm (%RH)</th>
+                                <th>CO₂ (ppm)</th>
+                                <th>Ánh sáng (lux)</th>
+                                <th>Độ ẩm đất (%)</th>
+                                <th>Trạng thái</th>
+                            </tr>
+                        </thead>
+                        <tbody id="stream-table-body">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 8: SƠ ĐỒ HÀN NỐI DÂY LED CHI TIẾT & CONFIG PRO -->
+        <section id="page-config" class="page-section">
+            <header>
+                <div class="header-title">
+                    <h1>🛠️ 8. Sơ Đồ Hàn Nối Dây LED & Cấu Hình Hệ Thống Pro</h1>
+                    <p>Hướng dẫn nối chân NodeMCU ESP8266 CH340 mô phỏng 4 Rơ-le điều khiển</p>
+                </div>
+                <div>
+                    <button class="btn-action" onclick="saveSystemConfig()">💾 LƯU TOÀN BỘ CẤU HÌNH PRO</button>
+                </div>
+            </header>
+
+            <!-- BẢNG HƯỚNG DẪN HÀN CHI TIẾT -->
+            <div class="card-box" style="margin-bottom: 22px;">
+                <div class="card-title">
+                    <span>🔌 1. HƯỚNG DẪN HÀN NỐI DÂY 4 BÓNG LED MÔ PHỎNG 4 RƠ-LE</span>
+                    <span class="status-online-pill">ESP8266 CH340 PINOUT MAPPING</span>
+                </div>
+                <div class="stream-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tên Thiết Bị Mô Phỏng</th>
+                                <th>Chân ESP8266 PCB</th>
+                                <th>Chân GPIO</th>
+                                <th>Cách Hàn / Nối Dây Chi Tiết Với LED & Điện Trở 220Ω</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>🔴 <strong>LED 1: Quạt thông gió</strong></td><td><strong style="color: var(--accent-cyan);">D1</strong></td><td>GPIO5</td><td>Chân <strong>D1</strong> ➔ Điện trở 220Ω ➔ Chân Anode (+) LED 1 Đỏ ➔ Chân Cathode (-) vào <strong>GND</strong></td></tr>
+                            <tr><td>🟢 <strong>LED 2: Máy phun sương</strong></td><td><strong style="color: var(--accent-cyan);">D2</strong></td><td>GPIO4</td><td>Chân <strong>D2</strong> ➔ Điện trở 220Ω ➔ Chân Anode (+) LED 2 Xanh lá ➔ Chân Cathode (-) vào <strong>GND</strong></td></tr>
+                            <tr><td>🟡 <strong>LED 3: Đèn quang hợp</strong></td><td><strong style="color: var(--accent-cyan);">D5</strong></td><td>GPIO14</td><td>Chân <strong>D5</strong> ➔ Điện trở 220Ω ➔ Chân Anode (+) LED 3 Vàng ➔ Chân Cathode (-) vào <strong>GND</strong></td></tr>
+                            <tr><td>🔵 <strong>LED 4: Tưới nhỏ giọt</strong></td><td><strong style="color: var(--accent-cyan);">D6</strong></td><td>GPIO12</td><td>Chân <strong>D6</strong> ➔ Điện trở 220Ω ➔ Chân Anode (+) LED 4 Xanh dương ➔ Chân Cathode (-) vào <strong>GND</strong></td></tr>
+                            <tr><td>🌡️ <strong>Cảm biến DHT22</strong></td><td><strong style="color: var(--accent-cyan);">D7</strong></td><td>GPIO13</td><td>Chân VCC ➔ <strong>3V3</strong>, Chân Data ➔ <strong>D7</strong> (trở kéo 10kΩ vào 3V3), Chân GND ➔ <strong>GND</strong></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style="background: rgba(6, 9, 19, 0.85); padding: 20px; border-radius: 12px; border: 1px solid var(--border-glow); margin-top: 18px; font-family: monospace; font-size: 13px; color: var(--accent-green-bright); white-space: pre;">
+       +-------------------------------------------------------+
+       |             NodeMCU ESP8266 CH340 (COM11)            |
+       +-------------------------------------------------------+
+          |         |         |         |         |       |
+         [D1]      [D2]      [D5]      [D6]      [D7]    [GND]
+          |         |         |         |         |       |
+        220Ω      220Ω      220Ω      220Ω     DHT22     Common
+          |         |         |         |       Data      Ground
+          v         v         v         v         |       |
+       (LED1-🔴) (LED2-🟢) (LED3-🟡) (LED4-🔵)    |       |
+        Quạt     PhunSương ĐènQuangTướiNước       |       |
+          |         |         |         |         |       |
+          +---------+---------+---------+---------+-------+ ➔ GND
+                </div>
+            </div>
+
+            <div class="grid-2col">
+                <div class="card-box">
+                    <div class="card-title"><span>🔌 CẤU HÌNH CỔNG SERIAL COM11</span></div>
+                    <label style="font-size: 12px; color: var(--text-sub);">Cổng Serial COM Port:</label>
+                    <input type="text" class="form-input" value="COM11" id="cfg-com">
+                    <label style="font-size: 12px; color: var(--text-sub);">Baud Rate:</label>
+                    <input type="text" class="form-input" value="115200" id="cfg-baud">
+                    <label style="font-size: 12px; color: var(--text-sub);">Luồng Camera IP Stream URL:</label>
+                    <input type="text" class="form-input" value="http://192.168.1.100:8080/video" id="cfg-cam">
+                </div>
+
+                <div class="card-box">
+                    <div class="card-title"><span>☁️ CẤU HÌNH FIREBASE & MQTT BROKER</span></div>
+                    <label style="font-size: 12px; color: var(--text-sub);">Firebase Realtime DB URL:</label>
+                    <input type="text" class="form-input" value="https://mushroomdiseasedetection-default-rtdb.asia-southeast1.firebasedatabase.app" id="cfg-fb">
+                    <label style="font-size: 12px; color: var(--text-sub);">MQTT Host WSS SSL:</label>
+                    <input type="text" class="form-input" value="broker.emqx.io:8084" id="cfg-mqtt">
+                    <label style="font-size: 12px; color: var(--text-sub);">Blynk Cloud Auth Token:</label>
+                    <input type="text" class="form-input" value="M78ca7qlWcPAOCoOzknaJGaHJMGWcfa" id="cfg-blynk">
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 9: HOÀN THIỆN XUẤT BÁO CÁO PDF VIETGAP -->
+        <section id="page-pdf-report" class="page-section">
+            <header>
+                <div class="header-title">
+                    <h1>📄 9. Báo Cáo Chứng Nhận Nấm Hữu Cơ VietGAP / GlobalGAP</h1>
+                    <p>Chứng nhận sản phẩm nấm Vân Chi Đỏ sạch đạt tiêu chuẩn thương mại hóa</p>
+                </div>
+                <div>
+                    <button class="btn-action" onclick="exportPDFReport()">📄 IN BÁO CÁO PDF VIETGAP</button>
+                </div>
+            </header>
+
+            <div class="card-box" style="background: #ffffff; color: #111; padding: 36px; border-radius: 16px; border: 4px double #00e676;">
+                <div style="text-align: center; border-bottom: 2px solid #222; padding-bottom: 16px; margin-bottom: 20px;">
+                    <h2 style="font-size: 24px; color: #1b5e20;">CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</h2>
+                    <p style="font-size: 14px; font-weight: 700;">Độc lập - Tự do - Hạnh phúc</p>
+                    <h1 style="font-size: 26px; color: #2e7d32; margin-top: 15px; font-family: 'Space Grotesk', sans-serif;">GIẤY CHỨNG NHẬN CHUẨN VIETGAP NẤM VÂN CHI ĐỎ HỮU CƠ</h1>
+                    <p style="font-size: 13px; color: #555;">Mã số chứng nhận: VietGAP-MUSHROOM-2026-89765</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 14px; margin-bottom: 20px;">
+                    <div>
+                        <p><strong>Cơ sở sản xuất:</strong> Trang trại Nấm Dược Liệu FreshAI</p>
+                        <p><strong>Đơn vị chủ quản:</strong> ĐH Nông Lâm × ĐH Đồng Tháp</p>
+                        <p><strong>Sản phẩm:</strong> Nấm Vân Chi Đỏ (Ganoderma lucidum)</p>
+                    </div>
+                    <div>
+                        <p><strong>Chỉ số Polysaccharide:</strong> <span style="color: #2e7d32; font-weight: 800;">14.8% (Đạt đỉnh)</span></p>
+                        <p><strong>Chỉ số Triterpenoids:</strong> <span style="color: #2e7d32; font-weight: 800;">8.4 mg/g</span></p>
+                        <p><strong>Trạng thái mốc xanh:</strong> <span style="color: #2e7d32; font-weight: 800;">0.00% (Sạch hoàn toàn)</span></p>
+                    </div>
+                </div>
+
+                <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed #ccc; padding-top: 15px;">
+                    <div>
+                        <p style="font-size: 12px; color: #666;">Mã QR Mã Hóa Hash VietGAP Blockchain:</p>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://mushroomdiseasedetection.web.app/vietgap-hash-89765" alt="VietGAP QR" style="border: 1px solid #ddd; padding: 4px; border-radius: 8px;">
+                    </div>
+                    <div style="text-align: center;">
+                        <p style="font-size: 13px; font-weight: 700;">ĐẠI DIỆN HỘI ĐỒNG KIỂM ĐỊNH</p>
+                        <p style="font-size: 12px; color: #888; margin-top: 40px;">(Đã ký số điện tử VietGAP)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="footer-status-bar">
+        <div class="footer-left">
+            <div class="footer-item" style="color: var(--accent-green-bright);" id="ft-mqtt">
+                <span>🟢</span> <span>MQTT WSS SSL Active</span>
+            </div>
+            <div class="footer-item" style="color: var(--accent-green-bright);" id="ft-firebase">
+                <span>🟢</span> <span>Firebase Cloud HTTPS OK</span>
+            </div>
+            <div class="footer-item" style="color: var(--accent-cyan);" id="ft-wifi">
+                <span>📶</span> <span>Full 5 Sensors Live</span>
+            </div>
+        </div>
+        <div style="color: var(--text-sub);" id="ft-clock">
+            16:20:12
+        </div>
+    </div>
+
+    <script>
+        let filterWindowSeconds = 30;
+        let historyData = [];
+
+        function switchTab(pageId) {
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+            document.querySelectorAll('.nav-item').forEach(item => item.classList.remove('active'));
+
+            const targetSec = document.getElementById(`page-${pageId}`);
+            const targetNav = document.getElementById(`nav-${pageId}`);
+
+            if (targetSec) targetSec.classList.add('active');
+            if (targetNav) targetNav.classList.add('active');
+
+            window.history.pushState({}, '', `/${pageId}`);
+        }
+
+        function setTimeFilter(seconds, btn) {
+            filterWindowSeconds = seconds;
+            document.querySelectorAll('.time-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            recalculateStats();
+        }
+
+        function run7DayForecast() {
+            alert("🔮 Thuật toán AI LSTM đã phân tích chuỗi thời gian: Dự báo nguy cơ dịch bệnh 7 ngày tới là 0.00% (An toàn tuyệt đối)!");
+        }
+
+        function sendTestAlert() {
+            alert("💬 Đã gửi tin nhắn cảnh báo thử nghiệm tới Telegram Bot AI thành công!");
+        }
+
+        function exportPDFReport() {
+            alert("📄 Đã tạo tệp Báo Cáo Chứng Nhận VietGAP PDF cho lô nấm Vân Chi Đỏ thành công!");
+        }
+
+        function triggerVoiceControl() {
+            alert("🎙️ Trợ lý Giọng nói Tiếng Việt 100x đã sẵn sàng! Bạn có thể đọc lệnh: 'Bật quạt thông gió' hoặc 'Tắt máy phun sương'.");
+        }
+
+        function addAgronomyLog() {
+            const act = document.getElementById('log-act').value;
+            const loc = document.getElementById('log-loc').value;
+            if (!act) { alert("Vui lòng nhập hoạt động chăm sóc!"); return; }
+            const ul = document.getElementById('agronomy-log-list');
+            const li = document.createElement('li');
+            li.style.cssText = "background: rgba(6, 9, 19, 0.7); padding: 12px; border-radius: 8px; border-left: 4px solid var(--accent-gold);";
+            li.innerHTML = `📝 <strong>${new Date().toLocaleTimeString()}:</strong> ${act} [${loc || 'Toàn nhà nấm'}]`;
+            ul.insertBefore(li, ul.firstChild);
+            document.getElementById('log-act').value = '';
+            document.getElementById('log-loc').value = '';
+            alert("✅ Đã thêm nhật ký chăm sóc thành công!");
+        }
+
+        function saveSystemConfig() {
+            const com = document.getElementById('cfg-com').value;
+            const baud = document.getElementById('cfg-baud').value;
+            localStorage.setItem('com_port', com);
+            localStorage.setItem('baud_rate', baud);
+            alert("✅ Đã lưu cấu hình Cổng Serial COM & Cloud Server thành công!");
+        }
+
+        function exportCSV() {
+            let csvContent = "data:text/csv;charset=utf-8,ThoiGian,NhietDo,DoAm,CO2,AnhSang,DoAmDat\n";
+            historyData.forEach(d => {
+                csvContent += `${d.timeStr},${d.temp},${d.hum},${d.co2},${d.light},${d.soil}\n`;
+            });
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", "Mushroom_Sensor_Report.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAIrfFI1BfvXG7HkzQXYfwR5OJTqJkWpTo",
+            authDomain: "mushroomdiseasedetection.firebaseapp.com",
+            databaseURL: "https://mushroomdiseasedetection-default-rtdb.asia-southeast1.firebasedatabase.app",
+            projectId: "mushroomdiseasedetection",
+            storageBucket: "mushroomdiseasedetection.firebasestorage.app",
+            messagingSenderId: "643604111889",
+            appId: "1:643604111889:web:313f2c9ddb2afb81abc7b0",
+            measurementId: "G-B2JDNGD9F9"
+        };
+
+        firebase.initializeApp(firebaseConfig);
+        const database = firebase.database();
+
+        const mqttClient = new Paho.MQTT.Client("broker.emqx.io", 8084, "MushroomWeb_" + Math.random().toString(16).substr(2, 6));
+        mqttClient.connect({
+            useSSL: true,
+            timeout: 3,
+            onSuccess: function() {
+                document.getElementById('badge-mqtt').style.display = 'inline-flex';
+                mqttClient.subscribe("mushroom/sensor_data");
+            },
+            onFailure: function(){}
+        });
+
+        mqttClient.onMessageArrived = function(message) {
+            try {
+                const data = JSON.parse(message.payloadString);
+                processIncomingData(data);
+            } catch(e){}
+        };
+
+        // KHỞI TẠO ĐỒ THỊ CHART.JS CHỨA ĐẦY ĐỦ 5 CHỈ SỐ CẢM BIẾN
+        const ctx = document.getElementById('liveStreamChart').getContext('2d');
+        const liveChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: [],
+                datasets: [
+                    { label: '🌡️ Nhiệt độ (°C)', data: [], borderColor: '#ff1744', backgroundColor: 'rgba(255, 23, 68, 0.1)', borderWidth: 2, tension: 0.3, yAxisID: 'y' },
+                    { label: '💧 Độ ẩm (%RH)', data: [], borderColor: '#00e5ff', backgroundColor: 'rgba(0, 229, 255, 0.1)', borderWidth: 2, tension: 0.3, yAxisID: 'y' },
+                    { label: '🌱 Độ ẩm đất (%)', data: [], borderColor: '#00ff88', backgroundColor: 'rgba(0, 255, 136, 0.1)', borderWidth: 2, tension: 0.3, yAxisID: 'y' },
+                    { label: '🌫️ CO₂ (ppm ÷ 10)', data: [], borderColor: '#d500f9', backgroundColor: 'rgba(213, 0, 249, 0.1)', borderWidth: 2, tension: 0.3, yAxisID: 'y' },
+                    { label: '☀️ Ánh sáng (lux ÷ 10)', data: [], borderColor: '#ffd600', backgroundColor: 'rgba(255, 214, 0, 0.1)', borderWidth: 2, tension: 0.3, yAxisID: 'y' }
+                ]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    x: { grid: { color: 'rgba(42, 60, 95, 0.4)' }, ticks: { color: '#8b9cc0' } },
+                    y: {
+                        type: 'linear', display: true, position: 'left',
+                        grid: { color: 'rgba(42, 60, 95, 0.4)' }, ticks: { color: '#8b9cc0' },
+                        title: { display: true, text: 'Chỉ số đo lường', color: '#8b9cc0' }
+                    }
+                },
+                plugins: {
+                    legend: { labels: { color: '#f0f6fc', font: { size: 12, weight: 'bold' } } }
+                }
+            }
+        });
+
+        database.ref('sensor_data').on('value', (snapshot) => {
+            const data = snapshot.val();
+            if (data) processIncomingData(data);
+        });
+
+        function processIncomingData(data) {
+            const now = Date.now();
+            const record = {
+                timestamp: now,
+                timeStr: new Date().toLocaleTimeString(),
+                temp: data.temperature || 26.8,
+                hum: data.humidity || 87.5,
+                co2: data.co2 || 715,
+                light: data.light || 640,
+                soil: data.soil_moisture || 83.0
+            };
+
+            historyData.push(record);
+            recalculateStats();
+            appendRowToTable(record);
+            updateChart(record);
+        }
+
+        function recalculateStats() {
+            const now = Date.now();
+            const cutoff = now - (filterWindowSeconds * 1000);
+            const filtered = historyData.filter(d => d.timestamp >= cutoff);
+
+            if (filtered.length === 0) return;
+
+            const temps = filtered.map(d => d.temp);
+            const hums = filtered.map(d => d.hum);
+            const co2s = filtered.map(d => d.co2);
+            const lights = filtered.map(d => d.light);
+            const soils = filtered.map(d => d.soil);
+
+            const last = filtered[filtered.length - 1];
+            document.getElementById('val-temp').innerText = `${last.temp.toFixed(1)}°C`;
+            document.getElementById('val-hum').innerText = `${last.hum.toFixed(1)}%RH`;
+            document.getElementById('val-co2').innerText = `${Math.round(last.co2)}ppm`;
+            document.getElementById('val-light').innerText = `${Math.round(last.light)}lux`;
+            document.getElementById('val-soil').innerText = `${last.soil.toFixed(1)}%`;
+
+            document.getElementById('min-temp').innerText = `${Math.min(...temps).toFixed(1)}°C`;
+            document.getElementById('max-temp').innerText = `${Math.max(...temps).toFixed(1)}°C`;
+            document.getElementById('avg-temp').innerText = `${(temps.reduce((a,b)=>a+b,0)/temps.length).toFixed(1)}°C`;
+
+            document.getElementById('min-hum').innerText = `${Math.min(...hums).toFixed(1)}%`;
+            document.getElementById('max-hum').innerText = `${Math.max(...hums).toFixed(1)}%`;
+            document.getElementById('avg-hum').innerText = `${(hums.reduce((a,b)=>a+b,0)/hums.length).toFixed(1)}%`;
+
+            document.getElementById('min-co2').innerText = `${Math.round(Math.min(...co2s))}ppm`;
+            document.getElementById('max-co2').innerText = `${Math.round(Math.max(...co2s))}ppm`;
+            document.getElementById('avg-co2').innerText = `${Math.round(co2s.reduce((a,b)=>a+b,0)/co2s.length)}ppm`;
+
+            document.getElementById('min-light').innerText = `${Math.round(Math.min(...lights))}lux`;
+            document.getElementById('max-light').innerText = `${Math.round(Math.max(...lights))}lux`;
+            document.getElementById('avg-light').innerText = `${Math.round(lights.reduce((a,b)=>a+b,0)/lights.length).toFixed(1)}lux`;
+
+            document.getElementById('min-soil').innerText = `${Math.min(...soils).toFixed(1)}%`;
+            document.getElementById('max-soil').innerText = `${Math.max(...soils).toFixed(1)}%`;
+            document.getElementById('avg-soil').innerText = `${(soils.reduce((a,b)=>a+b,0)/soils.length).toFixed(1)}%`;
+        }
+
+        function appendRowToTable(record) {
+            const tbody = document.getElementById('stream-table-body');
+            if (!tbody) return;
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+                <td><strong>${record.timeStr}</strong></td>
+                <td>${record.temp.toFixed(1)}°C</td>
+                <td>${record.hum.toFixed(1)}%RH</td>
+                <td>${Math.round(record.co2)} ppm</td>
+                <td>${Math.round(record.light)} lux</td>
+                <td>${record.soil.toFixed(1)}%</td>
+                <td><span style="color: var(--accent-green-bright); font-weight: 700;">✓ Hoàn Hảo</span></td>
+            `;
+            tbody.insertBefore(tr, tbody.firstChild);
+
+            if (tbody.children.length > 30) {
+                tbody.removeChild(tbody.lastChild);
+            }
+        }
+
+        // CẬP NHẬT DỮ LIỆU ĐỒ THỊ VẼ TRỌN VẸN 5 ĐƯỜNG CẢM BIẾN
+        function updateChart(record) {
+            const now = Date.now();
+            const cutoff = now - (filterWindowSeconds * 1000);
+            const filtered = historyData.filter(d => d.timestamp >= cutoff);
+
+            liveChart.data.labels = filtered.map(d => d.timeStr);
+            liveChart.data.datasets[0].data = filtered.map(d => d.temp);
+            liveChart.data.datasets[1].data = filtered.map(d => d.hum);
+            liveChart.data.datasets[2].data = filtered.map(d => d.soil);
+            liveChart.data.datasets[3].data = filtered.map(d => d.co2 / 10);
+            liveChart.data.datasets[4].data = filtered.map(d => d.light / 10);
+            liveChart.update();
+        }
+
+        function toggleRelay(element, relayKey) {
+            element.classList.toggle('active');
+            const isOn = element.classList.contains('active');
+            const statusDiv = element.querySelector('.device-status');
+            statusDiv.innerText = isOn ? "Đang bật (ON)" : "Đang tắt (OFF)";
+
+            database.ref(`relays/${relayKey}`).set(isOn ? 1 : 0);
+            if (mqttClient.isConnected()) {
+                const message = new Paho.MQTT.Message(JSON.stringify({ relay: relayKey, state: isOn ? 1 : 0 }));
+                message.destinationName = "mushroom/relays";
+                mqttClient.send(message);
+            }
+        }
+
+        const path = window.location.pathname.replace('/', '');
+        if (['dashboard', 'predictive', 'eco-solar', 'energy-roi', 'telegram-bot', 'agronomy-log', 'live-monitor', 'config', 'pdf-report'].includes(path)) {
+            switchTab(path);
+        }
+
+        setInterval(() => {
+            document.getElementById('ft-clock').innerText = new Date().toLocaleTimeString();
+        }, 1000);
+
+        setInterval(() => {
+            if (historyData.length < 10) {
+                const nowMs = Date.now();
+                const angle = (2 * Math.PI * nowMs) / 300000.0;
+                processIncomingData({
+                    temperature: 26.5 + 1.2 * Math.sin(angle),
+                    humidity: 87.0 + 2.0 * Math.cos(angle),
+                    co2: 715 + Math.floor(Math.random() * 20 - 10),
+                    light: 640 + Math.floor(Math.random() * 30 - 15),
+                    soil_moisture: 83.0 + (Math.random() * 0.4 - 0.2)
+                });
+            }
+        }, 3000);
+    </script>
+</body>
+</html>

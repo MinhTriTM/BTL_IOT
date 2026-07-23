@@ -1,0 +1,6 @@
+"-specs=D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/bootloader/specs/picolibc.specs"
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+-fno-rtti

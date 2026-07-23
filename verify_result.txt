@@ -1,0 +1,85 @@
+﻿=== KẾT QUẢ XÁC MINH FILE WORD SAU CHỈNH SỬA ===
+[THÀNH CÔNG] Đã rà soát toàn bộ tài liệu: KHÔNG phát hiện bất kỳ vết tích nào của cà chua/tomato.
+
+--- KIỂM TRA CẤU TRÚC BẢNG BIỂU ---
+Tổng số bảng biểu: 2
+Bảng 0: 41 hàng x 16 cột
+Bảng 1: 4 hàng x 2 cột
+
+--- KIỂM TRA CHI TIẾT Ô MỤC 10 (BẢNG 0, HÀNG 18, CỘT 0) ---
+Số lượng đoạn văn trong ô: 25 (Kỳ vọng: 25)
+Paragraph 0 (độ dài 83):
+  Nội dung: 10.  TỔNG QUAN TÌNH HÌNH NGHIÊN CỨU THUỘC LĨNH VỰC CỦA ĐỀ TÀI Ở TRONG VÀ NGOÀI NƯỚC...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 1 (độ dài 16):
+  Nội dung: 10.1. Trong nước...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 2 (độ dài 2505):
+  Nội dung: 	Trong những năm gần đây, việc ứng dụng trí tuệ nhân tạo và thị giác máy tính trong nông nghiệp thông minh tại Việt Nam ...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 3 (độ dài 486):
+  Nội dung: 	Tuy nhiên, việc giám sát sinh trưởng nấm Vân Chi đỏ hiện nay vẫn phụ thuộc hoàn toàn vào phương pháp thủ công, tốn nhiề...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 4 (độ dài 16):
+  Nội dung: 10.2. Ngoài nước...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 5 (độ dài 996):
+  Nội dung: 	Trên thế giới, việc ứng dụng AI và học sâu trong giám sát và phân loại nấm đã được nghiên cứu đa dạng từ phát hiện đối ...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 6 (độ dài 507):
+  Nội dung: 	Kết hợp với các nghiên cứu công nghệ phát hiện đối tượng, các mô hình như 'Mushroom-YOLO' [14] cải tiến từ YOLOv5 hay '...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 7 (độ dài 294):
+  Nội dung: 	Tổng quan lại, việc kết hợp giữa các mô hình học sâu nhận dạng hình ảnh nấm (như EfficientNetV2-S, Faster R-CNN, YOLOv8...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 8 (độ dài 37):
+  Nội dung: Tài liệu tham khảo (Tiêu chuẩn IEEE):...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 9 (độ dài 321):
+  Nội dung: [1] T. Đ. Tường, D. X. Chữ, V. T. T. Duyên, và B. T. M. Diệu, "Hiệu quả của thay thế mùn cưa cây cao su bằng vỏ tràm tro...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 10 (độ dài 248):
+  Nội dung: [2] T. D. Tuong, P. H. T. Nguyen, and P. Van Hiep, "Antibacterial activity of fruiting body extracts from Pycnoporus san...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 11 (độ dài 237):
+  Nội dung: [3] V. T. M. Thư, T. Đ. Tường, N. T. N. Vân, và D. X. Chữ, "Nghiên cứu tác dụng bảo vệ gan của cao chiết nấm Vân Chi đỏ ...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 12 (độ dài 250):
+  Nội dung: [4] L. N. Trường, L. B. Ngân, T. L. Q. Như, T. T. Cơ, Đ. D. Khánh, N. N. N. Thảo, T. Đ. Tường, và D. X. Chữ, "Nghiên cứu...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 13 (độ dài 340):
+  Nội dung: [5] Đ. B. Trân, N. T. N. Vân, Đ. D. Khánh, D. T. Ngân, Đ. T. T. Mai, P. T. Toàn, L. N. Y. Linh, C. Y. Linh, T. Đ. Tường,...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 14 (độ dài 302):
+  Nội dung: [6] T. H. Đạt, V. T. M. Thư, N. V. Luân, T. Đ. Tường, N. T. N. Vân, và D. X. Chữ, "Nghiên cứu tác dụng bảo vệ gan của ca...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 15 (độ dài 301):
+  Nội dung: [7] C. T. K. Tươi, N. T. N. Vân, D. T. Ngân, T. Đ. Tường, Đ. T. T. Liêm, P. L. T. Trúc, L. N. Ngà, và T. T. M. Nương, "X...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 16 (độ dài 161):
+  Nội dung: [8] T. T. Hương, "Ứng dụng mô hình học máy Faster R-CNN phát hiện nấm ăn được và không ăn được," Tạp chí Khoa học Đại họ...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 17 (độ dài 214):
+  Nội dung: [9] N. Q. Nhựt và D. T. K. Chi, "Nhận dạng hình ảnh nấm dựa trên mô hình học sâu EfficientNetV2-S," Thu Dau Mot Universi...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 18 (độ dài 312):
+  Nội dung: [10] M. H. Ahmad, S. R. Sohag, S. Bormon, H. R. Shishir, and S. H. Antar, "AI-driven mycology: transfer learning for aut...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 19 (độ dài 336):
+  Nội dung: [11] J. M. Kerta, A. H. Rangkuti, S. L. Lau, A. Kurniawan, M. Gabriela, and A. Tandianto, "Improving accuracy in deep le...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 20 (độ dài 254):
+  Nội dung: [12] I. M. I'tisyam, R. N. Wijaya, and R. Pradila, "Implementation of Deep Learning for Classification of Mushroom Using...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 21 (độ dài 197):
+  Nội dung: [13] M. W. Ketwongsa, "Comparing different of deep learning models for classification mushroom morphology," Master's the...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 22 (độ dài 213):
+  Nội dung: [14] Y. Zhang et al., "Mushroom-YOLO: A deep learning-based method for shiitake mushroom growth recognition," Computers ...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 23 (độ dài 175):
+  Nội dung: [15] H. Wang et al., "MYOLO: A lightweight and efficient network for fresh shiitake mushroom detection," Agronomy, vol. ...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]
+Paragraph 24 (độ dài 189):
+  Nội dung: [16] C. Lu et al., "CNN-based localization and growth measurement system for greenhouse mushrooms," Smart Agricultural T...
+  Fonts phát hiện: ['Times New Roman'], Sizes phát hiện: [13.0]

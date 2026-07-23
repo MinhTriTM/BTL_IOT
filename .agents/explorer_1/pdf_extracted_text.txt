@@ -1,0 +1,808 @@
+﻿
+=========================================
+THƯ MỤC: D:\IOT_NDNAM\Schoolar
+=========================================
+
+--- FILE: 105018-529-215312-1-10-20241122 (1).pdf ---
+Số trang: 11
+Nội dung trích xuất:
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 5(72)-2024 
+https://vjol.info.vn/index.php/tdm  
+ 
+27 
+ 
+ 
+ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN  
+PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC 
+ 
+Trần Thu Hương(1) 
+(1) Trường Đại học Thủ Dầu Một  
+Ngày nhận bài 21/7/2024; Chấp nhận đăng 11/9/2024 
+Liên hệ email: huongtt@tdmu.edu.vn 
+ 
+ 
+Tóm tắt 
+Nấm từ lâu đã được biết đến như một nguồn thực phẩm giàu dinh dưỡng, giàu 
+chất chống oxi hóa và chất xơ. Đặc biệt là một nguồn nhiều vitamin B, selen, kẽm và đồng 
+- các chất quan trọng trong việc sản xuất năng lượng trong tế bào, cần thiết cho một hệ 
+thống miễn dịch mạnh mẽ. Đối với con người, nấm trở thành món ăn ưa chuộng trên toàn 
+thế giới. Tuy nhiên, việc tiêu thụ nhầm nấm độc có thể dẫn đến hậu quả nghiêm trọng, 
+bao gồm buồn nôn, nôn mửa, suy nhược thần kinh, rối loạn, thiếu máu cấp tính, thậm chí 
+có thể dẫn tới tử vong nếu không cấp cứu kịp thời. Nhưng không phải ai cũng biết cách 
+nhận biết nấm độc, chất độc và nấm ăn được, và rất khó để chúng ta phân biệt nấm ăn 
+được hay nấm không ăn được, từ hình dáng bên ngoài giống nhau của chúng. Bài viết 
+này nhằm giải quyết vấn đề bằng cách sử dụng mô hình học máy Faster Region-based 
+Convolutional Neural Network (Faster R-CNN) để phân loại nấm ăn được và nấm độc. 
+Mô hình Faster R-CNN được huấn luyện trên tập dữ liệu hình ảnh nấm đa dạng, tập trung 
+vào các đặc điểm hình dạng, màu sắc và kết cấu. Sau quá trình huấn luyện, mô hình đã 
+đạt độ chính xác ấn tượng lên đến 99,10% trong việc phân loại nấm. Kết quả này chứng 
+minh tiềm năng của mô hình Faster R-CNN trong việc hỗ trợ người dùng nhận diện nấm 
+an toàn, góp phần giảm thiểu nguy cơ ngộ độc và tử vong do nấm độc. 
+ 
+Từ khóa: học máy, Faster R-CNN , nấm ăn được, nấm độc 
+ 
+Abstract 
+APPLICATION OF FASTER R-CNN MACHINE LEARNING MODEL TO 
+DETECTE EDIBLE AND NON-EDIBLE MUSHROOMS 
+Mushrooms have long been recognized as a nutritious food source, rich in 
+antioxidants and fiber. They are also a good source of B vitamins, selenium, zinc, and 
+copper - essential elements for cellular energy production and a strong immune system. 
+As a result, mushrooms have become a popular culinary ingredient worldwide. 
+However, accidental consumption of poisonous mushrooms can lead to severe 
+consequences, including nausea, vomiting, neurological impairment, disorders, acute 
+anemia, and even death if not treated promptly. Distinguishing between poisonous and 
+edible mushrooms is not always easy, as their appearances can be remarkably simi
+------------------------------------------------------------
+
+--- FILE: 105018-529-215312-1-10-20241122.pdf ---
+Số trang: 11
+Nội dung trích xuất:
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 5(72)-2024 
+https://vjol.info.vn/index.php/tdm  
+ 
+27 
+ 
+ 
+ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN  
+PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC 
+ 
+Trần Thu Hương(1) 
+(1) Trường Đại học Thủ Dầu Một  
+Ngày nhận bài 21/7/2024; Chấp nhận đăng 11/9/2024 
+Liên hệ email: huongtt@tdmu.edu.vn 
+ 
+ 
+Tóm tắt 
+Nấm từ lâu đã được biết đến như một nguồn thực phẩm giàu dinh dưỡng, giàu 
+chất chống oxi hóa và chất xơ. Đặc biệt là một nguồn nhiều vitamin B, selen, kẽm và đồng 
+- các chất quan trọng trong việc sản xuất năng lượng trong tế bào, cần thiết cho một hệ 
+thống miễn dịch mạnh mẽ. Đối với con người, nấm trở thành món ăn ưa chuộng trên toàn 
+thế giới. Tuy nhiên, việc tiêu thụ nhầm nấm độc có thể dẫn đến hậu quả nghiêm trọng, 
+bao gồm buồn nôn, nôn mửa, suy nhược thần kinh, rối loạn, thiếu máu cấp tính, thậm chí 
+có thể dẫn tới tử vong nếu không cấp cứu kịp thời. Nhưng không phải ai cũng biết cách 
+nhận biết nấm độc, chất độc và nấm ăn được, và rất khó để chúng ta phân biệt nấm ăn 
+được hay nấm không ăn được, từ hình dáng bên ngoài giống nhau của chúng. Bài viết 
+này nhằm giải quyết vấn đề bằng cách sử dụng mô hình học máy Faster Region-based 
+Convolutional Neural Network (Faster R-CNN) để phân loại nấm ăn được và nấm độc. 
+Mô hình Faster R-CNN được huấn luyện trên tập dữ liệu hình ảnh nấm đa dạng, tập trung 
+vào các đặc điểm hình dạng, màu sắc và kết cấu. Sau quá trình huấn luyện, mô hình đã 
+đạt độ chính xác ấn tượng lên đến 99,10% trong việc phân loại nấm. Kết quả này chứng 
+minh tiềm năng của mô hình Faster R-CNN trong việc hỗ trợ người dùng nhận diện nấm 
+an toàn, góp phần giảm thiểu nguy cơ ngộ độc và tử vong do nấm độc. 
+ 
+Từ khóa: học máy, Faster R-CNN , nấm ăn được, nấm độc 
+ 
+Abstract 
+APPLICATION OF FASTER R-CNN MACHINE LEARNING MODEL TO 
+DETECTE EDIBLE AND NON-EDIBLE MUSHROOMS 
+Mushrooms have long been recognized as a nutritious food source, rich in 
+antioxidants and fiber. They are also a good source of B vitamins, selenium, zinc, and 
+copper - essential elements for cellular energy production and a strong immune system. 
+As a result, mushrooms have become a popular culinary ingredient worldwide. 
+However, accidental consumption of poisonous mushrooms can lead to severe 
+consequences, including nausea, vomiting, neurological impairment, disorders, acute 
+anemia, and even death if not treated promptly. Distinguishing between poisonous and 
+edible mushrooms is not always easy, as their appearances can be remarkably simi
+------------------------------------------------------------
+
+--- FILE: 105018-Article Text-215312-1-10-20241122.pdf ---
+Số trang: 11
+Nội dung trích xuất:
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 5(72)-2024 
+https://vjol.info.vn/index.php/tdm  
+ 
+27 
+ 
+ 
+ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN  
+PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC 
+ 
+Trần Thu Hương(1) 
+(1) Trường Đại học Thủ Dầu Một  
+Ngày nhận bài 21/7/2024; Chấp nhận đăng 11/9/2024 
+Liên hệ email: huongtt@tdmu.edu.vn 
+ 
+ 
+Tóm tắt 
+Nấm từ lâu đã được biết đến như một nguồn thực phẩm giàu dinh dưỡng, giàu 
+chất chống oxi hóa và chất xơ. Đặc biệt là một nguồn nhiều vitamin B, selen, kẽm và đồng 
+- các chất quan trọng trong việc sản xuất năng lượng trong tế bào, cần thiết cho một hệ 
+thống miễn dịch mạnh mẽ. Đối với con người, nấm trở thành món ăn ưa chuộng trên toàn 
+thế giới. Tuy nhiên, việc tiêu thụ nhầm nấm độc có thể dẫn đến hậu quả nghiêm trọng, 
+bao gồm buồn nôn, nôn mửa, suy nhược thần kinh, rối loạn, thiếu máu cấp tính, thậm chí 
+có thể dẫn tới tử vong nếu không cấp cứu kịp thời. Nhưng không phải ai cũng biết cách 
+nhận biết nấm độc, chất độc và nấm ăn được, và rất khó để chúng ta phân biệt nấm ăn 
+được hay nấm không ăn được, từ hình dáng bên ngoài giống nhau của chúng. Bài viết 
+này nhằm giải quyết vấn đề bằng cách sử dụng mô hình học máy Faster Region-based 
+Convolutional Neural Network (Faster R-CNN) để phân loại nấm ăn được và nấm độc. 
+Mô hình Faster R-CNN được huấn luyện trên tập dữ liệu hình ảnh nấm đa dạng, tập trung 
+vào các đặc điểm hình dạng, màu sắc và kết cấu. Sau quá trình huấn luyện, mô hình đã 
+đạt độ chính xác ấn tượng lên đến 99,10% trong việc phân loại nấm. Kết quả này chứng 
+minh tiềm năng của mô hình Faster R-CNN trong việc hỗ trợ người dùng nhận diện nấm 
+an toàn, góp phần giảm thiểu nguy cơ ngộ độc và tử vong do nấm độc. 
+ 
+Từ khóa: học máy, Faster R-CNN , nấm ăn được, nấm độc 
+ 
+Abstract 
+APPLICATION OF FASTER R-CNN MACHINE LEARNING MODEL TO 
+DETECTE EDIBLE AND NON-EDIBLE MUSHROOMS 
+Mushrooms have long been recognized as a nutritious food source, rich in 
+antioxidants and fiber. They are also a good source of B vitamins, selenium, zinc, and 
+copper - essential elements for cellular energy production and a strong immune system. 
+As a result, mushrooms have become a popular culinary ingredient worldwide. 
+However, accidental consumption of poisonous mushrooms can lead to severe 
+consequences, including nausea, vomiting, neurological impairment, disorders, acute 
+anemia, and even death if not treated promptly. Distinguishing between poisonous and 
+edible mushrooms is not always easy, as their appearances can be remarkably simi
+------------------------------------------------------------
+
+--- FILE: 17+Nguyen+Quoc+Nhut,+Duong+Thi+Kim+Chi.pdf ---
+Số trang: 11
+Nội dung trích xuất:
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 3(82)-2026 
+https://vjol.info.vn/index.php/tdm  
+ 
+206 
+ 
+ 
+NHẬN DẠNG HÌNH ẢNH NẤM DỰA TRÊN MÔ HÌNH HỌC SÂU 
+EFFICIENTNETV2-S 
+Nguyễn Quốc Nhựt (1), Dương Thị Kim Chi (2, *) 
+(1) Viện Công nghệ Số, Trường Đại học Thủ Dầu Một 
+Email:  2124802010364@student.tdmu.edu.vn 
+(2) Viện Công nghệ Số, Trường Đại học Thủ Dầu Một 
+Email: chidtk@tdmu.edu.vn 
+Ngày nhận bài: 24/5/2026; Chấp nhận đăng: 27/6/2025 
+ 
+DOI: 10.37550/tdmu.EJS/V2026.03.763 
+ 
+Tóm tắt 
+Nhu cầu tự động phân tích và xử lý hình ảnh đã trở thành một yêu cầu quan trọng trong 
+nhiều lĩnh vực như y tế, nông nghiệp hiện đại. Tuy nhiên, việc phân loại hình ảnh bằng phương 
+pháp truyền thống thường gặp nhiều khó khăn do sự đa dạng về màu sắc, kích thước, góc chụp 
+và điều kiện ánh sáng của dữ liệu ảnh. Trong nghiên cứu này, chúng tôi đề xuất mô hình học 
+sâu EfficientNetV2-S kết hợp với kỹ thuật Grad-CAM nhằm tăng cường khả năng trực quan 
+hóa các vùng đặc trưng quan trọng trên ảnh, qua đó cải thiện hiệu quả nhận dạng. Phương 
+pháp đề xuất áp dụng trên bộ dữ liệu hình ảnh nấm được công bố công khai trên Kaggle. Kết 
+quả cho thấy mô hình đề xuất đạt hiệu năng vượt trội trên nhiều chỉ số đánh giá quan trọng, 
+bao gồm độ chính xác, độ nhạy (Recall), độ đặc hiệu (Specificity), F1-score và ROC, với các 
+giá trị đều đạt mức 0,98. Những kết quả này khẳng định tính khả thi cũng như tiềm năng ứng 
+dụng thực tiễn của mô hình trong bài toán nhận dạng hình ảnh nấm. Trong tương lai, mô hình 
+từ nghiên cứu này có thể được phát triển thành một công cụ hỗ trợ nhận dạng nấm nhanh 
+chóng và chính xác hơn, qua đó góp phần hạn chế nguy cơ ngộ độc nấm trong thực tế. 
+ 
+Từ khóa: Artificial Intelligence, Edible Mushrooms, EfficientNetV2-S, phân loại hình ảnh. 
+ 
+Abstract 
+IMAGE RECOGNITION OF FUNGI BASED ON THE EFFICIENTNETV2-S 
+DEEP LEARNING MODEL  
+The need for automated image analysis and processing has become a crucial requirement in 
+many fields such as healthcare and modern agriculture. However, traditional image 
+classification methods often face difficulties due to the diversity of colors, sizes, angles, and 
+lighting conditions in image data. In this study, we propose the EfficientNetV2-S deep learning 
+model combined with Grad-CAM techniques to enhance the visualization of important feature 
+regions in images, thereby improving recognition efficiency. The proposed method is applied to 
+a publicly available dataset of fungal images on Kaggle. The results show that the proposed
+------------------------------------------------------------
+
+--- FILE: 2820-11790-1-PB.pdf ---
+Số trang: 12
+Nội dung trích xuất:
+INTERNATIONAL JOURNAL
+ON INFORMATICS VISUALIZATION
+journal homepage :  www.joiv.org/index.php/joiv
+INTERNATIONAL
+JOURNAL ON 
+INFORMATICS 
+VISUALIZATION
+Improving Accuracy through Optimal Use of Deep Learning 
+Techniques for Mushroom Image Classification 
+Johan Muliadi Kerta a, Abdul Haris Rangkuti a,*, Sian Lun Lau a, Albert Kurniawan a, Melanie Gabriela a, 
+Alicia Tandianto b 
+a Computer science Department, School Computer Science, Bina Nusantara University, Jakarta, Indonesia 
+b School of Engineering and Technology, Sunway University, Kuala Lumpur, Malaysia 
+Corresponding author: *rangku2000@binus.ac.id 
+Abstract—The primary purpose of this research is to address the existing knowledge gap surrounding various lesser-known types of 
+edible mushrooms. A common understanding exists that mushrooms are edible and possess numerous health benefits. This research is 
+intended to advance that understanding by deploying AI technology and deep learning models specifically designed to recognize and 
+identify various fungi. During this research, we have developed a unique derivative of deep learning. This involved testing several 
+Convolutional Neural Network (CNN) models aimed at automatically identifying and detecting different types of mushrooms and 
+understanding the benefits associated with each type. The research methodology was divided into several stages: Collection of 
+mushroom images, Preprocessing of images, Feature extraction, and Classification. The preprocessing involved adjustments such as 
+scale, image rotation, and setting the brightness range. The goal of selecting and training the CNN model was to enhance the 
+classification accuracy of mushroom images within each class. The data was divided into training, testing, and validation sets for the 
+experimental stage. The purpose was to process image data from test and validation images based on the training images that have been 
+processed. We evaluated the classification layer to be shorter, but it demonstrated excellent accuracy in assessing similarity performance. 
+Based on several experiments conducted using different CNN models, DenseNet, MobileNetV2, and InceptionResNetV2 models 
+achieved an accuracy of more than 90%, specifically 95%, 94%, and 92%, respectively. The most accurately recognized mushroom 
+types include Snow, Dried Shitake, King Oyster, Straw, Button, and Truffle; some CNN models could identify these up to 100%. Overall, 
+the models and algorithms used in this research successfully 
+------------------------------------------------------------
+
+--- FILE: 42-Article Text-237-2-10-20250210.pdf ---
+Số trang: 9
+Nội dung trích xuất:
+International Journal of Informatics and Computation (IJICOM)  
+Vol. 5, No.1, August 2023 
+ISSN: 2685-8711, E-ISSN: 2714-5263 DOI: 10.35842/ijicom 
+ 
+Corresponding Author:  
+1 Imam Mahfudz I’tisyam (Author, University of Respati Yogyakarta, portgaschip@gmail.com) 
+2 R. Nurhadi Wijaya, S.T.,M.Kom. (University of Respati Yogyakarta, nurhadi@respati.ac.id) 
+3 Rike Pradila. (Institut Teknologi Bandung, rikepradila10@gmail.com) 
+ 
+ 
+Implementation of Deep Learning for Classification 
+of Mushroom Using the CNN Algorithm 
+ 
+ 
+ 
+Imam Mahfudz I’tisyam1, R. Nurhadi Wijaya2, Rike Pradila3 
+ 
+ 
+Abstract 
+Mushrooms are a type of low-level plant that lacks chlorophyll. One of the advantages of fungi is that they are 
+commonly utilized as food items in the community. This paper discussed the implementation of CNN for the 
+classification of mushrooms. The project aims to develop a robust system that can automate the labor-intensive 
+task of mushroom classification. The CNN model will be trained on a large dataset of annotated mushroom 
+images, learning to extract meaningful features and patterns for accurate categorization. To evaluate the 
+performance of the developed system, a comprehensive set of metrics, including accuracy, precision, recall, and 
+F1 score, will be used. The dataset will be split into training, validation, and testing sets to assess the model's 
+generalization ability to unseen data. Based on the experimental result, the average accuracy rate in the Agaricus 
+Portobello test was % -99.89 %, % -99.89 % in the Amanita Phalloides test, % -99.59 % in the Cantharellus 
+Cibarius test, % -98.89 % in the Gyromitra Esculenta test, % -99.96 % in the Hygrocybe Conica, and % -99.93 % 
+in the Omphalotus Orealius. 
+ 
+Keywords: 
+Mushroom, Classification, Deep Learning, CNN 
+This is an open-access article under the CC BY-SA license 
+ 
+1. Introduction 
+Mushrooms are mushrooms with a huge fruiting body that may be seen immediately 
+from the outside [1]. Mushrooms have varying degrees of value in human life. Some fungi 
+are suitable as food items, but some fungi are detrimental, either directly as a source of 
+sickness or by creating poisonous or toxic chemicals [2]. Edible wild mushroom is a type of 
+mushroom that is commonly consumed in Indonesia. However, because morphologically, 
+mushrooms can look very similar, poisoning from eating wild mushrooms might result from 
+wrong identification (identification) when crawling. Chlorophyllum molybdites is a deadly 
+mushroom 
+------------------------------------------------------------
+
+--- FILE: 7f552-1-e-.pdf ---
+Số trang: 74
+Nội dung trích xuất:
+ 
+COMPARING DIFFERENT OF DEEP LEARNING MODELS FOR 
+CLASSIFICATION MUSHROOM MORPHOLOGY 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MR. WACHARAPHOL KETWONGSA 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A THESIS FOR THE DEGREE OF MASTER OF SCIENCE 
+KHON KAEN UNIVERSITY 
+2022
+
+--- TRANG 2 ---
+COMPARING DIFFERENT OF DEEP LEARNING MODELS FOR 
+CLASSIFICATION MUSHROOM MORPHOLOGY 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MR. WACHARAPHOL KETWONGSA 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A THESIS SUBMITTED IN PARTIAL FULFILLMENT OF THE REQUIREMENTS 
+FOR THE DEGREE OF MASTER OF SCIENCE 
+IN COMPUTER SCIENCE 
+GRADUATE SCHOOL KHON KAEN UNIVERSITY 
+2022
+
+------------------------------------------------------------
+
+--- FILE: AI-Driven_Mycology_Transfer_Learning_for_Automated_Mushroom_Species_Identification.pdf ---
+Số trang: 9
+Nội dung trích xuất:
+        2024 IEEE International Conference on Computing, Applications and Systems (COMPAS), September 25-26, 
+2024, Bangladesh 
+979-8-3315-2976-5/24/$31.00 ©2024 IEEE 
+AI-Driven Mycology: Transfer Learning for 
+Automated Mushroom Species Identification
+ MD Hasan Ahmad 
+Department of Computer Science and 
+Engineering 
+Daffodil International University 
+Ashulia, Dhaka, Bangladesh 
+hasan15-3160@diu.edu.bd 
+Sajib Bormon 
+Department of Computer Science and 
+Engineering  
+Daffodil International University 
+Ashulia, Dhaka, Bangladesh 
+sajib15-3773@diu.edu.bd 
+Sohanur Rahman Sohag 
+Department of Computer Science and 
+Engineering  
+Daffodil International University 
+Ashulia, Dhaka, Bangladesh 
+sohanur15-3161@diu.edu.bd 
+Hasanur Rahman Shishir 
+Department of Software Engineering  
+Noakhali Science and Technology 
+University 
+Noakhali, Bangladesh 
+shishir2515@student.nstu.edu.bd  
+Rimon 
+Department of Computer Science and 
+Engineering  
+Daffodil International University 
+Ashulia, Dhaka, Bangladesh 
+rimon15-3127@diu.edu.bd 
+ Sabbir Hossain Antar 
+Department of Computer Science and 
+Engineering  
+Daffodil International University 
+ Ashulia, Dhaka, Bangladesh 
+sabbir15-3458@diu.edu.bd  
+Abstract— Mushroom categorization is a difficult process 
+since there are so many different species and they all have 
+different aesthetic qualities. In this paper, we are to investigate 
+the use of transfer learning techniques for precise mushroom 
+classification. We have examined the performance of 
+EfficientNetB0, ResNet50, InceptionV3, and MobileNet, four 
+well-known transfer learning models. The mushroom dataset is 
+first preprocessed to make sure that the images are properly 
+scaled and normalized. After initializing and fine-tuning the 
+pre-trained weights of the above-mentioned models on our 
+mushroom dataset, we then apply transfer learning techniques. 
+Each model is trained using a carefully chosen training set, and 
+its performance is assessed using a different test set. Our 
+findings reveal that all four transfer learning models 
+successfully categorize mushrooms, achieving outstanding 
+classification 
+accuracies. 
+With 
+a 
+97% 
+accuracy 
+rate, 
+EfficientNetB0 surpasses the other models when we compare 
+them. Its sophisticated design, which combines compound 
+scaling and AutoML approaches to attain the best accuracy and 
+efficiency, is responsible for its exceptional performance. The 
+results of this study demonstrate the value of transfer learning 
+in tasks involving mushroo
+------------------------------------------------------------
+
+=========================================
+THƯ MỤC: D:\IOT_NDNAM\Schoolar\Trần Đức Tường
+=========================================
+
+--- FILE: 3421-Bài báo-398-1-10-20210422.pdf ---
+Số trang: 7
+Nội dung trích xuất:
+Tạp chí Khoa học Trường Đại học Cần Thơ  
+Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80 
+ 
+74 
+ 
+DOI:10.22144/ctu.jsi.2019.046 
+HIỆU QUẢ CỦA THAY THẾ MÙN CƯA CÂY CAO SU BẰNG VỎ TRÀM TRONG 
+NUÔI TRỒNG NẤM VÂN CHI ĐỎ (Pycnoporus sanguineus (L.: FR.) MURRILL) 
+Trần Đức Tường1*, Võ Thị Thu Duyên2, Dương Xuân Chữ3 và Bùi Thị Minh Diệu4 
+1Khoa Sư phạm Lý - Hoá - Sinh, Trường Đại học Đồng Tháp 
+2Học viên cao học, ngành Công nghệ Sinh học, khoá 22, Trường Đại học Cần Thơ 
+3Khoa dược, Trường Đại học Y dược Cần Thơ 
+4Viện Nghiên cứu và Phát triển Công nghệ Sinh học, Trường Đại học Cần Thơ 
+*Người chịu trách nhiệm về bài viết: Trần Đức Tường (email: tdtuong@dthu.edu.vn) 
+Thông tin chung: 
+Ngày nhận bài: 13/11/2018 
+Ngày nhận bài sửa: 27/02/2019 
+Ngày duyệt đăng: 12/04/2019 
+ 
+Title:  
+Effects of the replacement of 
+rubber sawdust by melaleuca 
+bark for Pycnoporus 
+sanguineus (L.: Fr.) Murr. 
+mushroom cultivation 
+Từ khóa:  
+Cọng khoai mì, hạt lúa, hệ sợi 
+nấm, mùn cưa cao su, vân chi 
+đỏ, vỏ tràm 
+Keywords: 
+Cassava stalks, melaleuca 
+bark, Pycnoporus sanguineus, 
+rice grain, rubber sawdust, 
+spawn 
+ABSTRACT 
+The objective of this study was to assess the potential utilization of melaleuca 
+bark for Pycnoporus sanguineus mushroom cultivation. The experiment was 
+carried out in a complete randomized design with 9 treatments (difference in 
+substrate of melaleuca bark replacing rubber sawdust), 3 replications (10 
+bag/each replication). Results showed that at the first phase of culture (spawn 
+production), mycelium got the fastest develop speed (1.78 cm/day) in the 
+Potato-dextrose-agar (PDA) medium supplemented with 10% coconut water. 
+In the second phase, steamed rice grain was evaluated as the optimal substrate 
+for mycelial growth (0.988 cm/day). In the third phase, boiled cassava stalks 
+was the best medium for mycelial spreading (0.538 cm/day). The compost 
+consisting of combination of 60% melaleuca bark and 40% rubber sawdust 
+was revealed as the most suitable substrate for Pycnoporus sanguineus growth 
+that giving the highest yield (60.1 g/bag) with biological efficient (20%). In 
+conclusion, melaleuca bark have the potential to be utilize as alternate 
+substrate for Pycnoporus sanguineus mushroom cultivation to achieve high 
+efficiency on the compost consisting of combination of melaleuca bark (60%) 
+and rubber sawdust (40%) without nutritional supplement. 
+TÓM TẮT 
+Nghiên cứu nhằm mục tiêu đánh giá khả năng sử dụng vỏ tràm để trồng nấm 
+vân chi đỏ.
+------------------------------------------------------------
+
+--- FILE: CTUMP.1342.pdf ---
+Số trang: 7
+Nội dung trích xuất:
+ 
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023 
+91 
+10. Sligl W.I., Milner D.A. Jr, Sundar S., et al (2009), Safety and efficacy of corticosteroids for the 
+treatment of septic shock: a systematic review and meta-analysis, Clinical Infectious Diseases, 
+49(1), pp. 93-101, doi: 10.1086/599343. 
+11. Sprung C.L., Annane D., Keh D., et al; CORTICUS Study Group (2008), Hydrocortisone therapy 
+for patients with septic shock, The New England Journal of Medicine, 358(2), pp. 111-124, doi: 
+10.1056/NEJMoa071366. 
+12. Tandan S.M., Guleria R., Gupta N. (2005), Low dose steroids and adrenocortical insufficiency 
+in septic shock: a double-blind randomised controlled trial from India, American Journal of 
+Respiratory and Critical Care Medicine, 2005, A24, doi: 10.1186/s13054-017-1659-4. 
+ 
+ 
+ 
+ 
+ 
+ 
+NGHIÊN CỨU TÁC DỤNG BẢO VỆ GAN CỦA CAO CHIẾT  
+NẤM VÂN CHI ĐỎ (PYCNOPORUS SANGUINEUS) BẰNG  
+MÔ HÌNH GÂY TỔN THƯƠNG GAN IN VIVO  
+Võ Thị Minh Thư1*, Trần Đức Tường2, Nguyễn Thị Ngọc Vân2, Dương Xuân Chữ1  
+1. Trường Đại học Y Dược Cần Thơ 
+2. Trường Đại học Đồng Tháp  
+*Email: minhthu127979@gmail.com 
+Ngày nhận bài: 20/8/2023 
+Ngày phản biện: 15/9/2023 
+ 
+ Ngày duyệt đăng: 30/9/2023 
+TÓM TẮT 
+Đặt vấn đề: Dược liệu nấm Vân chi đỏ có dược tính rất cao là một trong 25 loài nấm chính 
+trên thế giới được nhiều người sử dụng ưa chuộng. Là loài nấm giàu các hoạt chất có hoạt tính sinh 
+học như flavonoid, polyphenol, saponin. Tuy nhiên, hiện nay vẫn chưa có nhiều nghiên cứu về dược 
+lý của loại nấm này. Mục tiêu nghiên cứu: Nghiên cứu tác dụng bảo vệ gan của cao chiết quả thể 
+nấm Vân chi đỏ (Pycnoporus sanguineus) với mô hình gây tổn thương gan bằng carbon tetrachlorid. 
+Đối tượng và phương pháp nghiên cứu: Cao chiết nấm Vân chi đỏ (Pycnoporus sanguineus 
+MH225776). Khảo sát tác dụng dược lý bảo vệ gan trên mô hình gây tổn thương gan chuột bằng 
+CCl4. Kết quả: Trong mô hình thực nghiệm, cao chiết quả thể nấm Vân chi đỏ có tác dụng trong 
+bảo vệ gan gây độc mạn tính bằng CCl4. Kết luận: Ở liều 500mg/kg và 1000mg/kg cao chiết quả 
+thể nấm Vân chi đỏ có tác dụng hỗ trợ bảo vệ gan trong mô hình gây độc mạn tính bằng CCl4 trên 
+chuột nhắt trắng. 
+Từ khóa: Cao chiết quả thể nấm Vân chi đỏ, kích thích miễn dịch, bảo vệ gan. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+------------------------------------------------------------
+
+--- FILE: CTUMP.1783 (1).pdf ---
+Số trang: 8
+Nội dung trích xuất:
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023 
+177 
+7.
+Trần Đức Thành, Nguyễn Minh Núi, Đoàn Văn Đệ. Liên quan giữa nồng độ testosterol huyết tương
+và lipid máu ở bệnh nhân đái thào đường type 2. Tạp chí Y Dược học Quân sự. 2017. 5. 51-56.
+8.
+Raza M.T., Sharif S., Khan Z.A., Sadaf N., Samsam M., Amina U. Frequency of Hypogonadism
+in Type 2 Diabetes Mellitus Patients with and without Coronary Artery Disease. Cureus. 2018.
+11(12). 6500-6523. DOI: 10.7759/cureus.6500.
+NGHIÊN CỨU CHỨC NĂNG BẢO VỆ GAN CỦA CAO CHIẾT 
+NẤM VÂN CHI ĐỎ (Pycnoporus sanguineus) 
+Lê Nhựt Trường1*, Lê Bảo Ngân1, Trần Lê Quỳnh Như1, Trần Thâm Cơ1, 
+Đặng Duy Khánh1, Nguyễn Ngọc Nhã Thảo1, Trần Đức Tường2, Dương Xuân Chữ1 
+1. Trường Đại học Y Dược Cần Thơ
+2. Trường Đại học Đồng Tháp
+*Email: lntruong165@gmail.com
+Ngày nhận bài: 16/6/2023 
+Ngày phản biện: 31/10/2023 
+Ngày duyệt đăng: 25/12/2023 
+TÓM TẮT 
+Đặt vấn đề: Viêm gan là một bệnh lý phổ biến không chỉ ở Việt Nam mà còn trên toàn thế 
+giới. Tình trạng này có thể dẫn đến những biến chứng nguy hiểm như xơ gan, suy gan, ung thư gan 
+thậm chí là tử vong. Nấm Vân Chi đỏ (Pycnoporus sanguineus) là một dược liệu quý, nhiều nghiên 
+cứu đã được thực hiện về tính chất sinh học và hoá học của nấm Vân Chi đỏ, đặc biệt là về hoạt 
+tính kháng viêm, kháng ung thư, kháng oxy hóa,... Tại Việt Nam có rất ít nghiên cứu cụ thể về tác 
+dụng bảo vệ gan của loài dược liệu này. Mục tiêu nghiên cứu: Khảo sát tác dụng hỗ trợ điều trị 
+của cao chiết nấm Vân Chi đỏ trên mô hình chuột nhắt trắng được gây tổn thương gan bằng carbon 
+tetrachloride (CCl4). Đối tượng và phương pháp nghiên cứu: Cao chiết nấm Vân Chi đỏ 
+(Pycnoporus sanguineus MH225776). Tạo mô hình chuột nhắt trắng được gây độc ở gan bằng 
+carbon tetrachloride (CCl4) và sử dụng cao chiết nấm Vân Chi đỏ để khảo sát tác dụng hỗ trợ điều 
+trị. Kết quả: Kết quả cho thấy sau khi gây độc 7 ngày và đồng thời cho uống cao trong 14 ngày, 
+hoạt độ ALT, AST, hàm lượng MDA gan giảm xuống so với lô đối chứng bệnh. Kết quả phân tích 
+đại thể và vi thể gan chuột cho thấy cao chiết nấm Vân Chi đỏ có tác dụng làm giảm tình trạng viêm 
+gan so với lô chứng bệnh. Kết luận: Cao chiết nấm Vân Chi đỏ thể hiện tác dụng hỗ trợ điều trị 
+viêm gan.  
+Từ khóa: Nấm Vân Chi đỏ, bảo vệ gan, carbon tetrachloride, cao chiết nấm. 
+
+------------------------------------------------------------
+
+--- FILE: CTUMP.1783.pdf ---
+Số trang: 8
+Nội dung trích xuất:
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023 
+177 
+7.
+Trần Đức Thành, Nguyễn Minh Núi, Đoàn Văn Đệ. Liên quan giữa nồng độ testosterol huyết tương
+và lipid máu ở bệnh nhân đái thào đường type 2. Tạp chí Y Dược học Quân sự. 2017. 5. 51-56.
+8.
+Raza M.T., Sharif S., Khan Z.A., Sadaf N., Samsam M., Amina U. Frequency of Hypogonadism
+in Type 2 Diabetes Mellitus Patients with and without Coronary Artery Disease. Cureus. 2018.
+11(12). 6500-6523. DOI: 10.7759/cureus.6500.
+NGHIÊN CỨU CHỨC NĂNG BẢO VỆ GAN CỦA CAO CHIẾT 
+NẤM VÂN CHI ĐỎ (Pycnoporus sanguineus) 
+Lê Nhựt Trường1*, Lê Bảo Ngân1, Trần Lê Quỳnh Như1, Trần Thâm Cơ1, 
+Đặng Duy Khánh1, Nguyễn Ngọc Nhã Thảo1, Trần Đức Tường2, Dương Xuân Chữ1 
+1. Trường Đại học Y Dược Cần Thơ
+2. Trường Đại học Đồng Tháp
+*Email: lntruong165@gmail.com
+Ngày nhận bài: 16/6/2023 
+Ngày phản biện: 31/10/2023 
+Ngày duyệt đăng: 25/12/2023 
+TÓM TẮT 
+Đặt vấn đề: Viêm gan là một bệnh lý phổ biến không chỉ ở Việt Nam mà còn trên toàn thế 
+giới. Tình trạng này có thể dẫn đến những biến chứng nguy hiểm như xơ gan, suy gan, ung thư gan 
+thậm chí là tử vong. Nấm Vân Chi đỏ (Pycnoporus sanguineus) là một dược liệu quý, nhiều nghiên 
+cứu đã được thực hiện về tính chất sinh học và hoá học của nấm Vân Chi đỏ, đặc biệt là về hoạt 
+tính kháng viêm, kháng ung thư, kháng oxy hóa,... Tại Việt Nam có rất ít nghiên cứu cụ thể về tác 
+dụng bảo vệ gan của loài dược liệu này. Mục tiêu nghiên cứu: Khảo sát tác dụng hỗ trợ điều trị 
+của cao chiết nấm Vân Chi đỏ trên mô hình chuột nhắt trắng được gây tổn thương gan bằng carbon 
+tetrachloride (CCl4). Đối tượng và phương pháp nghiên cứu: Cao chiết nấm Vân Chi đỏ 
+(Pycnoporus sanguineus MH225776). Tạo mô hình chuột nhắt trắng được gây độc ở gan bằng 
+carbon tetrachloride (CCl4) và sử dụng cao chiết nấm Vân Chi đỏ để khảo sát tác dụng hỗ trợ điều 
+trị. Kết quả: Kết quả cho thấy sau khi gây độc 7 ngày và đồng thời cho uống cao trong 14 ngày, 
+hoạt độ ALT, AST, hàm lượng MDA gan giảm xuống so với lô đối chứng bệnh. Kết quả phân tích 
+đại thể và vi thể gan chuột cho thấy cao chiết nấm Vân Chi đỏ có tác dụng làm giảm tình trạng viêm 
+gan so với lô chứng bệnh. Kết luận: Cao chiết nấm Vân Chi đỏ thể hiện tác dụng hỗ trợ điều trị 
+viêm gan.  
+Từ khóa: Nấm Vân Chi đỏ, bảo vệ gan, carbon tetrachloride, cao chiết nấm. 
+
+------------------------------------------------------------
+
+--- FILE: CTUMP.2941.pdf ---
+Số trang: 8
+Nội dung trích xuất:
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024 
+142 
+DOI: 10.58490/ctump.2024i79.2941 
+ĐÁNH GIÁ TÁC DỤNG CHỐNG OXY HÓA IN VITRO CỦA  
+CAO CHUẨN HÓA QUẢ THỂ NẤM VÂN CHI ĐỎ  
+(PYCNOPORUS SANGUINEUS MH225776)  
+Đặng Bảo Trân1, Nguyễn Thị Ngọc Vân1, Đặng Duy Khánh1*, Dương Tuyết Ngân1,  
+Đặng Thị Tú Mai1, Phạm Thanh Toàn1, Lý Ngọc Yến Linh1, Cao Yến Linh1,  
+Trần Đức Tường2, Dương Xuân Chữ1 
+1. Trường Đại học Y Dược Cần Thơ 
+2. Trường Đại học Đồng Tháp 
+*Email: ddkhanh@ctump.edu.vn 
+Ngày nhận bài: 29/6/2024 
+Ngày phản biện: 16/7/2024 
+Ngày duyệt đăng: 25/8/2024 
+TÓM TẮT  
+Đặt vấn đề: Nấm Vân chi đỏ là một loại nấm dược liệu giàu các hoạt chất có hoạt tính sinh 
+học, trong đó đáng quan tâm là hợp chất phenolic. Phenolic hiện diện ở nhiều loài thực vật khác nhau 
+và được chứng minh là có khả năng chống oxy hóa vô cùng hiệu quả. Tuy nhiên, chưa có nghiên cứu 
+nào chứng minh khả năng chống oxy hóa của phenolic có trong cao chuẩn hóa quả thể nấm Vân chi 
+đỏ. Mục tiêu nghiên cứu: Xác định hàm lượng phenolic và đánh giá tác dụng chống oxy hóa in vitro 
+của cao chuẩn hóa quả thể nấm Vân chi đỏ được trồng tại Trường Đại học Đồng Tháp. Đối tượng và 
+phương pháp nghiên cứu: Cao chuẩn hóa quả thể nấm Vân chi đỏ; định lượng phenolic bằng phương 
+pháp HPLC với đầu dò PDA; đánh giá tác dụng chống oxy hóa in vitro của cao chuẩn hóa quả thể 
+nấm Vân chi đỏ bằng ba phương pháp DPPH, ABTS•+ và RP. Kết quả: Hàm lượng phenolic là 
+7,33mg/100g cao; cao chuẩn hóa quả thể nấm Vân chi đỏ thể hiện hoạt tính chống oxy hóa tốt khi 
+khảo sát ở cả ba phương pháp DPPH, ABTS•+ và RP, với giá trị IC50  lần lượt là 73,84 µg/mL ± 3,24; 
+73,76 µg/mL ± 2,25 và 85,18 µg/mL ± 2,29. Kết luận: Dựa vào giá trị IC50 ở cả 3 phương pháp DPPH, 
+ABTS•+ và RP nhận thấy cao chuẩn hóa quả thể nấm Vân chi đỏ có hoạt tính chống oxy hóa in vitro. 
+Từ khoá: Phenolic, cao chuẩn hóa, nấm Vân chi đỏ, chống oxy hóa. 
+ABSTRACT  
+IN VITRO ANTIOXIDANT EFFECT EVALUATION FROM 
+STANDARDISED EXTRACT OF PYCNOPORE SANGUINEUS 
+MUSHROOM (PYCNOPORUS SANGUINEUS MH225776) 
+Dang Bao Tran1, Nguyen Thi Ngoc Van1, Dang Duy Khanh1*, Dương Tuyet Ngan1, 
+Dang Thi Tu Mai1, Pham Thanh Toan1, Ly Ngoc Yen Linh1, Cao Yen Linh1,  
+Tran Duc Tuong2, Dương Xuan Chu1 
+1. Can Tho University of Medicine and Pharmacy 
+2. Dong Thap University 
+Background: Pycnoporus sanguineus is a valuable medicinal fungus that contains a variety 
+of bioactive substances, especially phenolic compounds. Phenolics are found in various plant 
+species and have demonstrated high
+------------------------------------------------------------
+
+--- FILE: CTUMP.3144.pdf ---
+Số trang: 7
+Nội dung trích xuất:
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024 
+19 
+DOI: 10.58490/ctump.2024i82.3144 
+NGHIÊN CỨU TÁC DỤNG BẢO VỆ GAN CỦA 
+CAO CHUẨN HÓA CHỨA NHÓM PHENOLIC TỪ NẤM VÂN CHI ĐỎ 
+(PYCNOPORUS SANGUINEUS) TRÊN CHUỘT NHẮT TRẮNG 
+Trần Hữu Đạt1*, Võ Thị Minh Thư2, Nguyễn Văn Luân2, 
+Trần Đức Tường3, Nguyễn Thị Ngọc Vân2, Dương Xuân Chữ2 
+1. Trường Đại học Nam Cần Thơ 
+2. Trường Đại học Y Dược Cần Thơ 
+3. Trường Đại học Đồng Tháp 
+*Email: dshuudat@gmail.com 
+Ngày nhận bài: 30/10/2024 
+Ngày phản biện: 07/12/2024 
+Ngày duyệt đăng: 25/12/2024 
+TÓM TẮT 
+Đặt vấn đề: Nấm Vân Chi đỏ có tác dụng bảo vệ gan trước tổn thương oxy hóa. Tuy nhiên, 
+cao chuẩn hóa các thành phần liên quan tác dụng bảo vệ gan trong dược liệu này chưa được nghiên 
+cứu cũng như chưa có nghiên cứu đánh giá tác dụng dược lý của cao chuẩn hóa chứa nhóm phenolic 
+có trong nấm Vân Chi đỏ liên quan tác dụng bảo vệ gan. Mục tiêu nghiên cứu: Đánh giá tác dụng 
+bảo vệ gan của cao chuẩn hóa chứa nhóm phenolic từ nấm Vân Chi đỏ (Pycnoporus sanguineus) 
+trên chuột nhắt trắng. Đối tượng và phương pháp nghiên cứu: Cao chuẩn hóa chứa nhóm phenolic 
+từ nấm Vân Chi đỏ (Pycnoporus sanguineus). Khảo sát tác dụng bảo vệ gan trên mô hình gây tổn 
+thương gan chuột bằng paracetamol. Kết quả: Cao chuẩn hóa chứa nhóm phenolic từ nấm Vân Chi 
+đỏ ở liều uống 500 mg/Kg và 1000 mg/Kg thể hiện tác dụng làm giảm hoạt tính AST, ALT trong 
+huyết tương chuột, làm giảm hàm lượng MDA, phục hồi hàm lượng GSH và cải thiện tình trạng tổn 
+thương trên cả đại thể, vi thể gan chuột. Kết luận: Cao chuẩn hóa chứa nhóm phenolic từ nấm Vân 
+Chi đỏ có tác dụng hỗ trợ bảo vệ gan trên mô hình gây tổn thương gan cấp bằng paracetamol. 
+Từ khoá: Cao chuẩn hóa, Pycnoporus sanguineus, bảo vệ gan. 
+ABSTRACT 
+STUDYING THE LIVER PROTECTIVE EFFECT OF 
+PYCNOPORUS SANGUINEUS STANDARDIZED EXTRACT CONTAIN 
+PHENOLIC COMPOUNDS ON EXPERIMENTAL ANIMALS 
+Tran Huu Dat1*, Vo Thi Minh Thu2, Nguyen Van Luan2, 
+Tran Duc Tuong3, Nguyen Thi Ngoc Van2, Duong Xuan Chu2 
+1. Nam Can Tho University 
+2. Can Tho University of Medicine and Pharmacy 
+3. Dong Thap University 
+Background: Pycnoporus sanguineus protects the liver against oxidative damage. 
+However, the standardized extract of the components related to the liver-protective effect in this 
+medicinal herb has not been studied, nor has there been any study evaluating the pharmacological 
+effects of the Pycnoporus sanguineus standardized extract containing phenolic compounds related 
+to the liver
+------------------------------------------------------------
+
+--- FILE: CTUMP.3905.pdf ---
+Số trang: 8
+Nội dung trích xuất:
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025 
+98 
+DOI: 10.58490/ctump.2025i92.3905 
+XÂY DỰNG QUY TRÌNH CHIẾT XUẤT CAO GIÀU TRITERPENOID  
+TỪ NẤM VÂN CHI ĐỎ (PYCNOPORUS SANGUINEUS) 
+Châu Thị Kim Tươi1, Nguyễn Thị Ngọc Vân1*, Dương Tuyết Ngân1,  
+Trần Đức Tường2, Đinh Thái Thanh Liêm1, Phạm Lê Thanh Trúc1,  
+Lâm Ngọc Ngà1, Trần Thị Mỵ Nương1  
+1. Trường Đại học Y Dược Cần Thơ 
+2.Trường Đại học Đồng Tháp 
+*Email: ntnvan@ctump.edu.vn 
+Ngày nhận bài: 14/8/2025 
+Ngày phản biện: 20/9/2025 
+Ngày duyệt đăng: 25/10/2025 
+TÓM TẮT 
+Đặt vấn đề: Nấm Vân chi đỏ (Pycnoporus sanguineus) là loại dược liệu quý thuộc họ nấm lỗ 
+(Polyporaceae) được sử dụng trong y học cổ truyền để điều trị nhiều bệnh lý. Các nghiên cứu gần đây, 
+cho thấy nấm vân chi đỏ chứa nhiều hợp chất sinh học tiềm năng, đặc biệt là nhóm triterpenoid. Tuy 
+nhiên, hiện nay vẫn chưa có quy trình chiết xuất tối ưu để thu được cao chiết giàu nhóm triterpenoid 
+trong dược liệu này. Mục tiêu nghiên cứu: 1. Khảo sát các yếu tố ảnh hưởng đến quá trình chiết xuất 
+triterpenoid từ Nấm vân chi đỏ (Pycnoporus sanguineus);2. Xây dựng quy trình chiết xuất cao giàu 
+triterpenoid từ Nấm Vân chi đỏ (Pycnoporus sanguineus) ở quy mô lớn. Đối tượng và phương pháp 
+nghiên cứu: Nấm Vân chi đỏ (Pycnoporus sanguineus) được trồng tại trường Đại học Đồng Tháp. 
+Phương pháp chiết đun cách thủy được lựa chọn để tiến hành khảo sát với 4 yếu tố (loại dung môi 
+chiết, tỉ lệ dược liệu: dung môi, nhiệt độ chiết, thời gian chiết). Hàm lượng triterpenoid được xác định 
+bằng phương pháp đo phổ hấp thu phân tử ngoại kiến (UV-Vis). Kết quả: Kết quả cho thấy các điều 
+kiện tối ưu để chiết xuất saponin triterpen từ Nấm Vân chi đỏ bằng phương pháp đun cách thủy bao 
+gồm dung môi là cồn 80°, tỉ lệ dược liệu:dung môi là 1:10, nhiệt độ 100°C và thời gian là 90 phút. 
+Giá trị trung bình của 03 lô cho thấy hiệu suất chiết đạt 4,61% và hàm lượng triterpenoid trung bình 
+là 10,38%. Kết luận: Nghiên cứu này đã xác định được điều kiện chiết tối ưu triterpen từ Nấm Vân 
+chi đỏ (Pycnoporus sanguineus) bằng phương pháp đun cách thủy với tỉ lệ dung môi, nhiệt độ và thời 
+gian thích hợp. Quy trình chiết đề xuất có thao tác đơn giản, hướng tới ứng dụng trong sản xuất cao 
+giàu triterpenoid trên quy mô lớn. 
+Từ khóa: Nấm Vân chi đỏ, triterpenoid, chiết xuất, UV-Vis. 
+ABSTRACT 
+DEVELOPMENT OF EXTRACTION PROCEDURE FOR 
+TRITERPENOID-RICH EXTRACT FROM PYCNOPORUS SANGUINEUS 
+Chau Thi Kim Tuoi1, Nguyen Thi Ngoc Van1*, Duong Tuyet Ngan1,  
+Tran Duc Tuong2, Dinh Thai Thanh L
+------------------------------------------------------------
+
+--- FILE: DTHUJS.85.pdf ---
+Số trang: 8
+Nội dung trích xuất:
+104
+Natural Sciences issue
+ANTIBACTERIAL ACTIVITY OF FRUITING BODY EXTRACTS
+FROM Pycnoporus sanguineus MUSHROOM
+Tran Duc Tuong1*, Pham Ha Thanh Nguyen1, and Pham Van Hiep2
+1Faculty of Natural Sciences Teacher Education, Dong Thap University, Vietnam
+2Students Affairs Office, Dong Thap University, Vietnam 
+*Corresponding author: Tran Duc Tuong, Email: tdtuong@dthu.edu.vn
+Article history
+Received: 07/5/2021; Received in revised form: 17/6/2021; Accepted: 19/7/2021
+Abstract
+This study aims to provide an in vitro evidence for the potential antibacterial activity of the ethanolic 
+and aqueous extracts from fruiting bodies of the Pycnoporus sanguineus (L.: Fr.) Murrill mushroom via 
+agar well diffusion method (concentration of extracts 250 mg/mL) and determination of the antibacterial 
+activity and minimum inhibitory concentrations (MIC) of ethanolic and aqueous extracts from the fruiting 
+bodies of this mushroom by agar dilution method (concentration range of 25; 12.5; 6.25; 3.125 and 1.5625 
+mg/mL). Ampicillin was used as a positive control for these assays. The results shows that the ethanolic and 
+aqueous extracts from fruiting bodies of the P. sanguineus mushroom created the antibacterial halo ring 
+(6 - 11 mm) on five bacteria strains (E. coli, P. aeruginosa, S. faecalis, S. aureus, and K. pneumoniae). The 
+ampicillin created a fairly large antibacterial halo ring (19 - 34 mm) on three strains of E. coli, S. faecalis 
+and S. aureus. The MIC values of two types of extracts from the fruiting bodies of the this mushroom on the 
+five tested strains of bacteria were all ≤ 25 mg/mL. However, the MIC value of the aqueous extract (≤ 6.25 
+mg/mL) was lower than that of the ethanolic extract (≤ 25 mg/mL). The obtained results indicate that both 
+ethanolic and aqueous extracts from fruiting bodies of the P. sanguineus were able to fight against the five 
+bacteria strains. The P. sanguineus mushroom is potentially used as a natural herbal in antibacterial activity.
+Keywords: Antibacterial activity, antibacterial halo ring, Pycnoporus sanguineus mushroom.
+DOI: https://doi.org/10.52714/dthu.11.5.2022.986
+Cite: Tran, D. T., Pham, H. T. N., & Pham, V. H. (2022). Antibacterial activity of fruiting body extracts from Pycnoporus 
+sanguineus mushroom. Dong Thap University Journal of Science, 11(5), 104-111. https://doi.org/10.52714/dthu.11.5.2022.986.
+
+------------------------------------------------------------

@@ -1,0 +1,376 @@
+﻿==================================================
+FILE: 3421-Bài báo-398-1-10-20210422.pdf
+==================================================
+Số trang: 7
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+Tạp chí Khoa học Trường Đại học Cần Thơ  
+Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80 
+ 
+74 
+ 
+DOI:10.22144/ctu.jsi.2019.046 
+HIỆU QUẢ CỦA THAY THẾ MÙN CƯA CÂY CAO SU BẰNG VỎ TRÀM TRONG 
+NUÔI TRỒNG NẤM VÂN CHI ĐỎ (Pycnoporus sanguineus (L.: FR.) MURRILL) 
+Trần Đức Tường1*, Võ Thị Thu Duyên2, Dương Xuân Chữ3 và Bùi Thị Minh Diệu4 
+1Khoa Sư phạm Lý - Hoá - Sinh, Trường Đại học Đồng Tháp 
+2Học viên cao học, ngành Công nghệ Sinh học, khoá 22, Trường Đại học Cần Thơ 
+3Khoa dược, Trường Đại học Y dược Cần Thơ 
+4Viện Nghiên cứu và Phát triển Công nghệ Sinh học, Trường Đại học Cần Thơ 
+*Người chịu trách nhiệm về bài viết: Trần Đức Tường (email: tdtuong@dthu.edu.vn) 
+Thông tin chung: 
+Ngày nhận bài: 13/11/2018 
+Ngày nhận bài sửa: 27/02/2019 
+Ngày duyệt đăng: 12/04/2019 
+ 
+Title:  
+Effects of the replacement of 
+rubber sawdust by melaleuca 
+bark for Pycnoporus 
+sanguineus (L.: Fr.) Murr. 
+mushroom cultivation 
+Từ khóa:  
+Cọng khoai mì, hạt lúa, hệ sợi 
+nấm, mùn cưa cao su, vân chi 
+đỏ, vỏ tràm 
+Keywords: 
+Cassava stalks, melaleuca 
+bark, Pycnoporus sanguineus, 
+rice grain, rubber sawdust, 
+spawn 
+ABSTRACT 
+The objective of this study was to assess the potential utilization of melaleuca 
+bark for Pycnoporus sanguineus mushroom cultivation. The experiment was 
+carried out in a complete randomized design with 9 treatments (difference in 
+substrate of melaleuca bark replacing rubber sawdust), 3 replications (10 
+bag/each replication). Results showed that at the first phase of
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+Tạp chí Khoa học Trường Đại học Cần Thơ  
+Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80 
+ 
+80 
+ 
+Hình 7: Năng suất nấm tươi 
+Ghi chú: NT1: CTPT1 = 60% VT + 40% MC; NT2: CTPT1 + 5% CG + 5% BB + 2% ĐN; NT3: CTPT1 + 5% CG + 
+5% BB + 0,2% DAP; NT4: CTPT1 + 5% CG + 5% bã bia; NT5: CTPT2 = 30% VT + 70% MC; NT6: CTPT2 + 5% CG 
++ 5% BB + 2% ĐN; NT7: CTPT2 + 5% CG + 5% BB + 0,2% DAP; NT8: CTPT2 + 5% CG + 5% bã bia (CTPT: công 
+thức phối trộn; VT: vỏ tràm; MC: mùn cưa; CG: cám gạo; BB: bột bắp
+
+==================================================
+FILE: CTUMP.1342.pdf
+==================================================
+Số trang: 7
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+ 
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023 
+91 
+10. Sligl W.I., Milner D.A. Jr, Sundar S., et al (2009), Safety and efficacy of corticosteroids for the 
+treatment of septic shock: a systematic review and meta-analysis, Clinical Infectious Diseases, 
+49(1), pp. 93-101, doi: 10.1086/599343. 
+11. Sprung C.L., Annane D., Keh D., et al; CORTICUS Study Group (2008), Hydrocortisone therapy 
+for patients with septic shock, The New England Journal of Medicine, 358(2), pp. 111-124, doi: 
+10.1056/NEJMoa071366. 
+12. Tandan S.M., Guleria R., Gupta N. (2005), Low dose steroids and adrenocortical insufficiency 
+in septic shock: a double-blind randomised controlled trial from India, American Journal of 
+Respiratory and Critical Care Medicine, 2005, A24, doi: 10.1186/s13054-017-1659-4. 
+ 
+ 
+ 
+ 
+ 
+ 
+NGHIÊN CỨU TÁC DỤNG BẢO VỆ GAN CỦA CAO CHIẾT  
+NẤM VÂN CHI ĐỎ (PYCNOPORUS SANGUINEUS) BẰNG  
+MÔ HÌNH GÂY TỔN THƯƠNG GAN IN VIVO  
+Võ Thị Minh Thư1*, Trần Đức Tường2, Nguyễn Thị Ngọc Vân2, Dương Xuân Chữ1  
+1. Trường Đại học Y Dược Cần Thơ 
+2. Trường Đại học Đồng Tháp  
+*Email: minhthu127979@gmail.com 
+Ngày nhận bài: 20/8/2023 
+Ngày phản biện: 15/9/2023 
+ 
+ Ngày duyệt đăng: 30/9/2023 
+TÓM TẮT 
+Đặt vấn đề: Dược liệu nấm Vân chi đỏ có dược tính rất cao là một trong 25 loài nấm chính 
+trên thế giới được nhiều người sử dụng ưa chuộng. Là loài nấm giàu các hoạt chất có hoạt tính sinh 
+học như flavonoid, polyphenol, saponin. Tuy nhiên, hiện nay vẫn chưa có nhiều nghiên cứu về dược 
+lý của loại nấm này. Mục
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+ 
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023 
+97 
+5. Trần Đức Tường và cộng sự. Tác dụng hạ lipid máu của nấm Vân Chi Đỏ (Pycnoporus 
+sanguineus) trên mô hình gây tăng lipid máu nội sinh bằng tyloxapol ở chuột nhắt trắng. Tạp chí 
+Y học Việt Nam. 2017. 461(2), 186-190,  
+6. Nguyễn Thu Hương, Nguyễn Thị Ngọc Hằng. Nghiên cứu tác dụng chống oxy hóa theo hướng 
+bảo vệ gan của nấm Linh Chi Đỏ (Ganoderma lucidum). Tạp chí Y học Thành phố Hồ Chí Minh. 
+Chuyên Đề Y Học Cổ Truyền. 2010. 14(2), 129-134.  
+7
+
+==================================================
+FILE: CTUMP.1783 (1).pdf
+==================================================
+Số trang: 8
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023 
+177 
+7.
+Trần Đức Thành, Nguyễn Minh Núi, Đoàn Văn Đệ. Liên quan giữa nồng độ testosterol huyết tương
+và lipid máu ở bệnh nhân đái thào đường type 2. Tạp chí Y Dược học Quân sự. 2017. 5. 51-56.
+8.
+Raza M.T., Sharif S., Khan Z.A., Sadaf N., Samsam M., Amina U. Frequency of Hypogonadism
+in Type 2 Diabetes Mellitus Patients with and without Coronary Artery Disease. Cureus. 2018.
+11(12). 6500-6523. DOI: 10.7759/cureus.6500.
+NGHIÊN CỨU CHỨC NĂNG BẢO VỆ GAN CỦA CAO CHIẾT 
+NẤM VÂN CHI ĐỎ (Pycnoporus sanguineus) 
+Lê Nhựt Trường1*, Lê Bảo Ngân1, Trần Lê Quỳnh Như1, Trần Thâm Cơ1, 
+Đặng Duy Khánh1, Nguyễn Ngọc Nhã Thảo1, Trần Đức Tường2, Dương Xuân Chữ1 
+1. Trường Đại học Y Dược Cần Thơ
+2. Trường Đại học Đồng Tháp
+*Email: lntruong165@gmail.com
+Ngày nhận bài: 16/6/2023 
+Ngày phản biện: 31/10/2023 
+Ngày duyệt đăng: 25/12/2023 
+TÓM TẮT 
+Đặt vấn đề: Viêm gan là một bệnh lý phổ biến không chỉ ở Việt Nam mà còn trên toàn thế 
+giới. Tình trạng này có thể dẫn đến những biến chứng nguy hiểm như xơ gan, suy gan, ung thư gan 
+thậm chí là tử vong. Nấm Vân Chi đỏ (Pycnoporus sanguineus) là một dược liệu quý, nhiều nghiên 
+cứu đã được thực hiện về tính chất sinh học và hoá học của nấm Vân Chi đỏ, đặc biệt là về hoạt 
+tính kháng viêm, kháng ung thư, kháng oxy hóa,... Tại Việt Nam có rất ít nghiên cứu cụ thể về tác 
+dụng bảo vệ gan của loài dược liệu này. Mục tiêu nghiên cứu: Khảo sát tác dụng hỗ trợ điều trị 
+của cao chiết nấm Vân Chi đỏ trên mô hình chuột nhắt
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023 
+184 
+TÀI LIỆU THAM KHẢO 
+1. Trần Thanh Nhãn. Hóa sinh học. Nhà xuất bản Giáo dục Việt Nam. 2009. 205-214. 
+2. Tạ Thành Văn. Hóa sinh. Nhà xuất bản Y học. 2018. 353 - 365. 
+3. Trần Đức Tường. Nghiên cứu sản xuất và thử nghiệm hoạt tính sinh học của quả thể nấm Vân Chi 
+đỏ (Pycnoporus sp.) từ phụ phế phẩm nông nghiệp. Trường Đại học Y Dược Cần Thơ. 2021. 101. 
+4. Lê Nguyễn Phương Thu, Trần Khánh Hải, Trần Đức Tường, Dương Xuân Chữ. Nghiên cứu độc 
+tính cấp 
+
+==================================================
+FILE: CTUMP.1783.pdf
+==================================================
+Số trang: 8
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023 
+177 
+7.
+Trần Đức Thành, Nguyễn Minh Núi, Đoàn Văn Đệ. Liên quan giữa nồng độ testosterol huyết tương
+và lipid máu ở bệnh nhân đái thào đường type 2. Tạp chí Y Dược học Quân sự. 2017. 5. 51-56.
+8.
+Raza M.T., Sharif S., Khan Z.A., Sadaf N., Samsam M., Amina U. Frequency of Hypogonadism
+in Type 2 Diabetes Mellitus Patients with and without Coronary Artery Disease. Cureus. 2018.
+11(12). 6500-6523. DOI: 10.7759/cureus.6500.
+NGHIÊN CỨU CHỨC NĂNG BẢO VỆ GAN CỦA CAO CHIẾT 
+NẤM VÂN CHI ĐỎ (Pycnoporus sanguineus) 
+Lê Nhựt Trường1*, Lê Bảo Ngân1, Trần Lê Quỳnh Như1, Trần Thâm Cơ1, 
+Đặng Duy Khánh1, Nguyễn Ngọc Nhã Thảo1, Trần Đức Tường2, Dương Xuân Chữ1 
+1. Trường Đại học Y Dược Cần Thơ
+2. Trường Đại học Đồng Tháp
+*Email: lntruong165@gmail.com
+Ngày nhận bài: 16/6/2023 
+Ngày phản biện: 31/10/2023 
+Ngày duyệt đăng: 25/12/2023 
+TÓM TẮT 
+Đặt vấn đề: Viêm gan là một bệnh lý phổ biến không chỉ ở Việt Nam mà còn trên toàn thế 
+giới. Tình trạng này có thể dẫn đến những biến chứng nguy hiểm như xơ gan, suy gan, ung thư gan 
+thậm chí là tử vong. Nấm Vân Chi đỏ (Pycnoporus sanguineus) là một dược liệu quý, nhiều nghiên 
+cứu đã được thực hiện về tính chất sinh học và hoá học của nấm Vân Chi đỏ, đặc biệt là về hoạt 
+tính kháng viêm, kháng ung thư, kháng oxy hóa,... Tại Việt Nam có rất ít nghiên cứu cụ thể về tác 
+dụng bảo vệ gan của loài dược liệu này. Mục tiêu nghiên cứu: Khảo sát tác dụng hỗ trợ điều trị 
+của cao chiết nấm Vân Chi đỏ trên mô hình chuột nhắt
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023 
+184 
+TÀI LIỆU THAM KHẢO 
+1. Trần Thanh Nhãn. Hóa sinh học. Nhà xuất bản Giáo dục Việt Nam. 2009. 205-214. 
+2. Tạ Thành Văn. Hóa sinh. Nhà xuất bản Y học. 2018. 353 - 365. 
+3. Trần Đức Tường. Nghiên cứu sản xuất và thử nghiệm hoạt tính sinh học của quả thể nấm Vân Chi 
+đỏ (Pycnoporus sp.) từ phụ phế phẩm nông nghiệp. Trường Đại học Y Dược Cần Thơ. 2021. 101. 
+4. Lê Nguyễn Phương Thu, Trần Khánh Hải, Trần Đức Tường, Dương Xuân Chữ. Nghiên cứu độc 
+tính cấp 
+
+==================================================
+FILE: CTUMP.2941.pdf
+==================================================
+Số trang: 8
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024 
+142 
+DOI: 10.58490/ctump.2024i79.2941 
+ĐÁNH GIÁ TÁC DỤNG CHỐNG OXY HÓA IN VITRO CỦA  
+CAO CHUẨN HÓA QUẢ THỂ NẤM VÂN CHI ĐỎ  
+(PYCNOPORUS SANGUINEUS MH225776)  
+Đặng Bảo Trân1, Nguyễn Thị Ngọc Vân1, Đặng Duy Khánh1*, Dương Tuyết Ngân1,  
+Đặng Thị Tú Mai1, Phạm Thanh Toàn1, Lý Ngọc Yến Linh1, Cao Yến Linh1,  
+Trần Đức Tường2, Dương Xuân Chữ1 
+1. Trường Đại học Y Dược Cần Thơ 
+2. Trường Đại học Đồng Tháp 
+*Email: ddkhanh@ctump.edu.vn 
+Ngày nhận bài: 29/6/2024 
+Ngày phản biện: 16/7/2024 
+Ngày duyệt đăng: 25/8/2024 
+TÓM TẮT  
+Đặt vấn đề: Nấm Vân chi đỏ là một loại nấm dược liệu giàu các hoạt chất có hoạt tính sinh 
+học, trong đó đáng quan tâm là hợp chất phenolic. Phenolic hiện diện ở nhiều loài thực vật khác nhau 
+và được chứng minh là có khả năng chống oxy hóa vô cùng hiệu quả. Tuy nhiên, chưa có nghiên cứu 
+nào chứng minh khả năng chống oxy hóa của phenolic có trong cao chuẩn hóa quả thể nấm Vân chi 
+đỏ. Mục tiêu nghiên cứu: Xác định hàm lượng phenolic và đánh giá tác dụng chống oxy hóa in vitro 
+của cao chuẩn hóa quả thể nấm Vân chi đỏ được trồng tại Trường Đại học Đồng Tháp. Đối tượng và 
+phương pháp nghiên cứu: Cao chuẩn hóa quả thể nấm Vân chi đỏ; định lượng phenolic bằng phương 
+pháp HPLC với đầu dò PDA; đánh giá tác dụng chống oxy hóa in vitro của cao chuẩn hóa quả thể 
+nấm Vân chi đỏ bằng ba phương pháp DPPH, ABTS•+ và RP. Kết quả: Hàm lượng phenolic là 
+7,33mg/100g cao; cao chuẩn hóa quả thể nấm Vân chi đỏ thể hiện hoạt tính chốn
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024 
+149 
+11. Oyaizu, M. Studies on products of browning reaction antioxidative activities of products of 
+browning reaction prepared from glucosamine. The Japanese journal of nutrition and dietetics. 
+1986. 44(6), 307-315, doi: 10.5264/eiyogakuzashi.44.307. 
+12. Piaru, S. P., Mahmud, R., Majid, A. M. S. A., & Nassar, Z. D. M. Antioxidant and antiangiogenic 
+activities of the essential oils of Myristica fragrans and Morinda citrifolia. Asian Pacific Journal 
+o
+
+==================================================
+FILE: CTUMP.3144.pdf
+==================================================
+Số trang: 7
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024 
+19 
+DOI: 10.58490/ctump.2024i82.3144 
+NGHIÊN CỨU TÁC DỤNG BẢO VỆ GAN CỦA 
+CAO CHUẨN HÓA CHỨA NHÓM PHENOLIC TỪ NẤM VÂN CHI ĐỎ 
+(PYCNOPORUS SANGUINEUS) TRÊN CHUỘT NHẮT TRẮNG 
+Trần Hữu Đạt1*, Võ Thị Minh Thư2, Nguyễn Văn Luân2, 
+Trần Đức Tường3, Nguyễn Thị Ngọc Vân2, Dương Xuân Chữ2 
+1. Trường Đại học Nam Cần Thơ 
+2. Trường Đại học Y Dược Cần Thơ 
+3. Trường Đại học Đồng Tháp 
+*Email: dshuudat@gmail.com 
+Ngày nhận bài: 30/10/2024 
+Ngày phản biện: 07/12/2024 
+Ngày duyệt đăng: 25/12/2024 
+TÓM TẮT 
+Đặt vấn đề: Nấm Vân Chi đỏ có tác dụng bảo vệ gan trước tổn thương oxy hóa. Tuy nhiên, 
+cao chuẩn hóa các thành phần liên quan tác dụng bảo vệ gan trong dược liệu này chưa được nghiên 
+cứu cũng như chưa có nghiên cứu đánh giá tác dụng dược lý của cao chuẩn hóa chứa nhóm phenolic 
+có trong nấm Vân Chi đỏ liên quan tác dụng bảo vệ gan. Mục tiêu nghiên cứu: Đánh giá tác dụng 
+bảo vệ gan của cao chuẩn hóa chứa nhóm phenolic từ nấm Vân Chi đỏ (Pycnoporus sanguineus) 
+trên chuột nhắt trắng. Đối tượng và phương pháp nghiên cứu: Cao chuẩn hóa chứa nhóm phenolic 
+từ nấm Vân Chi đỏ (Pycnoporus sanguineus). Khảo sát tác dụng bảo vệ gan trên mô hình gây tổn 
+thương gan chuột bằng paracetamol. Kết quả: Cao chuẩn hóa chứa nhóm phenolic từ nấm Vân Chi 
+đỏ ở liều uống 500 mg/Kg và 1000 mg/Kg thể hiện tác dụng làm giảm hoạt tính AST, ALT trong 
+huyết tương chuột, làm giảm hàm lượng MDA, phục hồi hàm lượng GSH và cải thiện tình trạng t
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024 
+25 
+tích cực đối với sức khỏe con người do hoạt tính chống oxy hóa, bảo vệ gan [10]. Kết quả 
+nghiên cứu cho thấy, cao chuẩn hóa nấm Vân Chi đỏ ở các liều thử (250 mg/Kg, 500 mg/Kg 
+và 1000 mg/Kg) có tác dụng tốt làm giảm tổn thương tế bào gan thể hiện qua làm giảm hoạt 
+tính các enzym gan AST, ALT trong huyết tương. Tuy nhiên, tác dụng chống oxy hóa của 
+cao chuẩn hóa nấm Vân Chi đỏ thể hiện tác dụng tốt ở 2 liều 500 mg/Kg và 1000 mg/Kg 
+qua giả
+
+==================================================
+FILE: CTUMP.3905.pdf
+==================================================
+Số trang: 8
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025 
+98 
+DOI: 10.58490/ctump.2025i92.3905 
+XÂY DỰNG QUY TRÌNH CHIẾT XUẤT CAO GIÀU TRITERPENOID  
+TỪ NẤM VÂN CHI ĐỎ (PYCNOPORUS SANGUINEUS) 
+Châu Thị Kim Tươi1, Nguyễn Thị Ngọc Vân1*, Dương Tuyết Ngân1,  
+Trần Đức Tường2, Đinh Thái Thanh Liêm1, Phạm Lê Thanh Trúc1,  
+Lâm Ngọc Ngà1, Trần Thị Mỵ Nương1  
+1. Trường Đại học Y Dược Cần Thơ 
+2.Trường Đại học Đồng Tháp 
+*Email: ntnvan@ctump.edu.vn 
+Ngày nhận bài: 14/8/2025 
+Ngày phản biện: 20/9/2025 
+Ngày duyệt đăng: 25/10/2025 
+TÓM TẮT 
+Đặt vấn đề: Nấm Vân chi đỏ (Pycnoporus sanguineus) là loại dược liệu quý thuộc họ nấm lỗ 
+(Polyporaceae) được sử dụng trong y học cổ truyền để điều trị nhiều bệnh lý. Các nghiên cứu gần đây, 
+cho thấy nấm vân chi đỏ chứa nhiều hợp chất sinh học tiềm năng, đặc biệt là nhóm triterpenoid. Tuy 
+nhiên, hiện nay vẫn chưa có quy trình chiết xuất tối ưu để thu được cao chiết giàu nhóm triterpenoid 
+trong dược liệu này. Mục tiêu nghiên cứu: 1. Khảo sát các yếu tố ảnh hưởng đến quá trình chiết xuất 
+triterpenoid từ Nấm vân chi đỏ (Pycnoporus sanguineus);2. Xây dựng quy trình chiết xuất cao giàu 
+triterpenoid từ Nấm Vân chi đỏ (Pycnoporus sanguineus) ở quy mô lớn. Đối tượng và phương pháp 
+nghiên cứu: Nấm Vân chi đỏ (Pycnoporus sanguineus) được trồng tại trường Đại học Đồng Tháp. 
+Phương pháp chiết đun cách thủy được lựa chọn để tiến hành khảo sát với 4 yếu tố (loại dung môi 
+chiết, tỉ lệ dược liệu: dung môi, nhiệt độ chiết, thời gian chiết). Hàm lượng triterpenoid được xác đ
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025 
+105 
+LỜI CẢM ƠN 
+Nhóm nghiên cứu xin chân thành cảm ơn Trường Đại học Y Dược Cần Thơ đã hỗ 
+trợ kinh phí thực hiện đề tài theo Quyết định giao thực hiện số 1900/QĐ-ĐHYDCT ngày 
+22 tháng 05 năm 2025 của Trường Đại học Y Dược Cần Thơ. 
+TÀI LIỆU THAM KHẢO 
+1. Nguyễn Thị Phương, Ngô Nguyên Vũ. Khảo sát hoạt tính kháng oxy hóa và kháng viêm của 
+cao chiết nấm Vân Chi đỏ Pycnoporus sanguineus phân lập tại Việt Nam. Tạp chí Khoa học Đại 
+học Mở Thành phố Hồ Chí 
+
+==================================================
+FILE: DTHUJS.85.pdf
+==================================================
+Số trang: 8
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+104
+Natural Sciences issue
+ANTIBACTERIAL ACTIVITY OF FRUITING BODY EXTRACTS
+FROM Pycnoporus sanguineus MUSHROOM
+Tran Duc Tuong1*, Pham Ha Thanh Nguyen1, and Pham Van Hiep2
+1Faculty of Natural Sciences Teacher Education, Dong Thap University, Vietnam
+2Students Affairs Office, Dong Thap University, Vietnam 
+*Corresponding author: Tran Duc Tuong, Email: tdtuong@dthu.edu.vn
+Article history
+Received: 07/5/2021; Received in revised form: 17/6/2021; Accepted: 19/7/2021
+Abstract
+This study aims to provide an in vitro evidence for the potential antibacterial activity of the ethanolic 
+and aqueous extracts from fruiting bodies of the Pycnoporus sanguineus (L.: Fr.) Murrill mushroom via 
+agar well diffusion method (concentration of extracts 250 mg/mL) and determination of the antibacterial 
+activity and minimum inhibitory concentrations (MIC) of ethanolic and aqueous extracts from the fruiting 
+bodies of this mushroom by agar dilution method (concentration range of 25; 12.5; 6.25; 3.125 and 1.5625 
+mg/mL). Ampicillin was used as a positive control for these assays. The results shows that the ethanolic and 
+aqueous extracts from fruiting bodies of the P. sanguineus mushroom created the antibacterial halo ring 
+(6 - 11 mm) on five bacteria strains (E. coli, P. aeruginosa, S. faecalis, S. aureus, and K. pneumoniae). The 
+ampicillin created a fairly large antibacterial halo ring (19 - 34 mm) on three strains of E. coli, S. faecalis 
+and S. aureus. The MIC values of two types of extracts fro
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+111
+Haemolytic and antimicrobial activities of 
+saponin-rich extracts from guar meal. Food 
+Chemistry, 119, 600-605.
+James, T.Y. et al. (2006). Reconstructing the early 
+evolution of fungi using a six-gene phylogeny. 
+Nature, 443(7113), 818-822. 
+Le, T. H. H., Pham, T. T., & Vu, N. B. (2013). Study 
+extraction and investigation of antibacterial, 
+antioxidant activity of Allium schoenoprasum. 
+Journal of Fisheries Science and Technology, 
+4, 88-94.
+Mahesh, B., & Satish, S. (2008). Antimicrobial 
+
+

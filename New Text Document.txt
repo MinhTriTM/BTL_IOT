@@ -1,0 +1,23 @@
+nghiên cứu tài liệu và lập kế hoạch môn IOT.  sau nàu tái tận dụng cho Đề Tài Nghiên cứu Khoa học Sau Này: Đề tài 1: tôi chủ nhiệm, model nhận dạng dinh trưởng và đánh giá, dự kiến sản lượng nấm, làm trong
+  1 năm,  ( hình ảnh dự kiến tốt nhất là chỉ nấm sạch không bệnh, nhưng nếu không đủ thid buộc phải sử dụng thêm các ảnh bệnh, chỉ có: Non, Lớn, Gìa (kích thước, nhiệt, độ ẩm,..., data thu thập 2 vụ, mỗi ngày
+  chụp 1 lần, hoặc sao đấy, có 100 phôi, mỗi phôi khoảng 20 lỗ ra nấm >> 2000k ảnh/ ngày. hoặc cách nào khác). Đề tài 2: Phan Trần Gia Hưng, nhận dạng nấm( bình thường, bệnh nấm trắng, xanh, đen, xám, khô).  ESP32-S3: không chịu nỗi web cam, ESP ko bao giờ chịu nỗi web cam vì giới hạn dưới tối thiểu của web cam chúng tôi có là 450p và 25fps và 720p 15fps, nên esp ko chịu nỗi. Hiện có 1 nhà nấm chính thức đã có hệ IOT sẵn, từ các cảm biến,..., đã đẩy lên blink và kéo về 1 app thực tế rồi, tôi dự kiến: 1 sẽ kéo từng blink về, 2 dùng esp 23 s3 và esp 8266 giả lập data, 3 là mua các
+  cảm biến mới làm mới 100% ( tốn tiền và thơig gian), lập kế hoạch chính thức đầy đủ thực tế, hiện thực cho cả 3 dự kiến. hiện chưa có model yolo nào cả, chưa được training... ngoài ra đang có 1 động cơ step
+  360 độ nhôm., có khá nhiều led, 1 mạch loa bluethoot và 1 loa có thể connect 15w vào mạch loa, cần mua những gì..., 
+
+viết 3 file markdown kế hoạch chỉ môn IOT vào:
+Còn nếu có thêm nghiên cứu khoa học thì ưu tiên của tôi:Đoàn Minh Trí. 
+D:\IOT_NDNAM\Jetson_ogirin_nano_8GB\KH1.md
+D:\IOT_NDNAM\Jetson_ogirin_nano_8GB\KH2.md
+D:\IOT_NDNAM\Jetson_ogirin_nano_8GB\KH3.md
+
+
+Hiện đang làm bài tập lớn môn IOT, Còn nghiên cứu khoa học hiện tại chỉ nên kèm theo.
+
+
+
+
+
+
+
+
+

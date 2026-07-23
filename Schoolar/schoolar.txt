@@ -1,0 +1,285 @@
+English
+Nhảy đến nội dung chínhNhảy đến menu điều hướng chínhNhảy đến chân trang web
+
+ISSN 1859-4433
+eISSN: 2615-9635
+Nhảy đến nội dung chínhNhảy đến menu điều hướng chínhNhảy đến chân trang web
+GIỚI THIỆU HỘI ĐỒNG BIÊN TẬP CÁC SỐ TẠP CHÍ  HƯỚNG DẪN  GỬI BÀI ĐĂNG NHẬP ĐĂNG KÝ Tìm kiếm
+Trang chủ / Lưu trữ / Tập 82 Số 3 (2026): Số 3 (82) 2026 / Tạp chí Khoa học Đại học Thủ Dầu Một
+Nhận dạng hình ảnh nấm dựa trên mô hình học sâu Efficientnetv2-S
+Các tác giả
+Nguyễn Quốc Nhựt 
+Viện Công nghệ Số, Trường Đại học Thủ Dầu Một
+Tác giả
+Dương Thị Kim Chi 
+Viện Công nghệ Số, Trường Đại học Thủ Dầu Một
+Tác giả
+DOI: https://doi.org/10.37550/tdmu.EJS/V2026.03.763
+Google Scholar | Crossref
+Từ khóa: Artificial Intelligence, Edible Mushrooms, EfficientNetV2-S, phân loại hình ảnh.
+Tóm tắt
+Nhu cầu tự động phân tích và xử lý hình ảnh đã trở thành một yêu cầu quan trọng trong nhiều lĩnh vực như y tế, nông nghiệp hiện đại. Tuy nhiên, việc phân loại hình ảnh bằng phương pháp truyền thống thường gặp nhiều khó khăn do sự đa dạng về màu sắc, kích thước, góc chụp và điều kiện ánh sáng của dữ liệu ảnh. Trong nghiên cứu này, chúng tôi đề xuất mô hình học sâu EfficientNetV2-S kết hợp với kỹ thuật Grad-CAM nhằm tăng cường khả năng trực quan hóa các vùng đặc trưng quan trọng trên ảnh, qua đó cải thiện hiệu quả nhận dạng. Phương pháp đề xuất áp dụng trên bộ dữ liệu hình ảnh nấm được công bố công khai trên Kaggle. Kết quả cho thấy mô hình đề xuất đạt hiệu năng vượt trội trên nhiều chỉ số đánh giá quan trọng, bao gồm độ chính xác, độ nhạy (Recall), độ đặc hiệu (Specificity), F1-score và ROC, với các giá trị đều đạt mức 0,98. Những kết quả này khẳng định tính khả thi cũng như tiềm năng ứng dụng thực tiễn của mô hình trong bài toán nhận dạng hình ảnh nấm. Trong tương lai, mô hình từ nghiên cứu này có thể được phát triển thành một công cụ hỗ trợ nhận dạng nấm nhanh chóng và chính xác hơn, qua đó góp phần hạn chế nguy cơ ngộ độc nấm trong thực tế.
+
+Lượt tải xuống
+Tài liệu tham khảo
+
+Lượt tải xuống
+ PDF
+Đã Xuất bản
+30-06-2026
+Số
+Tập 82 Số 3 (2026): Số 3 (82) 2026
+Chuyên mục
+Tạp chí Khoa học Đại học Thủ Dầu Một
+Cách trích dẫn
+Nguyễn Quốc, N., & Dương Thị Kim, C. (2026). Nhận dạng hình ảnh nấm dựa trên mô hình học sâu Efficientnetv2-S . Thu Dau Mot University Journal of Science, 82(3), 206-216. https://doi.org/10.37550/tdmu.EJS/V2026.03.763
+Các định dạng trích dẫn khác
+Các bài báo được đọc nhiều nhất của cùng tác giả
+Xây dựng mô hình học sâu hỗ trợ nhận dạng nấm độc và triển khai trên ứng dụng di động
+ Cao Thành Phát , Dương Thị Kim Chi,
+ Thu Dau Mot University Journal of Science: Tập 82 Số 3 (2026): Số 3 (82) 2026
+Các bài báo tương tự
+MAL-UHCNN: PHÁT HIỆN MÃ ĐỘC ANDROID SỬ DỤNG HÌNH ẢNH PHÂN TÍCH TỪ ĐỒ THỊ GỌI HÀM VÀ MẠNG NƠ-RON TÍCH CHẬP LAI
+ Quách Vũ Thường, Đỗ Minh Tiến, Vũ Đức Thịnh,
+ Thu Dau Mot University Journal of Science: Tập 81 Số 1 (2026): Chuyên san Công nghệ Thông tin và Điện - điện tự
+Xây dựng mô hình học sâu hỗ trợ nhận dạng nấm độc và triển khai trên ứng dụng di động
+ Cao Thành Phát , Dương Thị Kim Chi,
+ Thu Dau Mot University Journal of Science: Tập 82 Số 3 (2026): Số 3 (82) 2026
+Ứng dụng học máy trong phát hiện sớm tổn thương phổi dựa trên Iridology
+ Phạm Thị Hồng Ngân , Nguyễn Chí Cường , Hồ Đắc Hưng ,
+ Thu Dau Mot University Journal of Science: Tập 82 Số 3 (2026): Số 3 (82) 2026
+Nỗi lo lắng khi nói ngoại ngữ của sinh viên đào tạo từ xa
+ Nguyễn Thị Thu Tuyền,
+ Thu Dau Mot University Journal of Science: Tập 82 Số 3 (2026): Số 3 (82) 2026
+Xây dựng mô hình Ensemble Learning nhận diện và phân lớp hành vi tuyển sinh từ dữ liệu thí sinh đại học
+ Nguyễn Anh Kha , Tô Vĩnh Bảo , Nguyễn Trung Vũ ,
+ Thu Dau Mot University Journal of Science: Tập 82 Số 3 (2026): Số 3 (82) 2026
+Phân vùng hình ảnh dựa trên mạng Nơ-ron tam phân triển khai trên thanh chéo điện trở nhớ trong điện toán biên IoT
+ Nguyễn Văn Tiến ,
+ Thu Dau Mot University Journal of Science: Tập 82 Số 3 (2026): Số 3 (82) 2026
+NGHIÊN CỨU ỨNG DỤNG THUẬT TOÁN LAI SONG SONG WOA-GWO TRONG BÀI TOÁN PHÂN ĐOẠN ẢNH XÁM ĐA MỨC DỰA TRÊN ĐỘ ĐO MỜ FUZZY ENTROPY
+ Trương Văn Thạch Bảo, Nguyễn Thế Duy, Lê Hoàng Hải, Đinh Nguyễn Trọng Nghĩa,
+ Thu Dau Mot University Journal of Science: Tập 81 Số 1 (2026): Chuyên san Công nghệ Thông tin và Điện - điện tự
+THIẾT KẾ, CHẾ TẠO MÔ HÌNH HỆ THỐNG THU, PHÂN LOẠI VÀ VẬN CHUYỂN RÁC Ở NHÀ CAO TẦNG, CHUNG CƯ
+ Bảo Ngô,
+ Thu Dau Mot University Journal of Science: Tập 2 Số 2020 (2020): Journal (Issue 2020)
+Ảnh hưởng của độ tuổi và trình độ học vấn của người dân đến công tác đăng ký cấp giấy chứng nhận quyền sử dụng đất tại phường Thủ Dầu Một
+ Bùi Ngọc Ngân , Nguyễn Thị Thanh Thảo ,
+ Thu Dau Mot University Journal of Science: Tập 82 Số 3 (2026): Số 3 (82) 2026
+Phân tích các yếu tố ảnh hưởng đến quyết định lựa chọn cơ sở khám chữa bệnh của người dân tại Thành phố Hồ Chí Minh
+ Nguyễn Thị Trúc Phương, Nguyễn Khoa Trường An,
+ Thu Dau Mot University Journal of Science: Tập 82 Số 3 (2026): Số 3 (82) 2026
+
+1-10 trên 248 Tiếp
+Bạn cũng có thể bắt đầu một tìm kiếm tương tự nâng cao cho bài báo này.
+
+Duyệt
+Thể loại
+INDEXING
+파일:Google Scholar logo 2015.PNG - 위키백과, 우리 모두의 백과사전
+
+Hoa Binh University Journal of Science and Technology an Official Crossref  Member - Hoa Binh University
+
+Key Considerations Before Submitting Your Journal to DOAJ Index - OPEN  JOURNAL SYSTEM SERVICES
+
+ 
+
+TẠP CHÍ KHOA HỌC TRƯỜNG ĐẠI HỌC THỦ DẦU MỘT
+Cơ quan chủ quản: TRƯỜNG ĐẠI HỌC THỦ DẦU MỘT
+
+Giấy phép hoạt động số: số 585/GP-BTTT, ngày 13/12/2022
+
+Cơ quan cấp phép: Bộ Thông tin & Truyền thông
+
+Copyright© 2024 TẠP CHÍ KHOA HỌC TRƯỜNG ĐẠI HỌC THỦ DẦU MỘT
+
+ 
+Địa chỉ: Số 06, Trần Văn Ơn, Phường Phú Lợi, TP Hồ Chí Minh
+
+Điện thoại: (+84) 0274 382 2518 (Ext. 122) | Email: editor@tdmu.edu.vn
+
+Website: https://journal.tdmu.edu.vn/ | https://tdmujournal.vn/
+
+Tổng biên tập: PGS.TS. Lê Tuấn Anh
+
+© 2024 Trường Đại học Thủ Dầu Một. Powered by OJS.
+
+Demirel, Y., & Demirel, G. (2023). Deep learning based approach for classification of mushrooms. Gazi University Journal of Science Part A: Engineering and Innovation, 10(4), 487-498. https://dergipark.org.tr/en/pub/gujsa/article/1355751
+
+Hương, T. T. ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC. https://scholar.dlu.edu.vn/thuvienso/bitstream/DLU123456789/279961/1/105018-529-215312-1-10-20241122.pdf
+
+
+Kaushik, P., & Kaur, S. (2024, December). Deep Learning-based mushroom species classification: analyzing the performance of CNN on diverse fungi. In 2024 13th International Conference on System Modeling & Advancement in Research Trends (SMART) (pp. 21-27). IEEE. https://ieeexplore.ieee.org/abstract/document/10882508/
+
+
+Ahmad, M. H., Sohag, S. R., Bormon, S., Shishir, H. R., & Antar, S. H. (2024, September). AI-driven mycology: transfer learning for automated mushroom species identification. In 2024 IEEE International Conference on Computing, Applications and Systems (COMPAS) (pp. 1-9). IEEE. https://ieeexplore.ieee.org/abstract/document/10796621/
+
+
+
+Wahyudi, W., & Shidik, G. F. (2024, September). Edible and poisonous mushroom classification using convolution neural network (cnn). In 2024 International Seminar on Application for Technology of Information and Communication (iSemantic) (pp. 7-12). IEEE. https://ieeexplore.ieee.org/abstract/document/10762192/
+
+
+
+Peng, J., Li, S., Li, H., Lan, Z., Ma, Z., Xiang, C., & Li, S. (2025). Mushroom species classification and implementation based on improved MobileNetV3. Journal of Food Science, 90(4), e70186. https://ift.onlinelibrary.wiley.com/doi/abs/10.1111/1750-3841.70186
+
+
+
+I'tisyam, I. M., Wijaya, N., & Pradila, R. (2023). Implementation of Deep Learning for Classification of Mushroom Using CNN Algorithm. International Journal of Informatics and Computation, 5(1), 1-9. https://ijicom.respati.ac.id/index.php/ijicom/article/view/42
+
+
+
+
+Algarme, M. A. P., & Villegas, S. R. P. (2025, March). Profiling Mushrooms in the Philippines Using Ensemble Transfer Learning. In 2025 IEEE Conference on Computer Applications (ICCA) (pp. 1-6). IEEE. https://ieeexplore.ieee.org/abstract/document/11011060/
+
+
+Kerta, J. M., Rangkuti, A. H., Lau, S. L., Kurniawan, A., Gabriela, M., & Tandianto, A. (2025). Improving accuracy in deep learning-based mushroom image classification through optimal use of classification techniques. JOIV: International Journal on Informatics Visualization, 9(3), 1298-1309. https://www.joiv.org/index.php/joiv/article/view/2820
+
+
+KETWONGSA, M. W. (2022). Comparing different of deep learning models for classification mushroom morphology (Doctoral dissertation, Luận văn Thạc sĩ). Trường Đại học Khon Kaen, Thái Lan). https://app.gs.kku.ac.th/images/img/news/files/7f552-1-e-.pdf
+
+Tạp chí Khoa học Đại học Thủ Dầu Một Số 5(72)-2024 https://vjol.info.vn/index.php/tdm 27 ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC Trần Thu Hương(1) (1) Trường Đại học Thủ Dầu Một Ngày nhận bài 21/7/2024; Chấp nhận đăng 11/9/2024 Liên hệ email: huongtt@tdmu.edu.vn https://vjol.info.vn/tdm/article/download/105018/88411/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

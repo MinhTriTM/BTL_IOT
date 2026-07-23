@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/CMakeFiles/bootloader
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/CMakeFiles/bootloader.rule
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/CMakeFiles/bootloader-complete.rule
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/IOT_NDNAM/esp32_camera_yolo/.pio/build/YD-ESP32-S3-N16R8/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

@@ -1,0 +1,137 @@
+﻿=== TÀI LIỆU [1]: 3421-Bài báo-398-1-10-20210422.pdf ===
+Tổng số trang: 7
+Dữ liệu trang:
+  Trang 1 (file PDF): đầu=['Tạp chí Khoa học Trường Đại học Cần Thơ', 'Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80', '74'], cuối=['của thay thế mùn cưa cây cao su bằng vỏ tràm trong nuôi trồng nấm vân chi đỏ (Pycnoporus', 'sanguineus (L.: Fr.) Murrill). Tạp chí Khoa học Trường Đại học Cần Thơ. 55(Số chuyên đề: Công', 'nghệ Sinh học)(2): 74-80.']
+  Trang 2 (file PDF): đầu=['Tạp chí Khoa học Trường Đại học Cần Thơ', 'Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80', '75'], cuối=['nghiệm thức có tơ phát triển đồng nhất, khỏe và lan', 'nhanh nhất được chọn để chủng vào các bịch cơ chất', 'sản xuất quả thể.']
+  Trang 3 (file PDF): đầu=['Tạp chí Khoa học Trường Đại học Cần Thơ', 'Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80', '76'], cuối=['Ghi chú: CV (%) ngày 1 = 16,5%; CV (%) ngày 2 = 18,0%; CV(%) ngày 3 = 6,5%; CV(%) ngày 4 = 6,8%. Các giá trị', 'trung bình của các cột trong cùng mốc thời gian có các ký tự đi cùng giống nhau thì khác biệt không có ý nghĩa thống kê', '(p < 0,05). Các thanh dọc (error bar) trên biểu đồ hình cột thể hiện độ lệch chuẩn của giá trị trung bình nghiệm thức']
+  Trang 4 (file PDF): đầu=['Tạp chí Khoa học Trường Đại học Cần Thơ', 'Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80', '77'], cuối=['6,9%. Các giá trị trung bình của các cột trong cùng mốc thời gian có các ký tự đi cùng giống nhau thì khác biệt không', 'có ý nghĩa thống kê (p < 0,05). Các thanh dọc (error bar) trên biểu đồ hình cột thể hiện độ lệch chuẩn của giá trị trung', 'bình nghiệm thức']
+  Trang 5 (file PDF): đầu=['Tạp chí Khoa học Trường Đại học Cần Thơ', 'Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80', '78'], cuối=['7,2%; NT5 = 5,1%; NT6 = 13,5%; NT7 = 4,3%; NT8 = 9,5%; NT9 = 1,7%). Các giá trị trung bình của các cột có các', 'ký tự đi cùng giống nhau thì khác biệt không có ý nghĩa thống kê (p < 0,05). Các thanh dọc (error bar) trên biểu đồ hình', 'cột thể hiện độ lệch chuẩn của giá trị trung bình nghiệm thức']
+  Trang 6 (file PDF): đầu=['Tạp chí Khoa học Trường Đại học Cần Thơ', 'Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80', '79'], cuối=['tơ = 14,6%; CV (%) tơ lan kín = 8,6%; CV (%) bắt đầu ra quả thể = 5,6%; CV (%) thu hoạch quả thể = 4,8%. Các giá', 'trị trung bình của các cột trong cùng một giai đoạn có các ký tự đi theo giống nhau thì khác biệt không có ý nghĩa thống', 'kê (p < 0,05). Các thanh dọc (error bar) trên biểu đồ hình cột thể hiện độ lệch chuẩn của giá trị trung bình nghiệm thức']
+  Trang 7 (file PDF): đầu=['Tạp chí Khoa học Trường Đại học Cần Thơ', 'Tập 55, Số chuyên đề: Công nghệ Sinh học (2019)(2): 74-80', '80'], cuối=['Chi (Trametes versicolor (L.) Pilát) trồng trên các', 'loại giá thể tại Thừa Thiên Huế. Tạp chí Khoa học', 'và Công nghệ Nông nghiệp. 1(1): 77-86.']
+
+Tìm kiếm từ khóa trong text:
+  'no.': 15 matches, ví dụ: ['NUÔI TRỒNG NẤM VÂN CHI ĐỎ (Pycnoporus sanguineus (L.: FR.) MURR', 'bark for Pycnoporus', 'bark, Pycnoporus sanguineus,']
+  'tập': 9 matches, ví dụ: ['Tập 55, Số chuyên đề: Công nghệ S', 'Tập 55, Số chuyên đề: Công nghệ S', 'rất lớn. Đặc biệt, ở các khu tập kết, khai thác']
+  'số': 13 matches, ví dụ: ['Tập 55, Số chuyên đề: Công nghệ Sinh học', 'ọc Trường Đại học Cần Thơ. 55(Số chuyên đề: Công', 'Tập 55, Số chuyên đề: Công nghệ Sinh học']
+  '2019': 11 matches, ví dụ: ['huyên đề: Công nghệ Sinh học (2019)(2): 74-80', 'DOI:10.22144/ctu.jsi.2019.046', 'Ngày nhận bài sửa: 27/02/2019']
+
+=== TÀI LIỆU [2]: DTHUJS.85.pdf ===
+Tổng số trang: 8
+Dữ liệu trang:
+  Trang 1 (file PDF): đầu=['104', 'Natural Sciences issue', 'ANTIBACTERIAL ACTIVITY OF FRUITING BODY EXTRACTS'], cuối=['DOI: https://doi.org/10.52714/dthu.11.5.2022.986', 'Cite: Tran, D. T., Pham, H. T. N., & Pham, V. H. (2022). Antibacterial activity of fruiting body extracts from Pycnoporus', 'sanguineus mushroom. Dong Thap University Journal of Science, 11(5), 104-111. https://doi.org/10.52714/dthu.11.5.2022.986.']
+  Trang 2 (file PDF): đầu=['105', 'HOẠT TÍNH KHÁNG KHUẨN', 'CỦA CAO CHIẾT QUẢ THỂ NẤM VÂN CHI ĐỎ'], cuối=['vân chi đỏ có tiềm năng được sử dụng như một loại thảo dược tự nhiên có khả năng kháng khuẩn.', 'Từ khoá: Hoạt tính kháng khuẩn, nấm vân chi đỏ, vòng kháng khuẩn.', 'Dong Thap University Journal of Science, Vol. 11, No. 5, 2022, 104-111']
+  Trang 3 (file PDF): đầu=['106', 'Natural Sciences issue', '1.\t Introduction'], cuối=['antibacterial halo ring (mm) appeared in the agar', 'well diffusion of extracts from the P. sanguineus', 'mushroom.']
+  Trang 4 (file PDF): đầu=['107', '2.3.3. Determination of MIC of ethanolic and', 'aqueous extracts from the fruiting bodies of P. san\xad'], cuối=['P. sanguineus mushroom', 'Notes: Sample 1 (ethanolic extract); Sample 2 (aqueous extract); Sample control (distilled water).', 'Dong Thap University Journal of Science, Vol. 11, No. 5, 2022, 104-111']
+  Trang 5 (file PDF): đầu=['108', 'Natural Sciences issue', 'The antibacterial activity of the P. sanguineus'], cuối=['and aqueous extract (MIC = 62.5 - 125 mg/mL)', 'from the fruit of Lycoperdon perlatum mushroom', '(Akpi et al., 2017).']
+  Trang 6 (file PDF): đầu=['109', 'Table 2. MIC values (mg/mL) of ethanolic and aqueous extracts from the fruiting bodies of the', 'P. sanguineus mushroom and ampicillin'], cuối=['Figure 4. Image of Minimum inhibitory concentration (MIC) test of aqueous extract', 'Notes: E. coli (E), P. aeruginosa (P), S. faecalis (S), S. aureus (Sta), K. pneumoniae (K).', 'Dong Thap University Journal of Science, Vol. 11, No. 5, 2022, 104-111']
+  Trang 7 (file PDF): đầu=['110', 'Natural Sciences issue', '0.016 mg/mL'], cuối=['caiabi, txicffo e txucarrarnffe. Rickia, 8, 1-5.', 'Hassan, S. M., Haq, A. U., Byrd, J. A., Berhowd, M.', 'A., Cartwrightb, A. L., & Bailey, C. A.(2010).']
+  Trang 8 (file PDF): đầu=['111', 'Haemolytic and antimicrobial activities of', 'saponin-rich extracts from guar meal. Food'], cuối=['perspectives (review). International Journal of', 'Medicinal Mushrooms, 1, 31-62.', 'Dong Thap University Journal of Science, Vol. 11, No. 5, 2022, 104-111']
+
+Tìm kiếm từ khóa trong text:
+  'vol': 5 matches, ví dụ: ['niversity Journal of Science, Vol. 11, No. 5, 2022, 104-111', 'niversity Journal of Science, Vol. 11, No. 5, 2022, 104-111', 'niversity Journal of Science, Vol. 11, No. 5, 2022, 104-111']
+  'no.': 96 matches, ví dụ: ['FROM Pycnoporus sanguineus MUSHROOM', 'bacterial activity of the ethanolic', 'rom fruiting bodies of the Pycnoporus sanguineus (L.: Fr.) Murr']
+  'số': 1 matches, ví dụ: ['h ở các nồng độ giảm theo cấp số mũ (25; 12,5; 6,25; 3,125 và']
+  '2019': 3 matches, ví dụ: ['an et al., 2017; Tran et al., 2019).', 'D. (2019). Effects of the replacement', 'Tran, D. T. (2019). Production of Pycnoporus']
+  '2021': 4 matches, ví dụ: ['Received: 07/5/2021; Received in revised form: 17', '/6/2021; Accepted: 19/7/2021', 'Ngày nhận: 07/5/2021; Ngày nhận chỉnh sửa: 17/6/20']
+  '2022': 7 matches, ví dụ: ['://doi.org/10.52714/dthu.11.5.2022.986', 'ham, H. T. N., & Pham, V. H. (2022). Antibacterial activity of f', '://doi.org/10.52714/dthu.11.5.2022.986.']
+
+=== TÀI LIỆU [3]: CTUMP.1342.pdf ===
+Tổng số trang: 7
+Dữ liệu trang:
+  Trang 1 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', '91', '10. Sligl W.I., Milner D.A. Jr, Sundar S., et al (2009), Safety and efficacy of corticosteroids for the'], cuối=['thể nấm Vân chi đỏ có tác dụng hỗ trợ bảo vệ gan trong mô hình gây độc mạn tính bằng CCl4 trên', 'chuột nhắt trắng.', 'Từ khóa: Cao chiết quả thể nấm Vân chi đỏ, kích thích miễn dịch, bảo vệ gan.']
+  Trang 2 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', '92', 'ABSTRACT'], cuối=['thực phẩm đạt chuẩn Viện Pasteur, nước uống đầy đủ và được nuôi ổn định 1 tuần trước khi', 'tiến hành thí nghiệm trong điều kiện của phòng thí nghiệm Dược lý - Khoa Dược - Trường', 'Đại học Y Dược Cần Thơ.']
+  Trang 3 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', '93', 'Hóa chất và trang thiết bị trong nghiên cứu:'], cuối=['III. KẾT QUẢ NGHIÊN CỨU', '- Tác động bảo vệ gan của cao chiết quả thể nấm Vân chi đỏ:', '+ Tác động trên hoạt tính enzym AST, ALT.']
+  Trang 4 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', '94', 'Biểu đồ 1. Hoạt tính enzym AST, ALT trong tác động bảo vệ gan của cao chiết nấm Vân'], cuối=['Cao cồn 500', 'Cao cồn 1000', 'Hàm lượng MDA gan (nmol/mg)']
+  Trang 5 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', '95', 'Hình 1. Đại thể mô học gan chuột: A: Lô sinh lý; B: Lô bệnh; C: Lô chứng dương; D: Lô'], cuối=['C', 'D', 'B']
+  Trang 6 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', '96', 'khi so với chứng sinh lý. Điều đó chứng tỏ CCl4 đã gây tổn thương tế bào gan, làm giải'], cuối=['44(8),', 'e13247,', 'https://doi.org/10.1111/jfbc.13247.']
+  Trang 7 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', '97', '5. Trần Đức Tường và cộng sự. Tác dụng hạ lipid máu của nấm Vân Chi Đỏ (Pycnoporus'], cuối=['non xếp hàng thứ hai chỉ sau bệnh thuộc hệ tuần hoàn. Do đó, cần hết sức quan tâm đến những bệnh', 'nhân này khi nhập viện.', 'Từ khóa: Tử vong, bệnh nhi tử vong, tử vong trong 24 giờ nhập viện.']
+
+Tìm kiếm từ khóa trong text:
+  'no.': 30 matches, ví dụ: ['5), Low dose steroids and adrenocortical insufficiency', 'NẤM VÂN CHI ĐỎ (PYCNOPORUS SANGUINEUS) BẰNG', 'học như flavonoid, polyphenol, saponin. Tuy nhiên, hiện nay']
+  'tập': 2 matches, ví dụ: ['uất bản Y học,  Hà Nội. 2012. tập 2, 222-223,', 'Trường Đại học Cần Thơ. 2018. Tập 54(số 7A), 94-100, DOI: 10.22']
+  'số': 11 matches, ví dụ: ['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', 'TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', 'TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023']
+  '2022': 3 matches, ví dụ: ['ỆN NHI ĐỒNG ĐỒNG NAI NĂM 2018-2022', 'ện Nhi đồng Đồng Nai năm 2018-2022. Đối tượng và phương pháp ngh', '24 giờ đầu 01/01/2018 – 30/09/2022']
+  '2023': 13 matches, ví dụ: ['HÍ Y DƯỢC HỌC CẦN THƠ – SỐ 64/2023', 'Ngày nhận bài: 20/8/2023', 'Ngày phản biện: 15/9/2023']
+
+=== TÀI LIỆU [4]: CTUMP.1783.pdf ===
+Tổng số trang: 8
+Dữ liệu trang:
+  Trang 1 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', '177', '7.'], cuối=['gan so với lô chứng bệnh. Kết luận: Cao chiết nấm Vân Chi đỏ thể hiện tác dụng hỗ trợ điều trị', 'viêm gan.', 'Từ khóa: Nấm Vân Chi đỏ, bảo vệ gan, carbon tetrachloride, cao chiết nấm.']
+  Trang 2 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', '178', 'ABSTRACT'], cuối=['2.1. Động vật thí nghiệm', 'Chuột nhắt trắng chủng Swiss albino khỏe mạnh cung cấp bởi Viện Vắc xin và Sinh', 'phẩm Y tế Nha Trang, 5 - 6 tuần tuổi, trọng lượng 20 - 25g. Chuột được nuôi bằng thực']
+  Trang 3 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', '179', 'phẩm viên, nước uống đầy đủ và được ổn định ít nhất 1 tuần trước khi tiến hành thí nghiệm'], cuối=['Tác động của cao chiết nấm Vân Chi đỏ trên hoạt tính enzym ALT, AST sau 14', 'ngày thử nghiệm khảo sát tác dụng hỗ trợ điều trị trên mô hình gây tổn thường gan chuột', 'bằng CCl4 được trình bày trong Hình 1 và Hình 2.']
+  Trang 4 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', '180', 'Biểu đồ 1. Hoạt tính enzym ALT trong khảo sát tác dụng hỗ trợ điều trị'], cuối=['#', '#', '@']
+  Trang 5 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', '181', 'Nhận xét: Các lô DMSO, dầu olive có chỉ số enzym AST khác nhau không có ý'], cuối=['Silymarin', '*: p < 0,05 so với mẫu sinh lý; #: p < 0,05: so với mẫu chứng bệnh', 'Hàm lượng MDA gan (nmol/mg)']
+  Trang 6 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', '182', 'Nhận xét: Kết quả từ Hình 1 cho thấy đại thể gan chuột ở lô chứng bệnh bị tổn thương'], cuối=['4', '3', '2']
+  Trang 7 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', '183', 'Gây độc bằng CCl4 gây tổn thương gan dẫn tới viêm, hoại tử nhu mô gan. Khi cho'], cuối=['hoạt độ ALT, AST trong huyết thanh, giảm hàm lượng MDA ở dịch đồng thể gan và đồng', 'thời làm giảm tổn thương mô bệnh học gan (đại thể và vi thể) trên mô hình chuột nhắt trắng', 'được gây tổn thương gan bằng CCl4.']
+  Trang 8 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', '184', 'TÀI LIỆU THAM KHẢO'], cuối=['cộng, Trường Đại học Y Dược Cần Thơ năm 2022 thông qua bộ câu hỏi tự điền. Kết quả: Tỷ lệ sinh', 'viên có kiến thức đúng, thái độ tốt và có thực hành/tham gia các hoạt động nghiên cứu khoa học lần', 'lượt là 40,2%, 51,3% và 29,5%. Các rào cản nghiên cứu khoa học gồm: không có ý tưởng (56,4%);']
+
+Tìm kiếm từ khóa trong text:
+  'no.': 21 matches, ví dụ: ['NẤM VÂN CHI ĐỎ (Pycnoporus sanguineus)', 'à tử vong. Nấm Vân Chi đỏ (Pycnoporus sanguineus) là một dược l', '(Pycnoporus sanguineus MH225776). Tạo']
+  'số': 29 matches, ví dụ: ['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', 'TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', 'TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023']
+  '2019': 2 matches, ví dụ: ['. Tạp chí Y Dược học Cần Thơ. 2019. số 22-25, 556-563.', 'er Injury in Mice. Nutrients. 2019. 11(11),']
+  '2021': 1 matches, ví dụ: ['rường Đại học Y Dược Cần Thơ. 2021. 101.']
+  '2022': 3 matches, ví dụ: ['NG ĐẠI HỌC Y DƯỢC CẦN THƠ NĂM 2022', 'ng Đại học Y Dược Cần Thơ năm 2022. Đối tượng và', 'ng Đại học Y Dược Cần Thơ năm 2022 thông qua bộ câu hỏi tự điền.']
+  '2023': 14 matches, ví dụ: ['HÍ Y DƯỢC HỌC CẦN THƠ – SỐ 69/2023', 'Ngày nhận bài: 16/6/2023', 'Ngày phản biện: 31/10/2023']
+
+=== TÀI LIỆU [5]: CTUMP.2941.pdf ===
+Tổng số trang: 8
+Dữ liệu trang:
+  Trang 1 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', '142', 'DOI: 10.58490/ctump.2024i79.2941'], cuối=['antioxidant effects of the standardized fruiting body extract from Pycnoporus sanguineus grown at', 'Dong Thap University. Materials and methods: Extract of Pycnoporus sanguineus (MH225776);', 'Phenolic quantification by HPLC with photodiode array (PDA) detector; Analyzation of the in vitro']
+  Trang 2 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', '143', 'antioxidant effect of the standardized extract by three methods DPPH, ABTS•+, and RP. Results:'], cuối=['Mẫu thử là cao chiết nấm Vân chi đỏ được khảo sát với dãy nồng độ lần lượt là 10,', '20, 40, 60, 80, và 100 µg/mL. Đối chứng dương được sử dụng là trolox được khảo sát với', 'dãy nồng độ lần lượt là 1, 2, 4, 6 và 10 µg/mL.']
+  Trang 3 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', '144', 'Khả năng chống oxy hóa của các cao chiết được xác định nhờ phương pháp trung'], cuối=['µL CCl3COOH 10% rồi ly tâm 3000 vòng/ phút trong 10 phút. Phần dịch sau khi ly tâm', 'được rút 500 µL cho vào 500 µL nước và 100 µL FeCl3 0,1%, lắc đều. Độ hấp thu quang', 'phổ của hỗn hợp phản ứng được đo ở bước sóng 700 nm trên đĩa 96 giếng, mỗi đĩa chứa']
+  Trang 4 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', '145', '200 µL hỗn hợp đã phản ứng. Các số liệu kết quả thử nghiệm được biểu thị bằng trị số trung'], cuối=['Nhận xét: Kết quả ở hình 1 và bảng 1 cho thấy khả năng ức chế DPPH của cao chiết', 'nấm Vân chi đỏ tỷ lệ thuận với dãy nồng độ được khảo sát. Hoạt tính ức chế DPPH của', 'RT: 39.400']
+  Trang 5 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', '146', 'trolox và cao chuẩn hóa nấm Vân chi đỏ đạt giá trị cao nhất ở nồng độ 100 μg/mL lần lượt'], cuối=['này của cao chuẩn hóa nấm Vân chi Đỏ thấp hơn trolox khoảng 12 lần.', '3.4. Kết quả phương pháp khảo sát năng lực khử sắt RP', 'Hình 3. Khả năng ức chế RP của trolox và cao chuẩn hóa nấm Vân chi đỏ']
+  Trang 6 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', '147', 'Bảng 3. Giá trị IC50 của trolox và cao chuẩn hóa nấm Vân chi đỏ ức chế gốc tự do RP với'], cuối=['So sánh với các nghiên cứu trước đây sử dụng phương pháp DPPH, cao chiết từ hệ', 'nấm sợi được chứng minh là có hoạt tính kháng oxy hóa với IC50 là 1,62 mg/mL (Borderes', '& ctg., 2011) [6] và 4,21 mg/mL (Gambato & ctg., 2016) [5]. Hiệu quả kháng oxy hóa được']
+  Trang 7 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', '148', 'nâng cao hơn với cao chiết từ nấm phân lập ở Việt Nam ở giai đoạn quả thể với IC50 là'], cuối=['10. Linh Tran C, Mai Do V, Truong Huynh V, Thien Duc Chong K. Antioxidant and antidiabetic', 'effects in vitro of extract from the above-ground parts of Acanthus ilicifolius. Bionatura Journal', '2024.1 (3) 3, doi: 10.70099/BJ/2024.01.03.4.']
+  Trang 8 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', '149', '11. Oyaizu, M. Studies on products of browning reaction antioxidative activities of products of'], cuối=['ngày và tỷ lệ tử vong cao hơn nhóm trẻ không có giảm albumin. Albumin có khả năng tiên lượng tử', 'vong mức độ trung bình trên bệnh nhi với điểm cắt là 3,395g/dL.', 'Từ khoá: Ảnh hưởng giảm albumin, tiên lượng tử vong, hồi sức tích cực, bệnh nhi.']
+
+Tìm kiếm từ khóa trong text:
+  'no.': 54 matches, ví dụ: ['(PYCNOPORUS SANGUINEUS MH225776)', 'đáng quan tâm là hợp chất phenolic. Phenolic hiện diện ở nhiều', 'khả năng chống oxy hóa của phenolic có trong cao chuẩn hóa quả']
+  'số': 21 matches, ví dụ: ['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', 'TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', 'sanguineus (L: Fr) Murr. Một số']
+  '2022': 2 matches, ví dụ: ['ỆNH VIỆN NHI ĐỒNG CẦN THƠ NĂM 2022-2023', 'Nhi đồng Cần Thơ từ tháng 12/2022 đến tháng 12/2023. Kết quả: T']
+  '2023': 4 matches, ví dụ: ['2023. 18(1),', '23/HCMCOUJS.tech.vi.18.1.2357.2023.', 'IỆN NHI ĐỒNG CẦN THƠ NĂM 2022-2023']
+  '2024': 18 matches, ví dụ: ['HÍ Y DƯỢC HỌC CẦN THƠ – SỐ 79/2024', 'DOI: 10.58490/ctump.2024i79.2941', 'Ngày nhận bài: 29/6/2024']
+
+=== TÀI LIỆU [6]: CTUMP.3144.pdf ===
+Tổng số trang: 7
+Dữ liệu trang:
+  Trang 1 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', '19', 'DOI: 10.58490/ctump.2024i82.3144'], cuối=['extract contain phenolic compounds from Pycnoporus sanguineus on experimental animals.', 'Materials and methods: The Pycnoporus sanguineus standardized extract containing phenolic', 'compounds investigated hepatoprotective effects on hepatoxicity model induced by paracetamol in']
+  Trang 2 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', '20', 'mice. Results: The Pycnoporus sanguineus standardized extract containing phenolic compounds at'], cuối=['ngày trước khi tiến hành thí nghiệm trong điều kiện của Đơn vị Nghiên cứu động vật thực', 'nghiệm – Khoa Dược – Trường Đại học Y Dược Cần Thơ. Thể tích cho uống hay tiêm màng', 'bụng là 10 mL/Kg trọng lượng chuột. Các thí nghiệm trên động vật nghiên cứu được thực']
+  Trang 3 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', '21', 'hiện theo “Hướng dẫn thử nghiệm tiền lâm sàng và lâm sàng thuốc đông y, thuốc từ dược'], cuối=['để yên 3 phút ở nhiệt độ phòng và sau đó tiến hành đo độ hấp thu quang phổ ở bước sóng', '412 nm. Hàm lượng GSH (nM GSH/g mô) được tính dựa theo phương trình hồi quy tuyến', 'tính của chất chuẩn GSH.']
+  Trang 4 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', '22', '+ Phân tích đại thể và vi thể gan: Tách lấy gan chuột, rửa sạch bằng NaCl 0,9%,'], cuối=['*#', '*#', '*']
+  Trang 5 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', '23', 'Nhận xét: Kết quả Biểu đồ 2 cho thấy paracetamol đã làm tăng hàm lượng MDA'], cuối=['*#', '*#', '*#']
+  Trang 6 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', '24', 'Hình thái vi thể gan chuột'], cuối=['GSH gan và cải thiện mức độ tổn thương gan trên cả hình thái đại thể và vi thể.', 'Cao chuẩn hóa nấm Vân Chi đỏ được chiết xuất có chứa các hợp chất nhóm phenolic.', 'Hợp chất nhóm phenolic là hợp chất chuyển hóa thứ cấp có trong các loại nấm, có tác dụng']
+  Trang 7 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', '25', 'tích cực đối với sức khỏe con người do hoạt tính chống oxy hóa, bảo vệ gan [10]. Kết quả'], cuối=['content, HPLC analysis, and antioxidant potential of three local varieties of mushroom: A', 'comparative study. International Journal of Food Science. 2022. 2022(1), 1-11, doi:', '10.1155/2022/3834936.']
+
+Tìm kiếm từ khóa trong text:
+  'vol': 1 matches, ví dụ: ['ymarin là một hỗn hợp các flavolignan, trong đó chiếm phần']
+  'no.': 42 matches, ví dụ: ['CAO CHUẨN HÓA CHỨA NHÓM PHENOLIC TỪ NẤM VÂN CHI ĐỎ', '(PYCNOPORUS SANGUINEUS) TRÊN CHUỘT NH', 'ủa cao chuẩn hóa chứa nhóm phenolic']
+  'số': 14 matches, ví dụ: ['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', 'TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', 'uy giảm hệ miễn dịch [3]. Một số nghiên cứu gần đây đã cho t']
+  '2019': 1 matches, ví dụ: ['hepatology. 2019. 70(1), 151-171, doi: 10.1016']
+  '2021': 1 matches, ví dụ: ['. Nhà xuất bản Y học, Hà Nội. 2021. 222-223.']
+  '2022': 2 matches, ví dụ: ['onal Journal of Food Science. 2022. 2022(1), 1-11, doi:', '10.1155/2022/3834936.']
+  '2023': 2 matches, ví dụ: ['p chí Y Dược học Cần Thơ. 2023. 64, 91-97, doi:', '10.58490/ctump.2023i64.1342.']
+  '2024': 11 matches, ví dụ: ['HÍ Y DƯỢC HỌC CẦN THƠ – SỐ 82/2024', 'DOI: 10.58490/ctump.2024i82.3144', 'Ngày nhận bài: 30/10/2024']
+
+=== TÀI LIỆU [7]: CTUMP.3905.pdf ===
+Tổng số trang: 8
+Dữ liệu trang:
+  Trang 1 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', '98', 'DOI: 10.58490/ctump.2025i92.3905'], cuối=['Recent studies have revealed that P. sanguineus contains a wide range of bioactive compounds,', 'particularly triterpenoids, which exhibit promising pharmacological activities. However, an', 'optimized extraction process for obtaining triterpenoid-rich extracts from this mushroom has not']
+  Trang 2 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', '99', 'yet been clearly established. Objectives: To investigate the factors influencing the extraction of'], cuối=['tại Đại học Đồng Tháp vào tháng 12/2024. Nấm được loại bỏ tạp và sấy khô, hút chân', 'không, bảo quản ở nhiệt độ mát từ 5°C đến 7°C và được kiểm tra dựa trên các chỉ tiêu kiểm', 'nghiệm dược liệu của Dược điển Việt Nam V, với độ ẩm đạt (<13%).']
+  Trang 3 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', '100', '- Dung môi, hóa chất: Ethanol (EtOH), nước, axit ursolic, ethyl acetate, hỗn hợp'], cuối=['chiết thu được (g); h1 là độ ẩm dược liệu (%); h2 là độ ẩm cao chiết (%).', 'Xác định hàm lượng triterpenoid trong mẫu cao chiết (mg/g):', 'A = C×Vđm×n m×(100−a) (2)']
+  Trang 4 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', '101', 'trong đó: A là hàm lượng triterpenoid (mg/g CK); C là nồng độ triterpenoid tính toán'], cuối=['1:50', 'Biểu đồ biểu diễn kết quả khảo sát tỉ lệ dung môi/dược liệu', 'Tổng Saponin triterpen (mg/ml)']
+  Trang 5 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', '102', 'Nhận xét: Biểu đồ cho thấy tỉ lệ dung môi/dược liệu có ảnh hưởng rõ rệt đến hàm'], cuối=['150 phút', 'Biểu đồ biễu diễn kết quả khảo sát thời gian chiết', 'Tổng saponin triterpenoid (mg/mL)']
+  Trang 6 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', '103', '90 phút (0,3319 mg/mL). Tuy nhiên, khi tiếp tục tăng thời gian chiết lên 120 và 150 phút,'], cuối=['độ nước khiến phần đường bị giảm làm giảm hàm lượng saponin triterpene [8].', 'Hàm lượng saponin triterpen tổng đạt cao nhất khi tỉ lệ dược liệu:dung môi là 1:10,', 'khi tăng lượng dung môi thì hàm lượng saponin triterpen tổng giảm xuống do sự bão hòa']
+  Trang 7 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', '104', 'nồng độ không làm tăng hàm lượng saponin triterpen, ngược lại làm tăng độ hòa tan tạp'], cuối=['triterpenoid trung bình là 10,38%. Phương pháp chiết đã xây dựng có thao tác đơn giản, góp', 'phần xây dựng quy trình chiết xuất cao giàu triterpenoid từ Nấm vân chi đỏ (Pycnoporus', 'sanguineus) ở quy mô lớn.']
+  Trang 8 (file PDF): đầu=['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', '105', 'LỜI CẢM ƠN'], cuối=['9. El Aziz M. M. A., Ashour, A. S., & Melad, A. S. G. A review on saponins from medicinal', 'plants: chemistry, isolation, and determination. J. Nanomed. Res, 2019.8(1), 282-288, doi:', '10.15406/jnmr.2019.07.00199.']
+
+Tìm kiếm từ khóa trong text:
+  'no.': 112 matches, ví dụ: ['H CHIẾT XUẤT CAO GIÀU TRITERPENOID', 'TỪ NẤM VÂN CHI ĐỎ (PYCNOPORUS SANGUINEUS)', 'ặt vấn đề: Nấm Vân chi đỏ (Pycnoporus sanguineus) là loại dược']
+  'tập': 1 matches, ví dụ: ['. Các nghiên cứu hiện tại chỉ tập trung vào']
+  'số': 15 matches, ví dụ: ['TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', 'TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', 'TẠP CHÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025']
+  '2019': 2 matches, ví dụ: ['termination. J. Nanomed. Res, 2019.8(1), 282-288, doi:', '10.15406/jnmr.2019.07.00199.']
+  '2022': 1 matches, ví dụ: ['Công thương. 2022. 22(1), 101-111.']
+  '2023': 4 matches, ví dụ: ['Minh – Kỹ thuật và Công nghệ. 2023. 18(1), 45–56,', '23/HCMCOUJS.tech.vi.18.1.2357.2023.', 'Tạp chí Y Dược học Cần Thơ. 2023. 69, 177-184, doi: 10.58490/']
+  '2024': 3 matches, ví dụ: ['ại học Đồng Tháp vào tháng 12/2024. Nấm được loại bỏ tạp và sấy', '. Tạp chí Y Dược học Cần Thơ. 2024. 79, 142-149,', 'doi: 10.58490/ctump.2024i79.2941.']
+  '2025': 14 matches, ví dụ: ['HÍ Y DƯỢC HỌC CẦN THƠ – SỐ 92/2025', 'DOI: 10.58490/ctump.2025i92.3905', 'Ngày nhận bài: 14/8/2025']
+

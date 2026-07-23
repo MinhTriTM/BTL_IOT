@@ -1,0 +1,18 @@
+﻿================ KẾT QUẢ XÁC MINH FILE WORD PHIÊN BẢN V2 ================
+
+1. KIỂM TRA TỪ KHÓA NHẠY CẢM:
+  [THÀNH CÔNG] KHÔNG phát hiện bất kỳ vết tích nào của cà chua/tomato trong tài liệu.
+
+2. KIỂM TRA CẤU TRÚC BẢNG BIỂU:
+  [THÀNH CÔNG] Cấu trúc bảng biểu được bảo toàn nguyên vẹn 100%.
+
+3. KIỂM TRA CHI TIẾT Ô MỤC 10 (BẢNG 0, HÀNG 18, CỘT 0):
+  Số lượng đoạn văn trong ô: 25 (Kỳ vọng: 25)
+  [THÀNH CÔNG] Toàn bộ các đoạn văn chỉnh sửa/thêm mới sử dụng đúng phông chữ Times New Roman 13 Pt.
+
+4. KIỂM TRA IN NGHIÊNG TÊN KHOA HỌC TRONG MỤC 10.1:
+  [THÀNH CÔNG] Tất cả tên khoa học và chủng vi khuẩn trong mục 10.1 được in nghiêng chính xác.
+
+5. KIỂM TRA TÀI LIỆU THAM KHẢO CHUẨN IEEE:
+  [THÀNH CÔNG] Thông tin các tài liệu tham khảo khớp 100% với báo cáo của Challenger 1.
+  [THÀNH CÔNG] Tất cả tên tạp chí, số tập, luận văn thạc sĩ trong tài liệu tham khảo đều được in nghiêng chính xác.

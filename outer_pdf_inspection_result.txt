@@ -1,0 +1,435 @@
+﻿==================================================
+FILE: 105018-529-215312-1-10-20241122 (1).pdf
+==================================================
+Số trang: 11
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 5(72)-2024 
+https://vjol.info.vn/index.php/tdm  
+ 
+27 
+ 
+ 
+ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN  
+PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC 
+ 
+Trần Thu Hương(1) 
+(1) Trường Đại học Thủ Dầu Một  
+Ngày nhận bài 21/7/2024; Chấp nhận đăng 11/9/2024 
+Liên hệ email: huongtt@tdmu.edu.vn 
+ 
+ 
+Tóm tắt 
+Nấm từ lâu đã được biết đến như một nguồn thực phẩm giàu dinh dưỡng, giàu 
+chất chống oxi hóa và chất xơ. Đặc biệt là một nguồn nhiều vitamin B, selen, kẽm và đồng 
+- các chất quan trọng trong việc sản xuất năng lượng trong tế bào, cần thiết cho một hệ 
+thống miễn dịch mạnh mẽ. Đối với con người, nấm trở thành món ăn ưa chuộng trên toàn 
+thế giới. Tuy nhiên, việc tiêu thụ nhầm nấm độc có thể dẫn đến hậu quả nghiêm trọng, 
+bao gồm buồn nôn, nôn mửa, suy nhược thần kinh, rối loạn, thiếu máu cấp tính, thậm chí 
+có thể dẫn tới tử vong nếu không cấp cứu kịp thời. Nhưng không phải ai cũng biết cách 
+nhận biết nấm độc, chất độc và nấm ăn được, và rất khó để chúng ta phân biệt nấm ăn 
+được hay nấm không ăn được, từ hình dáng bên ngoài giống nhau của chúng. Bài viết 
+này nhằm giải quyết vấn đề bằng cách sử dụng mô hình học máy Faster Region-based 
+Convolutional Neural Network (Faster R-CNN) để phân loại nấm ăn được và nấm độc. 
+Mô hình Faster R-CNN được huấn luyện trên tập dữ liệu hình ảnh nấm đa dạng, tập trung 
+vào các đặc điểm hình dạng, màu sắc và kết cấu. Sau quá trình huấn luyện, mô hình đã 
+đạt độ chính xác ấn tượng lên đến 99,10% trong việc phân 
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 5(72)-2024 
+https://vjol.info.vn/index.php/tdm  
+ 
+37 
+[6] Raghukumar.C, Raghukumar.S. (1998). Barotolerance of fungi isolated from deep-sea sediments 
+of the Indian Ocean. Aquatic Microbial Ecology, 15(2), 153-163. DOI:10.3354/ame015153. 
+[7] Hawksworth.DL. (2006). The fungal dimension of biodiversity: magnitude, significance, and 
+conservation. Mycol. Res, 95, 641-655. 
+[8] Vũ Văn Hùng và cs. (2021). Khoa học Tự nhiên 6. NXB Giáo dục. 
+[9] Devika. G,
+
+==================================================
+FILE: 105018-529-215312-1-10-20241122.pdf
+==================================================
+Số trang: 11
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 5(72)-2024 
+https://vjol.info.vn/index.php/tdm  
+ 
+27 
+ 
+ 
+ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN  
+PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC 
+ 
+Trần Thu Hương(1) 
+(1) Trường Đại học Thủ Dầu Một  
+Ngày nhận bài 21/7/2024; Chấp nhận đăng 11/9/2024 
+Liên hệ email: huongtt@tdmu.edu.vn 
+ 
+ 
+Tóm tắt 
+Nấm từ lâu đã được biết đến như một nguồn thực phẩm giàu dinh dưỡng, giàu 
+chất chống oxi hóa và chất xơ. Đặc biệt là một nguồn nhiều vitamin B, selen, kẽm và đồng 
+- các chất quan trọng trong việc sản xuất năng lượng trong tế bào, cần thiết cho một hệ 
+thống miễn dịch mạnh mẽ. Đối với con người, nấm trở thành món ăn ưa chuộng trên toàn 
+thế giới. Tuy nhiên, việc tiêu thụ nhầm nấm độc có thể dẫn đến hậu quả nghiêm trọng, 
+bao gồm buồn nôn, nôn mửa, suy nhược thần kinh, rối loạn, thiếu máu cấp tính, thậm chí 
+có thể dẫn tới tử vong nếu không cấp cứu kịp thời. Nhưng không phải ai cũng biết cách 
+nhận biết nấm độc, chất độc và nấm ăn được, và rất khó để chúng ta phân biệt nấm ăn 
+được hay nấm không ăn được, từ hình dáng bên ngoài giống nhau của chúng. Bài viết 
+này nhằm giải quyết vấn đề bằng cách sử dụng mô hình học máy Faster Region-based 
+Convolutional Neural Network (Faster R-CNN) để phân loại nấm ăn được và nấm độc. 
+Mô hình Faster R-CNN được huấn luyện trên tập dữ liệu hình ảnh nấm đa dạng, tập trung 
+vào các đặc điểm hình dạng, màu sắc và kết cấu. Sau quá trình huấn luyện, mô hình đã 
+đạt độ chính xác ấn tượng lên đến 99,10% trong việc phân 
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 5(72)-2024 
+https://vjol.info.vn/index.php/tdm  
+ 
+37 
+[6] Raghukumar.C, Raghukumar.S. (1998). Barotolerance of fungi isolated from deep-sea sediments 
+of the Indian Ocean. Aquatic Microbial Ecology, 15(2), 153-163. DOI:10.3354/ame015153. 
+[7] Hawksworth.DL. (2006). The fungal dimension of biodiversity: magnitude, significance, and 
+conservation. Mycol. Res, 95, 641-655. 
+[8] Vũ Văn Hùng và cs. (2021). Khoa học Tự nhiên 6. NXB Giáo dục. 
+[9] Devika. G,
+
+==================================================
+FILE: 105018-Article Text-215312-1-10-20241122.pdf
+==================================================
+Số trang: 11
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 5(72)-2024 
+https://vjol.info.vn/index.php/tdm  
+ 
+27 
+ 
+ 
+ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN  
+PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC 
+ 
+Trần Thu Hương(1) 
+(1) Trường Đại học Thủ Dầu Một  
+Ngày nhận bài 21/7/2024; Chấp nhận đăng 11/9/2024 
+Liên hệ email: huongtt@tdmu.edu.vn 
+ 
+ 
+Tóm tắt 
+Nấm từ lâu đã được biết đến như một nguồn thực phẩm giàu dinh dưỡng, giàu 
+chất chống oxi hóa và chất xơ. Đặc biệt là một nguồn nhiều vitamin B, selen, kẽm và đồng 
+- các chất quan trọng trong việc sản xuất năng lượng trong tế bào, cần thiết cho một hệ 
+thống miễn dịch mạnh mẽ. Đối với con người, nấm trở thành món ăn ưa chuộng trên toàn 
+thế giới. Tuy nhiên, việc tiêu thụ nhầm nấm độc có thể dẫn đến hậu quả nghiêm trọng, 
+bao gồm buồn nôn, nôn mửa, suy nhược thần kinh, rối loạn, thiếu máu cấp tính, thậm chí 
+có thể dẫn tới tử vong nếu không cấp cứu kịp thời. Nhưng không phải ai cũng biết cách 
+nhận biết nấm độc, chất độc và nấm ăn được, và rất khó để chúng ta phân biệt nấm ăn 
+được hay nấm không ăn được, từ hình dáng bên ngoài giống nhau của chúng. Bài viết 
+này nhằm giải quyết vấn đề bằng cách sử dụng mô hình học máy Faster Region-based 
+Convolutional Neural Network (Faster R-CNN) để phân loại nấm ăn được và nấm độc. 
+Mô hình Faster R-CNN được huấn luyện trên tập dữ liệu hình ảnh nấm đa dạng, tập trung 
+vào các đặc điểm hình dạng, màu sắc và kết cấu. Sau quá trình huấn luyện, mô hình đã 
+đạt độ chính xác ấn tượng lên đến 99,10% trong việc phân 
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 5(72)-2024 
+https://vjol.info.vn/index.php/tdm  
+ 
+37 
+[6] Raghukumar.C, Raghukumar.S. (1998). Barotolerance of fungi isolated from deep-sea sediments 
+of the Indian Ocean. Aquatic Microbial Ecology, 15(2), 153-163. DOI:10.3354/ame015153. 
+[7] Hawksworth.DL. (2006). The fungal dimension of biodiversity: magnitude, significance, and 
+conservation. Mycol. Res, 95, 641-655. 
+[8] Vũ Văn Hùng và cs. (2021). Khoa học Tự nhiên 6. NXB Giáo dục. 
+[9] Devika. G,
+
+==================================================
+FILE: 17+Nguyen+Quoc+Nhut,+Duong+Thi+Kim+Chi.pdf
+==================================================
+Số trang: 11
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 3(82)-2026 
+https://vjol.info.vn/index.php/tdm  
+ 
+206 
+ 
+ 
+NHẬN DẠNG HÌNH ẢNH NẤM DỰA TRÊN MÔ HÌNH HỌC SÂU 
+EFFICIENTNETV2-S 
+Nguyễn Quốc Nhựt (1), Dương Thị Kim Chi (2, *) 
+(1) Viện Công nghệ Số, Trường Đại học Thủ Dầu Một 
+Email:  2124802010364@student.tdmu.edu.vn 
+(2) Viện Công nghệ Số, Trường Đại học Thủ Dầu Một 
+Email: chidtk@tdmu.edu.vn 
+Ngày nhận bài: 24/5/2026; Chấp nhận đăng: 27/6/2025 
+ 
+DOI: 10.37550/tdmu.EJS/V2026.03.763 
+ 
+Tóm tắt 
+Nhu cầu tự động phân tích và xử lý hình ảnh đã trở thành một yêu cầu quan trọng trong 
+nhiều lĩnh vực như y tế, nông nghiệp hiện đại. Tuy nhiên, việc phân loại hình ảnh bằng phương 
+pháp truyền thống thường gặp nhiều khó khăn do sự đa dạng về màu sắc, kích thước, góc chụp 
+và điều kiện ánh sáng của dữ liệu ảnh. Trong nghiên cứu này, chúng tôi đề xuất mô hình học 
+sâu EfficientNetV2-S kết hợp với kỹ thuật Grad-CAM nhằm tăng cường khả năng trực quan 
+hóa các vùng đặc trưng quan trọng trên ảnh, qua đó cải thiện hiệu quả nhận dạng. Phương 
+pháp đề xuất áp dụng trên bộ dữ liệu hình ảnh nấm được công bố công khai trên Kaggle. Kết 
+quả cho thấy mô hình đề xuất đạt hiệu năng vượt trội trên nhiều chỉ số đánh giá quan trọng, 
+bao gồm độ chính xác, độ nhạy (Recall), độ đặc hiệu (Specificity), F1-score và ROC, với các 
+giá trị đều đạt mức 0,98. Những kết quả này khẳng định tính khả thi cũng như tiềm năng ứng 
+dụng thực tiễn của mô hình trong bài toán nhận dạng hình ảnh nấm. Trong tương lai, mô hình 
+từ 
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+Tạp chí Khoa học Đại học Thủ Dầu Một  
+ 
+Số 3(82)-2026 
+https://vjol.info.vn/index.php/tdm  
+ 
+216 
+[2] 
+Dong Jian E, et al. (2020). Deep learning for species identification of bolete mushrooms 
+with two-dimensional correlation spectral (2DCOS) images. Spectrochimica Acta Part A: 
+Molecular and Biomolecular. 
+[3] 
+Dosovitskiy, et al. (2020). An image is worth 16x16 words: Transformers for image 
+recognition at scale. arXiv preprint. 
+[4] 
+Duong, Thi Kim Chi, et al. (2023). Ensemble learning-base
+
+==================================================
+FILE: 2820-11790-1-PB.pdf
+==================================================
+Số trang: 12
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+INTERNATIONAL JOURNAL
+ON INFORMATICS VISUALIZATION
+journal homepage :  www.joiv.org/index.php/joiv
+INTERNATIONAL
+JOURNAL ON 
+INFORMATICS 
+VISUALIZATION
+Improving Accuracy through Optimal Use of Deep Learning 
+Techniques for Mushroom Image Classification 
+Johan Muliadi Kerta a, Abdul Haris Rangkuti a,*, Sian Lun Lau a, Albert Kurniawan a, Melanie Gabriela a, 
+Alicia Tandianto b 
+a Computer science Department, School Computer Science, Bina Nusantara University, Jakarta, Indonesia 
+b School of Engineering and Technology, Sunway University, Kuala Lumpur, Malaysia 
+Corresponding author: *rangku2000@binus.ac.id 
+Abstract—The primary purpose of this research is to address the existing knowledge gap surrounding various lesser-known types of 
+edible mushrooms. A common understanding exists that mushrooms are edible and possess numerous health benefits. This research is 
+intended to advance that understanding by deploying AI technology and deep learning models specifically designed to recognize and 
+identify various fungi. During this research, we have developed a unique derivative of deep learning. This involved testing several 
+Convolutional Neural Network (CNN) models aimed at automatically identifying and detecting different types of mushrooms and 
+understanding the benefits associated with each type. The research methodology was divided into several stages: Collection of 
+mushroom images, Preprocessing of images, Feature extraction, and Classification. The preprocessing involved a
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+Image Process. (CVIP), vol. 1, pp. 197–206, 2020, doi: 10.1007/978-
+981-32-9088-4_17. 
+[17] N. Zahan, M. Z. Hasan, M. A. Malek, and S. S. Reya, "A deep 
+learning-based approach for edible, inedible and poisonous mushroom 
+classification," in Proc. Int. Conf. Inf. Commun. Technol. Sustain. Dev. 
+(ICICT4SD), 
+pp. 
+440–444, 
+2021, 
+doi:10.1109/ICICT4SD50815.2021.9396845. 
+[18] A. M. Alayba, V. Palade, M. England, and R. Iqbal, "A combined 
+CNN and LSTM model for Arabic sentiment analysis," in *Proc
+
+==================================================
+FILE: 42-Article Text-237-2-10-20250210.pdf
+==================================================
+Số trang: 9
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+International Journal of Informatics and Computation (IJICOM)  
+Vol. 5, No.1, August 2023 
+ISSN: 2685-8711, E-ISSN: 2714-5263 DOI: 10.35842/ijicom 
+ 
+Corresponding Author:  
+1 Imam Mahfudz I’tisyam (Author, University of Respati Yogyakarta, portgaschip@gmail.com) 
+2 R. Nurhadi Wijaya, S.T.,M.Kom. (University of Respati Yogyakarta, nurhadi@respati.ac.id) 
+3 Rike Pradila. (Institut Teknologi Bandung, rikepradila10@gmail.com) 
+ 
+ 
+Implementation of Deep Learning for Classification 
+of Mushroom Using the CNN Algorithm 
+ 
+ 
+ 
+Imam Mahfudz I’tisyam1, R. Nurhadi Wijaya2, Rike Pradila3 
+ 
+ 
+Abstract 
+Mushrooms are a type of low-level plant that lacks chlorophyll. One of the advantages of fungi is that they are 
+commonly utilized as food items in the community. This paper discussed the implementation of CNN for the 
+classification of mushrooms. The project aims to develop a robust system that can automate the labor-intensive 
+task of mushroom classification. The CNN model will be trained on a large dataset of annotated mushroom 
+images, learning to extract meaningful features and patterns for accurate categorization. To evaluate the 
+performance of the developed system, a comprehensive set of metrics, including accuracy, precision, recall, and 
+F1 score, will be used. The dataset will be split into training, validation, and testing sets to assess the model's 
+generalization ability to unseen data. Based on the experimental result, the average accuracy rate in the Agaricus 
+Portobello 
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+ 
+Acknowledgment 
+ 
+This study is conducted under the Department of Informatics. Respati University of 
+Yogyakarta, Indonesia. 
+ 
+Reference 
+[1] A. Achmad et al., Mushroom Complete Guide. Jakarta: Penebar Swadaya, 2011. 
+[2] Y. Suryani, O. Taupiqurrahman, and Y. Kulsum, Mycology. Padang: PT. Freeline Cipta 
+Granesia, 2020. 
+[3] H. Masrisa and Ariusmedi, "Poisonous Mushrooms in Graphics," The Journal of Art 
+Education, vol. 8, no. 1, 2019. 
+[4] I. P. Putra, "Chlorophyllum cf. molybdites in Indone
+
+==================================================
+FILE: 7f552-1-e-.pdf
+==================================================
+Số trang: 74
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+ 
+COMPARING DIFFERENT OF DEEP LEARNING MODELS FOR 
+CLASSIFICATION MUSHROOM MORPHOLOGY 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MR. WACHARAPHOL KETWONGSA 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A THESIS FOR THE DEGREE OF MASTER OF SCIENCE 
+KHON KAEN UNIVERSITY 
+2022
+
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+CURRICULUM VITAE 
+ 
+ 
+Name:  
+ 
+Mr. Wacharaphol Ketwongsa 
+Date of Birth:  
+January 1st, 1996 
+Place of birth:  
+Sakon Nakhon, Thailand 
+ 
+Education: 
+2014-2017 
+Bachelor of Science (Computer Science), Faculty of Science, 
+Khon Kaen University, Khon Kaen, Thailand. 
+2018-2022 
+Student of Master of Science Program in Computer Science, 
+Graduate School, Khon Kaen University, Khon Kaen, Thailand. 
+ 
+Scholarship: 
+2018 
+The research capability enhancement program through graduate 
+student scholarshi
+
+==================================================
+FILE: AI-Driven_Mycology_Transfer_Learning_for_Automated_Mushroom_Species_Identification.pdf
+==================================================
+Số trang: 9
+
+--- TRANG 1 TEXT (TRÍCH ĐOẠN 1500 ký tự đầu) ---
+        2024 IEEE International Conference on Computing, Applications and Systems (COMPAS), September 25-26, 
+2024, Bangladesh 
+979-8-3315-2976-5/24/$31.00 ©2024 IEEE 
+AI-Driven Mycology: Transfer Learning for 
+Automated Mushroom Species Identification
+ MD Hasan Ahmad 
+Department of Computer Science and 
+Engineering 
+Daffodil International University 
+Ashulia, Dhaka, Bangladesh 
+hasan15-3160@diu.edu.bd 
+Sajib Bormon 
+Department of Computer Science and 
+Engineering  
+Daffodil International University 
+Ashulia, Dhaka, Bangladesh 
+sajib15-3773@diu.edu.bd 
+Sohanur Rahman Sohag 
+Department of Computer Science and 
+Engineering  
+Daffodil International University 
+Ashulia, Dhaka, Bangladesh 
+sohanur15-3161@diu.edu.bd 
+Hasanur Rahman Shishir 
+Department of Software Engineering  
+Noakhali Science and Technology 
+University 
+Noakhali, Bangladesh 
+shishir2515@student.nstu.edu.bd  
+Rimon 
+Department of Computer Science and 
+Engineering  
+Daffodil International University 
+Ashulia, Dhaka, Bangladesh 
+rimon15-3127@diu.edu.bd 
+ Sabbir Hossain Antar 
+Department of Computer Science and 
+Engineering  
+Daffodil International University 
+ Ashulia, Dhaka, Bangladesh 
+sabbir15-3458@diu.edu.bd  
+Abstract— Mushroom categorization is a difficult process 
+since there are so many different species and they all have 
+different aesthetic qualities. In this paper, we are to investigate 
+the use of transfer learning techniques for precise mushroom 
+classification. We have examined the performance of 
+Effic
+
+--- TRANG CUỐI TEXT (TRÍCH ĐOẠN 500 ký tự đầu) ---
+[31] Jebur, R.S., Zabil, M.H.B.M., Hammood, D.A. and Cheng, L.K., 2024. 
+A 
+comprehensive 
+review 
+of 
+image 
+denoising 
+in 
+deep 
+learning. Multimedia Tools and Applications, 83(20), pp.58181-
+58199. 
+[32] Pei, W., Zhou, P., Huang, J., Sun, G. and Liu, J., 2024. State 
+recognition and temperature rise time prediction of tobacco curing 
+using multi-sensor data-fusion method based on feature impact 
+factor. Expert Systems with Applications, 237, p.121591. 
+[33] Xu, M., Yoon, S., Fuentes, A. and P
+
