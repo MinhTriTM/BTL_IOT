@@ -123,7 +123,7 @@ Hệ thống được thiết kế theo kiến trúc phân tầng IoT tiêu chu�
               +-----------------------+-----------------------+
               │                                               │
      +-----------------+                             +-----------------+
-     |   ESP32-S3-DEVKIT |                             | ESP8266 NODEMCU |
+     | ESP32-S3-DEVKIT |                             | ESP8266 NODEMCU |
      |   (MASTER NODE) |                             |  (BACKUP NODE)  |
      +-----------------+                             +-----------------+
         │   │   │   │                                   │   │   │   │
