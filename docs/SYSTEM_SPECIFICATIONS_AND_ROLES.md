@@ -36,7 +36,7 @@ Hệ thống **BTL_IOT — Trạm Quan Trắc & Tự Chẩn Đoán Vi Khí Hậu
 
 ### 1.4 Cơ Chế Quản Lý Wi-Fi 2 Tầng Thông Minh
 - **Tầng 1**: Multi-WiFi Auto-Failover với danh sách 18 AP đã lưu sẵn.
-- **Tầng 2**: Captive Portal Web Configurator AP `Mushroom_IoT_Config` (Pass `12345678`), tự nổi trang đổi Wi-Fi khi di chuyển vị trí mới.
+- **Tầng 2**: Captive Portal Web Configurator AP `Mushroom_IoT_Config` (Pass `CHANGE_ME_WIFI_PASSWORD`), tự nổi trang đổi Wi-Fi khi di chuyển vị trí mới.
 
 ### 1.5 Web Dashboard Cyber-Glassmorphism & PWA Mobile App
 - Giao diện HSL Dark Mode mượt mà.
@@ -110,7 +110,7 @@ Dưới đây là danh mục tất cả các tham số có thể điều chỉnh
 | **STREAM_INTERVAL** | 3000 ms | 1000ms - 60000ms| Chu kỳ gửi dữ liệu lên Cloud | Firmware `timer.setInterval` |
 | **TX_POWER** | 19.5 dBm | 8.0 - 19.5 dBm | Công suất phát Wi-Fi cực đại | Firmware `WiFi.setTxPower` |
 | **CAPTIVE_AP_NAME** | `Mushroom_IoT_Config`| Chuỗi Text | Tên Wi-Fi phát ra khi đổi vị trí | Firmware `WiFiManager` |
-| **CAPTIVE_AP_PASS** | `12345678` | >= 8 ký tự | Mật khẩu Wi-Fi AP cấu hình | Firmware `WiFiManager` |
+| **CAPTIVE_AP_PASS** | `CHANGE_ME_WIFI_PASSWORD` | >= 8 ký tự | Mật khẩu Wi-Fi AP cấu hình | Firmware `WiFiManager` |
 
 ---
 

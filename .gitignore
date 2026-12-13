@@ -1,0 +1,18 @@
+# Secret / cau hinh thiet bi - khong bao gio commit (SEC-383)
+.env
+.env.*
+!.env.example
+secrets.h
+**/secrets.h
+*secrets*.json
+mosquitto.passwd
+mosquitto.acl
+**/mosquitto.passwd
+**/mosquitto.acl
+*.key
+*.pem
+
+# Build artifacts
+.pio/
+**/.pio/
+__pycache__/

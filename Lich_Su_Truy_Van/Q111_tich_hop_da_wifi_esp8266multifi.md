@@ -15,12 +15,12 @@ Thêm sẵn tất cả các Wi-Fi mà người dùng đã từng kết nối (l�
 9. `MIT` -> `1302@0106`
 10. `MINHTRI_SURFACE` -> `01061302`
 11. `Loading...` -> `NgocLinhKhoa020304`
-12. `Kaito` -> `123456788`
+12. `Kaito` -> `CHANGE_ME_WIFI_PASSWORD8`
 13. `K2A` -> `mmmmmmmm`
-14. `INTERNET` -> `88888888`
-15. `H196a` -> `12345678`
+14. `INTERNET` -> `CHANGE_ME_WIFI_PASSWORD`
+15. `H196a` -> `CHANGE_ME_WIFI_PASSWORD`
 16. `AP_1745782860` -> `e0a38c9a`
-17. `...` -> `123456788`
+17. `...` -> `CHANGE_ME_WIFI_PASSWORD8`
 18. Các mạng Wi-Fi trường DThU & Wi-Fi Free (Mạng mở không pass).
 
 ## 3. Cơ chế hoạt động:

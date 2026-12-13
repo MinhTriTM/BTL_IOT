@@ -20,4 +20,4 @@ Quá trình biên dịch và nạp thử code lên mạch ESP32 đã hoàn tất
 - **Cổng kết nối**: COM13 (tốc độ baud 460800).
 - **Kết quả**: Biên dịch thành công tệp `main.cpp` mới, ghi firmware vào bộ nhớ Flash và đã khởi động lại mạch bằng tín hiệu RTS pin.
 
-Bây giờ mạch ESP32 đã bắt đầu chạy với WiFi mới (SSID: `"Hau 1"`, Mật khẩu: `"12345678"`).
+Bây giờ mạch ESP32 đã bắt đầu chạy với WiFi mới (SSID: `"Hau 1"`, Mật khẩu: `"CHANGE_ME_WIFI_PASSWORD"`).

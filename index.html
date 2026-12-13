@@ -15,6 +15,7 @@
     <!-- Firebase SDK Compat -->
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
     <!-- html2pdf.js CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
 
@@ -307,6 +308,22 @@
             databaseURL: "https://mushroomdiseasedetection-default-rtdb.asia-southeast1.firebasedatabase.app"
         };
         firebase.initializeApp(firebaseConfig);
+        // SEC-384: bat buoc dang nhap Firebase truoc khi dieu khien relay.
+        // Rules phai chi cho user da xac thuc ghi relays/* (xem database.rules.json).
+        let dashboardUser = null;
+        firebase.auth().onAuthStateChanged(function(user) { dashboardUser = user; });
+        function requireDashboardLogin() {
+            if (dashboardUser) return true;
+            const email = prompt("Dang nhap de dieu khien relay - Email:");
+            if (!email) return false;
+            const password = prompt("Mat khau:");
+            if (!password) return false;
+            firebase.auth().signInWithEmailAndPassword(email, password)
+                .then(function() { alert("Dang nhap thanh cong, hay bam lai cong tac."); })
+                .catch(function(e) { alert("Dang nhap that bai: " + e.message); });
+            return false;
+        }
+
         const db = firebase.database();
 
         // KHI DỮ LIỆU THAY ĐỔI TRÊN FIREBASE REALTIME DATABASE

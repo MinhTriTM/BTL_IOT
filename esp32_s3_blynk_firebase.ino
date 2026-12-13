@@ -7,7 +7,7 @@
 
 #define BLYNK_TEMPLATE_ID   "TMPL6cOlmYo30"
 #define BLYNK_TEMPLATE_NAME "NhaNam"
-#define BLYNK_AUTH_TOKEN    "M78ca7qlWcPAOCoOzknaJGaHJMGWcfa"
+#define BLYNK_AUTH_TOKEN    "CHANGE_ME_ROTATED_SECRET" // TODO: dat token moi trong secrets.h (khong commit), xem secrets.example.h
 
 #include <WiFi.h>
 #include <WiFiClientSecure.h>

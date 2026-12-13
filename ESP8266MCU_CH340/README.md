@@ -22,7 +22,7 @@ Thư mục dự án: `D:\IOT_NDNAM\ESP8266MCU_CH340\`
 - Bấm **Upload**.
 
 ### 2. Sử dụng Wi-Fi Captive Portal
-- Nếu ESP8266 không bắt được Wi-Fi, thiết bị phát mạng Wi-Fi AP tên `Mushroom_IoT_Config` (Pass: `12345678`).
+- Nếu ESP8266 không bắt được Wi-Fi, thiết bị phát mạng Wi-Fi AP tên `Mushroom_IoT_Config` (Pass: `CHANGE_ME_WIFI_PASSWORD`).
 - Dùng điện thoại kết nối vào Wi-Fi này, trang chọn Wi-Fi sẽ tự động bật lên.
 - Chọn SSID và nhập mật khẩu Wi-Fi của bạn để ESP8266 lưu và kết nối.
 - Giữ nút ở chân **D7** 3 giây nếu muốn reset thông tin Wi-Fi cũ.

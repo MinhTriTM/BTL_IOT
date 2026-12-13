@@ -7,7 +7,7 @@
 
 #define BLYNK_TEMPLATE_ID   "TMPL6cOlmYo30"
 #define BLYNK_TEMPLATE_NAME "NhaNam"
-#define BLYNK_AUTH_TOKEN    "M78ca7qlWcPAOCoOzknaJGaHJMGWcfa"
+#define BLYNK_AUTH_TOKEN    "CHANGE_ME_ROTATED_SECRET" // TODO: dat token moi trong secrets.h (khong commit), xem secrets.example.h
 
 #include <ESP8266WiFi.h>
 #include <DNSServer.h>
@@ -186,8 +186,8 @@ void setup() {
     wifiManager.resetSettings();
   }
 
-  // Tự động mở Captive Portal "Mushroom_IoT_Config" (Mật khẩu 12345678) nếu đứt Wi-Fi
-  if (!wifiManager.autoConnect("Mushroom_IoT_Config", "12345678")) {
+  // Tự động mở Captive Portal "Mushroom_IoT_Config" (Mật khẩu CHANGE_ME_WIFI_PASSWORD) nếu đứt Wi-Fi
+  if (!wifiManager.autoConnect("Mushroom_IoT_Config", "CHANGE_ME_WIFI_PASSWORD")) {
     Serial.println("❌ Kết nối Wi-Fi thất bại! Đang khởi động lại...");
     ESP.reset();
     delay(1000);

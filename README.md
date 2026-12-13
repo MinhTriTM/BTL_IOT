@@ -223,7 +223,7 @@ Hệ thống tích hợp bộ cơ chế quản lý kết nối không dây 2 t�
 ```
 
 ### 5.1 Danh sách 18 mạng Wi-Fi đã cấu hình sẵn (Tầng 1)
-- `Hau 1` (Pass: `12345678`)
+- `Hau 1` (Pass: `CHANGE_ME_WIFI_PASSWORD`)
 - `MinhTri_2.4` / `MinhTri` / `MinhTri_5G` / `MinhTri_5GHz` (Pass: `13579@2468`)
 - `VIETTEL_7S3zASKs` (Pass: `sQAb4tSK`)
 - `MICHA_2.4G` (Pass: `66666666`)
@@ -233,10 +233,10 @@ Hệ thống tích hợp bộ cơ chế quản lý kết nối không dây 2 t�
 - `SSID2` (Pass: `21071302`)
 - `MIT` (Pass: `1302@0106`)
 - `Loading...` (Pass: `NgocLinhKhoa020304`)
-- `Kaito` (Pass: `123456788`)
+- `Kaito` (Pass: `CHANGE_ME_WIFI_PASSWORD8`)
 - `K2A` (Pass: `mmmmmmmm`)
-- `INTERNET` (Pass: `88888888`)
-- `H196a` (Pass: `12345678`)
+- `INTERNET` (Pass: `CHANGE_ME_WIFI_PASSWORD`)
+- `H196a` (Pass: `CHANGE_ME_WIFI_PASSWORD`)
 - `DThU BMCNTT` (Pass: `bmcntt2020`)
 - `Galaxy Note9` (Pass: `@123123123`)
 

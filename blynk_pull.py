@@ -5,7 +5,9 @@ import os
 
 # ==================== CẤU HÌNH HỆ THỐNG ====================
 # Thay thế bằng mã Auth Token thực tế từ App Blynk của bạn
-BLYNK_TOKEN = "MÃ_TOKEN_BLYNK_CỦA_BẠN" 
+BLYNK_TOKEN = os.environ.get("BLYNK_TOKEN", "")
+if not BLYNK_TOKEN:
+    raise SystemExit("BLYNK_TOKEN chua duoc dat trong bien moi truong") 
 # Địa chỉ server Blynk khu vực Châu Á Thái Bình Dương (SGP)
 BLYNK_API_URL = "https://sgp1.blynk.cloud/external/api/get"
 

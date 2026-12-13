@@ -5,7 +5,9 @@ import sqlite3
 import os
 
 # ==================== CẤU HÌNH BLYNK IOT ====================
-BLYNK_TOKEN = "M78ca7qlWcPAOCoOzknaJGaHJMlGWcfa"
+BLYNK_TOKEN = os.environ.get("BLYNK_TOKEN", "")
+if not BLYNK_TOKEN:
+    raise SystemExit("BLYNK_TOKEN chua duoc dat trong bien moi truong")
 BLYNK_API_URL = "https://sgp1.blynk.cloud/external/api/get"
 
 # Cấu hình Virtual Pins trên Blynk

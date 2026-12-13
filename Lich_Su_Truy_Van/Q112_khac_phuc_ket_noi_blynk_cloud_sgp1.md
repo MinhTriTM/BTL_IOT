@@ -2,14 +2,14 @@
 
 ## 1. Yêu cầu của người dùng
 Cấu hình kết nối Blynk Cloud REST API với các thông số:
-- Auth Token: `M78ca7qlWcPAOCoOzknaJGaHJMlGWcfa`
+- Auth Token: `CHANGE_ME_ROTATED_SECRET`
 - Server: `blynk.cloud` (Được khuyến nghị chuyển sang `sgp1.blynk.cloud`)
 - Chu kỳ poll: 5000 ms
 - Mapping: V0 (Nhiệt độ), V1 (Độ ẩm), V2 (Ánh sáng), V3 (CO2), V4 (Độ ẩm đất/phôi nấm)
 - Kiểm tra lý do báo lỗi `🔴 Không kết nối được`.
 
 ## 2. Kết quả kiểm tra trực tiếp REST API:
-- Chạy lệnh test tới `https://sgp1.blynk.cloud/external/api/isHardwareConnected?token=M78ca7qlWcPAOCoOzknaJGaHJMlGWcfa`.
+- Chạy lệnh test tới `https://sgp1.blynk.cloud/external/api/isHardwareConnected?token=CHANGE_ME_ROTATED_SECRET`.
 - **Kết quả HTTP**: Code 200 OK -> Server Blynk Cloud hoạt động bình thường!
 - **Nội dung trả về**: `Hardware Connected: false`.
 - **Nguyên nhân**: Do board vi điều khiển ESP8266 chưa được bật nguồn/nạp firmware để chạy, nên Blynk Cloud xác nhận thiết bị phần cứng đang ở trạng thái Offline (`Inactive`).
