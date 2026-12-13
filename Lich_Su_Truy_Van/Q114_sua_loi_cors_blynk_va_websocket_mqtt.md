@@ -2,7 +2,7 @@
 
 ## 1. Yêu cầu của người dùng
 Người dùng phản hồi lý do nút **Test kết nối** vẫn báo `🔴 Không kết nối được` ở cả 2 phần:
-1. **📱 Kết nối Blynk Cloud**: Auth Token `M78ca7qlWcPAOCoOzknaJGaHJMlGWcfa`, Server `blynk.cloud`, Chu kỳ poll 5000ms.
+1. **📱 Kết nối Blynk Cloud**: Auth Token `CHANGE_ME_ROTATED_SECRET`, Server `blynk.cloud`, Chu kỳ poll 5000ms.
 2. **Kết nối MQTT**: Broker IP `192.168.1.100`, Port WebSocket `9001`.
 
 ## 2. Giải pháp kỹ thuật khắc phục triệt để (Root Cause Solution):

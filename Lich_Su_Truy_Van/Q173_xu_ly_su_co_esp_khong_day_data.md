@@ -6,7 +6,7 @@
 ## 2. Suy nghĩ (Thinking)
 - Người dùng phản hồi sự cố: Mạch ESP8266 không thực hiện lệnh push dữ liệu vi khí hậu lên Cloud (Firebase / Blynk).
 - Nguyên nhân kỹ thuật chính:
-  1. ⚡ **Chưa nạp đúng Auth Token hoặc Firebase URL**: Kiểm tra lại thông số trong file `esp8266_blynk_firebase.ino` (`Template ID: TMPL6cOlmYo30`, `Token: M78ca7qlWcPAOCoOzknaJGaHJMGWcfa`).
+  1. ⚡ **Chưa nạp đúng Auth Token hoặc Firebase URL**: Kiểm tra lại thông số trong file `esp8266_blynk_firebase.ino` (`Template ID: TMPL6cOlmYo30`, `Token: CHANGE_ME_ROTATED_SECRET`).
   2. ⏱️ **Lỗi dùng lệnh `delay()` trong hàm `loop()`**: Dùng lệnh `delay()` gây đứt luồng kết nối MQTT/Blynk ➔ ESP bị nghẽn (Watchdog Timer reset).
   3. 🔌 **Dây cảm biến bị tuột/lỏng**: Nếu cảm biến DHT22 (Chân D4) hoặc MQ-135 (Chân A0) bị tuột dây, hàm đọc trả về `NaN` làm dừng lệnh push.
 - Giải pháp hỗ trợ trên Web Console:

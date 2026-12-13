@@ -15,6 +15,7 @@
     <!-- Firebase SDK (Compat) -->
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 
     <style>
         :root {
@@ -519,7 +520,7 @@
                 <div class="card-box">
                     <div class="card-title"><span>⚙️ CẤU HÌNH KẾT NỐI TELEGRAM BOT AI</span></div>
                     <label style="font-size: 12px; color: var(--text-sub);">Telegram Bot Token:</label>
-                    <input type="text" class="form-input" value="bot643604111889:AAFx92_FreshAI_Mushroom_Bot" id="tg-token">
+                    <input type="text" class="form-input" value="" placeholder="Nhap Telegram Bot Token (khong luu trong code)" id="tg-token">
                     <label style="font-size: 12px; color: var(--text-sub);">Chat ID Nông Dân:</label>
                     <input type="text" class="form-input" value="-100192837465" id="tg-chatid">
                     <button class="btn-action" style="width: 100%;" onclick="alert('✅ Đã lưu cấu hình Bot Telegram!')">💾 LƯU CẤU HÌNH BOT</button>
@@ -680,7 +681,7 @@
                     <label style="font-size: 12px; color: var(--text-sub);">MQTT Host WSS SSL:</label>
                     <input type="text" class="form-input" value="broker.emqx.io:8084" id="cfg-mqtt">
                     <label style="font-size: 12px; color: var(--text-sub);">Blynk Cloud Auth Token:</label>
-                    <input type="text" class="form-input" value="M78ca7qlWcPAOCoOzknaJGaHJMGWcfa" id="cfg-blynk">
+                    <input type="text" class="form-input" value="" placeholder="Nhap Blynk Auth Token moi (khong luu trong code)" id="cfg-blynk">
                 </div>
             </div>
         </section>
@@ -837,6 +838,22 @@
         };
 
         firebase.initializeApp(firebaseConfig);
+        // SEC-384: bat buoc dang nhap Firebase truoc khi dieu khien relay.
+        // Rules phai chi cho user da xac thuc ghi relays/* (xem database.rules.json).
+        let dashboardUser = null;
+        firebase.auth().onAuthStateChanged(function(user) { dashboardUser = user; });
+        function requireDashboardLogin() {
+            if (dashboardUser) return true;
+            const email = prompt("Dang nhap de dieu khien relay - Email:");
+            if (!email) return false;
+            const password = prompt("Mat khau:");
+            if (!password) return false;
+            firebase.auth().signInWithEmailAndPassword(email, password)
+                .then(function() { alert("Dang nhap thanh cong, hay bam lai cong tac."); })
+                .catch(function(e) { alert("Dang nhap that bai: " + e.message); });
+            return false;
+        }
+
         const database = firebase.database();
 
         const mqttClient = new Paho.MQTT.Client("broker.emqx.io", 8084, "MushroomWeb_" + Math.random().toString(16).substr(2, 6));
@@ -987,6 +1004,7 @@
         }
 
         function toggleRelay(element, relayKey) {
+            if (!requireDashboardLogin()) return;
             element.classList.toggle('active');
             const isOn = element.classList.contains('active');
             const statusDiv = element.querySelector('.device-status');

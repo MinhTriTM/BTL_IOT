@@ -6,7 +6,7 @@
 
 #define BLYNK_TEMPLATE_ID   "TMPL6cOlmYo30"
 #define BLYNK_TEMPLATE_NAME "NhaNam"
-#define BLYNK_AUTH_TOKEN    "M78ca7qlWcPAOCoOzknaJGaHJMGWcfa"
+#define BLYNK_AUTH_TOKEN    "CHANGE_ME_ROTATED_SECRET" // TODO: dat token moi trong secrets.h (khong commit), xem secrets.example.h
 
 #include <ESP8266WiFi.h>
 #include <ESP8266WiFiMulti.h>
@@ -31,13 +31,13 @@ float co2Ppm = 715.0;
 float soilMoisture = 83.0;
 
 void setupWifiMulti() {
-  wifiMulti.addAP("MinhTri_2.4", "12345678");
-  wifiMulti.addAP("MinhTri_5GHz", "12345678");
-  wifiMulti.addAP("MICHA_2.4G", "88888888");
-  wifiMulti.addAP("A1", "12345678");
-  wifiMulti.addAP("A00", "12345678");
-  wifiMulti.addAP("VIETTEL_7S3zASKs", "12345678");
-  wifiMulti.addAP("Galaxy Note20 Ultra 5G 6742", "12345678");
+  wifiMulti.addAP("YOUR_WIFI_SSID", "CHANGE_ME_WIFI_PASSWORD");
+  wifiMulti.addAP("YOUR_WIFI_SSID", "CHANGE_ME_WIFI_PASSWORD");
+  wifiMulti.addAP("YOUR_WIFI_SSID", "CHANGE_ME_WIFI_PASSWORD");
+  wifiMulti.addAP("YOUR_WIFI_SSID", "CHANGE_ME_WIFI_PASSWORD");
+  wifiMulti.addAP("YOUR_WIFI_SSID", "CHANGE_ME_WIFI_PASSWORD");
+  wifiMulti.addAP("YOUR_WIFI_SSID", "CHANGE_ME_WIFI_PASSWORD");
+  wifiMulti.addAP("YOUR_WIFI_SSID", "CHANGE_ME_WIFI_PASSWORD");
 }
 
 void readAndSendSensorData() {
@@ -104,7 +104,7 @@ void setup() {
     Serial.println("[WiFiManager] Starting Captive Portal AP: Mushroom_IoT_Config...");
     WiFiManager wm;
     wm.setConfigPortalTimeout(180);
-    if (!wm.autoConnect("Mushroom_IoT_Config", "12345678")) {
+    if (!wm.autoConnect("Mushroom_IoT_Config", "CHANGE_ME_WIFI_PASSWORD")) {
       Serial.println("[WiFiManager] Timeout. Restarting ESP8266...");
       ESP.restart();
     }

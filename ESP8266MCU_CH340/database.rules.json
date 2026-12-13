@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "sensor_data": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.token.device === true"
+    },
+    "relays": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.token.device !== true"
+    },
+    "$other": { ".read": false, ".write": false }
+  }
+}

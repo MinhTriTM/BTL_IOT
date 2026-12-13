@@ -54,7 +54,7 @@ Vào **Sketch** -> **Include Library** -> **Manage Libraries...**, tìm và cài
 1. Nếu ESP8266 **chưa có Wi-Fi** hoặc **không kết nối được Wi-Fi cũ**:
    - ESP8266 sẽ tự động bật chế độ **Access Point (AP)**.
    - Tên Wi-Fi phát ra: `Mushroom_IoT_Config`
-   - Mật khẩu Wi-Fi AP: `12345678`
+   - Mật khẩu Wi-Fi AP: `CHANGE_ME_WIFI_PASSWORD`
 2. Mở Điện thoại hoặc Máy tính, kết nối tới Wi-Fi `Mushroom_IoT_Config`.
 3. Trang Web **Captive Portal** sẽ tự động nảy ra trên màn hình (hoặc truy cập trình duyệt IP `192.168.4.1`).
 4. Bấm chọn **Configure WiFi**, danh sách các mạng Wi-Fi xung quanh sẽ hiện ra:
@@ -72,7 +72,7 @@ Vào **Sketch** -> **Include Library** -> **Manage Libraries...**, tìm và cài
 ### Thông tin Blynk IoT Cloud đã tích hợp:
 - **Template ID**: `TMPL6cOlmYo30`
 - **Device Name**: `NhaNam`
-- **Auth Token**: `M78ca7qlWcPAOCoOzknaJGaHJMlGWcfa`
+- **Auth Token**: `CHANGE_ME_ROTATED_SECRET`
 - **Virtual Pins**:
   - `V0`: Nhiệt độ (°C)
   - `V1`: Độ ẩm (%RH)

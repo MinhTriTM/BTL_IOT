@@ -1,3 +1,4 @@
+import os
 import requests
 import json
 import time
@@ -6,7 +7,9 @@ print("==================================================")
 print("=== KIỂM THỬ TOÀN BỘ HỆ THỐNG MUSHROOM IOT ===")
 print("==================================================")
 
-BLYNK_TOKEN = "M78ca7qlWcPAOCoOzknaJGaHJMlGWcfa"
+BLYNK_TOKEN = os.environ.get("BLYNK_TOKEN", "")
+if not BLYNK_TOKEN:
+    raise SystemExit("BLYNK_TOKEN chua duoc dat trong bien moi truong")
 FIREBASE_URL = "https://mushroomdiseasedetection-default-rtdb.asia-southeast1.firebasedatabase.app"
 FIREBASE_AUTH = "AIzaSyAIrfFI1BfvXG7HkzQXYfwR5OJTqJkWpTo"
 

@@ -35,5 +35,5 @@ Lần biên dịch đầu tiên gặp lỗi `cannot open linker script file boot
 ### 4. Bước tiếp theo
 Chương trình vừa nạp là **ESP32-S3 USB Webcam WiFi Stream** (Biến ESP32-S3 thành bộ phát luồng video MJPEG từ một webcam USB gắn vào cổng USB OTG của board).
 * Hãy đảm bảo bạn đã cắm webcam USB vào cổng OTG của ESP32-S3.
-* Kết nối thiết bị vào WiFi **"Hau 1"** (mật khẩu **"12345678"**).
+* Kết nối thiết bị vào WiFi **"Hau 1"** (mật khẩu **"CHANGE_ME_WIFI_PASSWORD"**).
 * Khi thiết bị chạy, nó sẽ phát một luồng video HTTP. Bạn có thể sử dụng file [webcam.py](file:///D:/IOT_NDNAM/webcam.py) hoặc công cụ Python để đọc luồng video này.

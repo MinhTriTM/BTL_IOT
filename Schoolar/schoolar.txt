@@ -106,7 +106,7 @@ Tổng biên tập: PGS.TS. Lê Tuấn Anh
 
 Demirel, Y., & Demirel, G. (2023). Deep learning based approach for classification of mushrooms. Gazi University Journal of Science Part A: Engineering and Innovation, 10(4), 487-498. https://dergipark.org.tr/en/pub/gujsa/article/1355751
 
-Hương, T. T. ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC. https://scholar.dlu.edu.vn/thuvienso/bitstream/DLU123456789/279961/1/105018-529-215312-1-10-20241122.pdf
+Hương, T. T. ỨNG DỤNG MÔ HÌNH HỌC MÁY FASTER R-CNN PHÁT HIỆN NẤM ĂN ĐƯỢC VÀ KHÔNG ĂN ĐƯỢC. https://scholar.dlu.edu.vn/thuvienso/bitstream/DLUCHANGE_ME_WIFI_PASSWORD9/279961/1/105018-529-215312-1-10-20241122.pdf
 
 
 Kaushik, P., & Kaur, S. (2024, December). Deep Learning-based mushroom species classification: analyzing the performance of CNN on diverse fungi. In 2024 13th International Conference on System Modeling & Advancement in Research Trends (SMART) (pp. 21-27). IEEE. https://ieeexplore.ieee.org/abstract/document/10882508/

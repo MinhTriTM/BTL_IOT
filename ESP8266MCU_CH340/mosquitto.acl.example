@@ -1,0 +1,9 @@
+# Mau ACL Mosquitto (SEC-384) - sao chep thanh mosquitto.acl (khong commit)
+# Thiet bi chi ghi telemetry, dashboard chi ghi lenh relay.
+user esp8266-device
+topic write mushroom/sensor_data
+topic read mushroom/relays/#
+
+user dashboard
+topic read mushroom/sensor_data
+topic write mushroom/relays/#

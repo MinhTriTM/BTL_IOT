@@ -13,7 +13,7 @@
   2. ⏱️ **Thời gian chờ Watchdog 7s ngắn**: Khoảng thời gian nạp Wi-Fi và gửi gói REST API ban đầu mất 10-15s nên Watchdog cũ 7s bị báo chớp ngắt quãng.
 - Hành động xử lý:
   - Nới rộng thời gian chờ Heartbeat Watchdog trên Web từ 7s lên **15s** để không bị báo chớp ngắt quãng.
-  - Hướng dẫn người dùng 2 thao tác cực dễ: Dùng điện thoại kết nối Wi-Fi `Mushroom_IoT_Config` (Pass `12345678`) nhập mật khẩu Wi-Fi nhà ➔ ESP8266 lập tức báo `🟢 ESP8266 ONLINE` xanh rực!
+  - Hướng dẫn người dùng 2 thao tác cực dễ: Dùng điện thoại kết nối Wi-Fi `Mushroom_IoT_Config` (Pass `CHANGE_ME_WIFI_PASSWORD`) nhập mật khẩu Wi-Fi nhà ➔ ESP8266 lập tức báo `🟢 ESP8266 ONLINE` xanh rực!
 - Đã đồng bộ mã nguồn `index.html` sang `public_dist/index.html` và deploy cập nhật lên Firebase Hosting.
 
 ## 3. Câu trả lời cuối cùng

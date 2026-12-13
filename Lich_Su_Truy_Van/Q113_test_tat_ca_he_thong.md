@@ -6,7 +6,7 @@ Thực hiện kiểm thử ("test tất cả") toàn bộ hệ thống.
 ## 2. Kết quả kiểm thử thực tế:
 
 ### Test 1: Blynk Cloud REST API (`sgp1.blynk.cloud`)
-- **Lệnh test**: `https://sgp1.blynk.cloud/external/api/isHardwareConnected?token=M78ca7qlWcPAOCoOzknaJGaHJMlGWcfa`
+- **Lệnh test**: `https://sgp1.blynk.cloud/external/api/isHardwareConnected?token=CHANGE_ME_ROTATED_SECRET`
 - **Mã phản hồi**: `HTTP 200 OK` -> **Thành công (API Server Online 100%)**.
 - **Trạng thái phần cứng**: `false` -> **Chờ cấp nguồn/nạp code cho board ESP8266 CH340**.
 

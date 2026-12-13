@@ -5,7 +5,7 @@ Thực hiện giả lập data bằng ESP8266 CH340 MCU đẩy data lên Blynk v
 - Project ID: `mushroomdiseasedetection`
 - Database URL: `https://mushroomdiseasedetection-default-rtdb.asia-southeast1.firebasedatabase.app`
 - API Key: `AIzaSyAIrfFI1BfvXG7HkzQXYfwR5OJTqJkWpTo`
-- Blynk Device: `NhaNam`, Template ID: `TMPL6cOlmYo30`, Auth Token: `M78ca7qlWcPAOCoOzknaJGaHJMlGWcfa`
+- Blynk Device: `NhaNam`, Template ID: `TMPL6cOlmYo30`, Auth Token: `CHANGE_ME_ROTATED_SECRET`
 
 ## 2. Suy nghĩ (Thinking)
 - Xây dựng firmware C++ hoàn chỉnh cho vi điều khiển ESP8266 CH340 (`esp8266_blynk_firebase.ino`).
